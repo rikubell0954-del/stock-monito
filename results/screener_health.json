@@ -1,9 +1,9 @@
 {
   "status": "OK",
   "stage": "SCREENER",
-  "target_count": 2140,
-  "judged_count": 2140,
-  "candidate_count": 588,
+  "target_count": 2145,
+  "judged_count": 2145,
+  "candidate_count": 605,
   "fetch_error_count": 0,
   "success_rate": 1.0,
   "fetch_errors": []

@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-02 15:31:12 JST",
-  "trade_count": 132,
-  "full_signal_snapshots": 25,
+  "updated_at": "2026-12-03 20:08:25 JST",
+  "trade_count": 133,
+  "full_signal_snapshots": 26,
   "legacy_signal_snapshots": 107,
-  "daily_price_rows": 1978,
-  "trades_with_price_rows": 126,
-  "trades_with_complete_price_history": 119,
+  "daily_price_rows": 1988,
+  "trades_with_price_rows": 132,
+  "trades_with_complete_price_history": 125,
   "trades_with_baseline_reconciliation_mismatch": 7,
   "historical_attempt_counts": {
     "4073_20260917": 1,
@@ -129,10 +129,11 @@
     "549A_20261023": 1,
     "3710_20261020": 1,
     "3815_20261104": 1,
-    "6186_20261104": 1
+    "6186_20261104": 1,
+    "3261_20261202": 1
   },
   "open_fetch_attempted": 11,
-  "closed_backfill_attempted": 0,
+  "closed_backfill_attempted": 1,
   "price_fetch_failed_trade_ids": [],
   "price_source": "yfinance auto_adjust=True (reconstructed history where marked)",
   "note": "Old signal factors cannot be reconstructed from present-day rankings. Strategy results require complete OHLC bars and are NOT real executed trades."
