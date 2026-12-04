@@ -1,24 +1,24 @@
 Stock Pipeline Enhancer v2.2.0-cloud
-run_time=2026-12-03T20:08:23
+run_time=2026-12-05T03:09:52
 script_path=/home/runner/work/stock-monito/stock-monito/stock_pipeline_enhancer_cloud.py
 input_path=/home/runner/work/stock-monito/stock-monito/step2_3_result.csv
-input_rows=605
+input_rows=943
 
 [stage_counts]
-Step3=2
-Step2完了=46
-Step2中=88
-監視=469
+Step3=0
+Step2完了=0
+Step2中=2
+監視=941
 
 [rank_counts]
 S=0
-A=5
-B=24
-C=45
-D=531
+A=0
+B=0
+C=1
+D=942
 
-step3_score_min=77
-step3_score_max=80
+step3_score_min=None
+step3_score_max=None
 trade_log_rows=133
 history_update_attempted=11
 history_update_success=11

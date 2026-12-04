@@ -1612,6 +1612,7 @@
 7042_20260911,7042,2026-10-14,662.0,662.0,662.0,662.0,0.0,yfinance,auto_adjust=True,historical_backfill,2026-10-20 01:31:54 JST
 7042_20260911,7042,2026-10-15,662.0,662.0,662.0,662.0,0.0,yfinance,auto_adjust=True,historical_backfill,2026-10-20 01:31:54 JST
 7057_20261201,7057,2026-12-02,913.0,920.0,913.0,920.0,900.0,yfinance,auto_adjust=True,daily_collection,2026-12-02 15:31:12 JST
+7057_20261201,7057,2026-12-03,920.0,920.0,920.0,920.0,200.0,yfinance,auto_adjust=True,daily_collection,2026-12-05 03:09:55 JST
 7078_20260828,7078,2026-08-31,363.0,363.0,355.0,361.0,12700.0,yfinance,auto_adjust=True,historical_backfill,2026-10-29 01:29:14 JST
 7078_20260828,7078,2026-09-01,359.0,363.0,358.0,360.0,11200.0,yfinance,auto_adjust=True,historical_backfill,2026-10-29 01:29:14 JST
 7078_20260828,7078,2026-09-02,356.0,356.0,348.0,349.0,16000.0,yfinance,auto_adjust=True,historical_backfill,2026-10-29 01:29:14 JST
