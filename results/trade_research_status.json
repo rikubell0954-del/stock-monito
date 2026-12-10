@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-09 06:15:34 JST",
+  "updated_at": "2026-12-10 09:13:25 JST",
   "trade_count": 133,
   "full_signal_snapshots": 26,
   "legacy_signal_snapshots": 107,
-  "daily_price_rows": 2011,
+  "daily_price_rows": 2033,
   "trades_with_price_rows": 133,
   "trades_with_complete_price_history": 126,
   "trades_with_baseline_reconciliation_mismatch": 7,
