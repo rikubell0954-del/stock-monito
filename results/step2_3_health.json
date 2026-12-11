@@ -1,7 +1,7 @@
 {
   "status": "OK",
   "stage": "STEP2_3",
-  "input_count": 624,
-  "analyzed_count": 624,
+  "input_count": 641,
+  "analyzed_count": 641,
   "output_file": "step2_3_result.csv"
 }
