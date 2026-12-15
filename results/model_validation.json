@@ -1,19 +1,19 @@
 {
-  "trade_count": 138,
+  "trade_count": 142,
   "evidence_level": "VALIDATION_READY",
   "message": "比較検証を開始できる母数です。",
   "rank_groups": [
     {
       "rank": "A",
-      "n": 78,
-      "hit10_rate": 0.2308,
-      "avg_max_gain_pct": 5.87
+      "n": 80,
+      "hit10_rate": 0.225,
+      "avg_max_gain_pct": 5.74
     },
     {
       "rank": "B",
-      "n": 36,
-      "hit10_rate": 0.4167,
-      "avg_max_gain_pct": 12.0
+      "n": 38,
+      "hit10_rate": 0.3947,
+      "avg_max_gain_pct": 11.6
     },
     {
       "rank": "C",
