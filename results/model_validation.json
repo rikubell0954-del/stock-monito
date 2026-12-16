@@ -1,19 +1,19 @@
 {
-  "trade_count": 142,
+  "trade_count": 145,
   "evidence_level": "VALIDATION_READY",
   "message": "比較検証を開始できる母数です。",
   "rank_groups": [
     {
       "rank": "A",
-      "n": 80,
-      "hit10_rate": 0.225,
+      "n": 81,
+      "hit10_rate": 0.2346,
       "avg_max_gain_pct": 5.74
     },
     {
       "rank": "B",
-      "n": 38,
-      "hit10_rate": 0.3947,
-      "avg_max_gain_pct": 11.6
+      "n": 39,
+      "hit10_rate": 0.3846,
+      "avg_max_gain_pct": 11.35
     },
     {
       "rank": "C",
@@ -23,9 +23,9 @@
     },
     {
       "rank": "S",
-      "n": 19,
-      "hit10_rate": 0.1579,
-      "avg_max_gain_pct": 4.07
+      "n": 20,
+      "hit10_rate": 0.15,
+      "avg_max_gain_pct": 3.87
     }
   ],
   "policy": "現行条件・ランク閾値・地合い配点は仮説として維持。十分な母数まで自動最適化しない。"

@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-15 15:02:40 JST",
-  "trade_count": 142,
-  "full_signal_snapshots": 35,
+  "updated_at": "2026-12-16 13:17:34 JST",
+  "trade_count": 145,
+  "full_signal_snapshots": 38,
   "legacy_signal_snapshots": 107,
-  "daily_price_rows": 2087,
-  "trades_with_price_rows": 138,
-  "trades_with_complete_price_history": 131,
+  "daily_price_rows": 2106,
+  "trades_with_price_rows": 142,
+  "trades_with_complete_price_history": 135,
   "trades_with_baseline_reconciliation_mismatch": 7,
   "historical_attempt_counts": {
     "4073_20260917": 1,
@@ -132,7 +132,7 @@
     "6186_20261104": 1,
     "3261_20261202": 1
   },
-  "open_fetch_attempted": 20,
+  "open_fetch_attempted": 23,
   "closed_backfill_attempted": 0,
   "price_fetch_failed_trade_ids": [],
   "price_source": "yfinance auto_adjust=True (reconstructed history where marked)",
