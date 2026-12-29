@@ -7,13 +7,13 @@
       "rank": "A",
       "n": 81,
       "hit10_rate": 0.2346,
-      "avg_max_gain_pct": 5.82
+      "avg_max_gain_pct": 5.89
     },
     {
       "rank": "B",
       "n": 39,
       "hit10_rate": 0.4103,
-      "avg_max_gain_pct": 11.68
+      "avg_max_gain_pct": 11.93
     },
     {
       "rank": "C",
@@ -25,7 +25,7 @@
       "rank": "S",
       "n": 20,
       "hit10_rate": 0.15,
-      "avg_max_gain_pct": 4.05
+      "avg_max_gain_pct": 4.11
     }
   ],
   "policy": "現行条件・ランク閾値・地合い配点は仮説として維持。十分な母数まで自動最適化しない。"
