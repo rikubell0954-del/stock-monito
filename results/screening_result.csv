@@ -1,1060 +1,705 @@
 ﻿銘柄コード,銘柄名,株価,時価総額(億円),出来高比率,値幅(%),MA5上,MA25上,下値集中,判定
-9225,Bridge Consulting Group Inc.,878.0,19.2,2.59,6.1,✓,✓,✓,◆ Step0（仕込み）
+7928,"Asahi Kagaku Kogyo Co.,Ltd.",596.0,18.1,3.56,2.6,✓,✓,✓,★ Step1（初動）
+8166,"Taka-Q Co., Ltd.",68.0,28.3,3.05,6.2,✓,✓,✓,★ Step1（初動）
+8836,RISE Inc.,25.0,25.6,4.12,13.6,✓,✓,✗,★ Step1（初動）
+8260,"Izutsuya Co., Ltd.",382.0,42.4,4.92,12.0,✓,✓,✗,★ Step1（初動）
+7810,"Crossfor Co.,Ltd.",154.0,27.3,169.71,15.8,✓,✓,✗,★ Step1（初動）
+288A,Laxus Technologies Inc.,83.0,21.5,9.24,16.9,✓,✓,✓,★ Step1（初動）
+6757,"OSG Corporation Co., Ltd.",869.0,45.4,3.57,6.0,✓,✓,✗,★ Step1（初動）
+7351,"Goodpatch, Inc.",409.0,35.5,3.54,6.8,✓,✓,✓,★ Step1（初動）
+7022,Sanoyas Holdings Corporation,263.0,89.3,3.2,10.8,✓,✓,✗,★ Step1（初動）
+7065,UPR Corporation,809.0,62.0,4.01,9.0,✓,✓,✗,★ Step1（初動）
+3896,"Awa Paper & Technological Company, Inc.",469.0,46.9,3.63,15.8,✓,✓,✗,★ Step1（初動）
+472A,Mirrativ Inc.,540.0,91.7,6.52,20.0,✓,✓,✗,★ Step1（初動）
+2425,"Care Service Co.,Ltd.",662.0,25.1,2.82,4.5,✓,✓,✓,◆ Step0（仕込み）
+2435,"CEDAR.Co.,Ltd.",206.0,23.1,0.24,6.1,✓,✓,✓,◆ Step0（仕込み）
+2436,"Kyodo Public Relations Co., Ltd.",459.0,78.8,1.29,7.5,✓,✓,✓,◆ Step0（仕込み）
+2479,JTEC Corporation,233.0,18.7,0.8,9.9,✓,✓,✓,◆ Step0（仕込み）
+9254,"Lovable Marketing Group,inc.",731.0,11.7,0.2,6.0,✓,✓,✓,◆ Step0（仕込み）
+9193,"Tokyo Kisen Co.,Ltd.",789.0,78.5,1.2,5.6,✓,✓,✓,◆ Step0（仕込み）
+9330,AGEHA Inc.,888.0,12.7,1.28,4.3,✓,✓,✓,◆ Step0（仕込み）
+9363,"Daiun Co.,Ltd.",503.0,24.4,0.46,2.0,✓,✓,✓,◆ Step0（仕込み）
+9423,Forval RealStraight Inc.,103.0,25.0,0.24,4.0,✓,✓,✓,◆ Step0（仕込み）
+9439,M H Group Ltd.,204.0,31.9,0.52,5.6,✓,✓,✓,◆ Step0（仕込み）
+9376,"Eurasia Travel Co., Ltd.",738.0,27.2,0.47,3.6,✓,✓,✓,◆ Step0（仕込み）
+9421,NJ Holdings Inc.,549.0,29.1,1.01,2.4,✓,✓,✓,◆ Step0（仕込み）
+7918,"VIA Holdings,Inc.",102.0,47.8,0.46,2.0,✓,✓,✓,◆ Step0（仕込み）
+9446,"SAKAI Holdings CO.,LTD",622.0,45.9,0.29,3.3,✓,✓,✓,◆ Step0（仕込み）
+7939,"Kensoh Co.,Ltd.",614.0,23.4,0.52,3.5,✓,✓,✓,◆ Step0（仕込み）
+7919,"Nozaki Insatsu Shigyo Co., Ltd.",210.0,33.9,1.18,3.4,✓,✓,✓,◆ Step0（仕込み）
+2385,Soiken Holdings Inc.,207.0,53.7,0.8,6.2,✓,✓,✓,◆ Step0（仕込み）
+2404,"Tetsujin Holdings, Inc.",523.0,69.9,0.49,1.9,✓,✓,✓,◆ Step0（仕込み）
+2304,"CSS Holdings,Ltd.",928.0,46.2,0.92,3.5,✓,✓,✓,◆ Step0（仕込み）
+2311,"EPCO Co.,Ltd.",768.0,68.5,1.48,1.9,✓,✓,✓,◆ Step0（仕込み）
+8230,"Hasegawa Co., Ltd.",261.0,47.5,1.31,4.3,✓,✓,✓,◆ Step0（仕込み）
+8181,"Totenko Co., Ltd.",944.0,24.2,0.44,2.3,✓,✓,✓,◆ Step0（仕込み）
+8119,Sanyei Corporation,800.0,76.7,1.74,5.5,✓,✓,✓,◆ Step0（仕込み）
+7953,"Kikusui Chemical Industries Co., Ltd.",424.0,53.3,0.79,5.7,✓,✓,✓,◆ Step0（仕込み）
+8742,"Kobayashi Yoko Co., Ltd.",443.0,51.8,0.54,5.7,✓,✓,✓,◆ Step0（仕込み）
+8912,Area Quest Inc.,162.0,23.2,0.64,2.5,✓,✓,✓,◆ Step0（仕込み）
+2485,Tear Corporation,411.0,92.5,0.96,5.9,✓,✓,✓,◆ Step0（仕込み）
+8705,"Nissan Securities Group Co., Ltd.",200.0,99.1,0.56,3.0,✓,✓,✓,◆ Step0（仕込み）
+2493,"E-SUPPORTLINK, Ltd.",961.0,42.5,2.04,3.2,✓,✓,✓,◆ Step0（仕込み）
+2693,YKT Corporation,273.0,31.7,0.32,6.8,✓,✓,✓,◆ Step0（仕込み）
+2735,"Watts Co., Ltd.",741.0,96.2,0.61,5.4,✓,✓,✓,◆ Step0（仕込み）
+2722,"IK HOLDINGS Co.,Ltd.",315.0,23.8,0.4,3.3,✓,✓,✓,◆ Step0（仕込み）
+2789,"Karula Co.,LTD.",482.0,27.8,1.5,2.7,✓,✓,✓,◆ Step0（仕込み）
+2795,Nippon Primex Inc.,999.0,51.7,0.0,4.5,✓,✓,✓,◆ Step0（仕込み）
+2916,"Semba Tohka Industries Co., Ltd",797.0,90.7,1.55,9.2,✓,✓,✓,◆ Step0（仕込み）
 8254,Saikaya Department Store Co Ltd,248.0,15.8,1.46,2.5,✓,✓,✓,◆ Step0（仕込み）
-5997,Kyoritsu Air Tech Inc.,877.0,42.2,1.45,6.9,✓,✓,✓,◆ Step0（仕込み）
-2795,Nippon Primex Inc.,999.0,51.7,1.03,5.0,✓,✓,✓,◆ Step0（仕込み）
-9973,"KOZO Holdings Co.,Ltd.",,47.5,0.33,6.2,✗,✗,✗,監視候補
-9972,"Altech Co., Ltd.",,34.4,0.55,7.1,✗,✗,✓,監視候補
-9969,"Shokubun Co., Ltd.",,35.9,0.59,1.3,✗,✗,✓,監視候補
-9950,"Hachi-Ban Co., Ltd.",,97.5,0.95,0.8,✗,✗,✓,監視候補
-9930,"Kitazawa Sangyo Co., Ltd.",,75.1,1.48,3.9,✗,✗,✓,監視候補
-9929,"Heiwa Paper Co.,Ltd.",,44.2,0.37,4.1,✗,✗,✓,監視候補
-9904,"Verite Co., Ltd.",,51.0,0.72,4.4,✗,✗,✓,監視候補
-9903,"Kanseki Co., Ltd.",,59.8,0.64,1.4,✗,✗,✓,監視候補
-9895,Consec Corporation,,21.4,0.5,1.8,✗,✗,✓,監視候補
-9885,"Charle Co.,Ltd.",,42.0,0.54,7.1,✗,✗,✓,監視候補
-9876,"Cox Co., Ltd.",,56.1,0.71,5.8,✗,✗,✗,監視候補
-9872,"Kitakei Co., Ltd.",,82.1,1.06,3.3,✗,✗,✓,監視候補
-9867,Solekia Limited,,68.8,0.1,6.2,✗,✗,✓,監視候補
-9854,"Aigan Co.,Ltd.",,54.3,0.69,8.7,✗,✗,✗,監視候補
-9853,"Ginza Renoir Co., Ltd.",,56.5,2.13,2.2,✗,✗,✓,監視候補
-9849,Kyodo Paper Holdings,,30.1,0.95,0.8,✗,✗,✓,監視候補
-149A,"Thinca Co.,Ltd.",,26.1,0.34,6.3,✗,✗,✓,監視候補
-1491,"Chugai Mining Co., Ltd.",,70.7,1.0,10.0,✗,✗,✗,監視候補
-148A,"Hatch Work Co.,Ltd.",,26.4,0.9,5.8,✗,✗,✗,監視候補
-145A,L is B corp.,,37.6,0.48,8.7,✗,✗,✗,監視候補
-1447,"SAAF Holdings Co.,Ltd.",,67.9,0.63,9.6,✗,✗,✗,監視候補
-1446,"CANDEAL Co.,Ltd",,51.7,2.01,2.8,✗,✗,✓,監視候補
-1444,"Nissou Co.,Ltd.",,31.3,3.36,4.9,✗,✗,✓,監視候補
-1443,"Giken Holdings Co., Ltd.",,40.3,1.01,4.3,✗,✗,✓,監視候補
-1438,"Gifu landscape architect Co., Ltd.",,90.0,0.52,0.2,✗,✗,✓,監視候補
-142A,"JINJIB Co., Ltd.",,22.7,4.86,18.2,✗,✗,✗,監視候補
-1420,Sanyo Homes Corporation,,78.5,1.34,1.5,✗,✗,✓,監視候補
-1418,"Interlife Holdings Co., Ltd.",,94.0,0.51,8.0,✗,✗,✓,監視候補
-138A,"Hikari Food Service Co., Ltd.",,29.7,0.46,1.8,✗,✗,✓,監視候補
-1383,"Berg Earth Co.,Ltd.",,49.5,1.52,4.3,✗,✗,✓,監視候補
-1380,"Akikawa Foods & Farms Co., Ltd.",,41.6,0.86,1.5,✗,✗,✓,監視候補
-9976,"Sekichu Co., Ltd.",,57.5,2.1,7.2,✗,✗,✗,監視候補
-2139,"Chuco Co., Ltd.",,34.1,0.35,3.7,✗,✗,✓,監視候補
-2138,"CROOZ, Inc.",,49.0,0.44,11.4,✗,✗,✗,監視候補
-2136,HIP Corporation,,52.8,1.42,2.3,✗,✗,✓,監視候補
-2134,"Kitahama Capital Partners Co.,Ltd.",,68.0,0.18,9.1,✗,✗,✗,監視候補
-2122,"Interspace Co.,Ltd.",,85.4,0.74,7.9,✗,✗,✗,監視候補
-205A,Logos Holdings Inc.,,54.7,0.65,11.8,✗,✗,✗,監視候補
-2055,"Nichiwa Sangyo Co., Ltd.",,60.3,0.37,4.5,✗,✗,✓,監視候補
-1997,"Akatsuki Eazima Co., Ltd.",,81.9,1.22,6.5,✗,✗,✓,監視候補
-1994,Takahashi Curtain Wall Corporation,,47.7,0.69,9.5,✗,✗,✗,監視候補
-1992,"Kanda Tsushinki Co., Ltd.",,78.4,1.21,14.0,✗,✗,✓,監視候補
-198A,PostPrime Inc.,,14.2,0.09,12.7,✗,✗,✗,監視候補
-196A,"MFS, Inc.",,30.2,0.2,15.8,✗,✗,✗,監視候補
-194A,"WOLVES HAND Co., Ltd.",,87.8,1.01,18.4,✗,✗,✓,監視候補
-190A,Chordia Therapeutics Inc.,,40.1,0.8,18.2,✗,✗,✗,監視候補
-1905,Tenox Corporation,,97.1,0.82,8.9,✗,✗,✓,監視候補
-189A,"D & M Company Co., Ltd.",,22.6,0.27,8.2,✗,✗,✓,監視候補
-2311,"EPCO Co.,Ltd.",,68.5,1.48,1.8,✗,✗,✓,監視候補
-2304,"CSS Holdings,Ltd.",,46.2,0.92,2.6,✗,✗,✓,監視候補
-2303,Dawn Corp.,,85.3,0.41,5.5,✗,✗,✓,監視候補
-2300,"Kyokuto Co., Ltd.",,26.6,0.61,2.4,✗,✗,✓,監視候補
-2293,"Takizawa Ham Co., Ltd.",,57.8,1.07,1.6,✗,✗,✓,監視候補
-2291,"Fukutome Meat Packers, Ltd.",,14.6,0.64,7.6,✗,✗,✓,監視候補
-228A,"OPRO Co., Ltd.",,36.4,0.33,15.5,✗,✗,✓,監視候補
-2286,"Hayashikane Sangyo Co.,Ltd.",,81.8,1.0,8.9,✗,✗,✗,監視候補
-2215,"First Baking Co., Ltd.",,44.6,2.01,9.4,✗,✗,✗,監視候補
-220A,Faber Company Inc.,,27.9,0.31,4.1,✗,✗,✓,監視候補
-2195,"Amita Holdings Co.,Ltd.",,55.1,0.41,10.9,✗,✗,✗,監視候補
-2193,Cookpad Inc.,,82.7,1.06,9.4,✗,✗,✗,監視候補
-2186,Sobal Corporation,,69.2,1.48,1.5,✗,✗,✓,監視候補
-2179,"Seigakusha Co.,Ltd.",,49.2,2.92,7.4,✗,✗,✓,監視候補
-2164,"Chiikishinbunsha Co.,Ltd.",,19.5,0.12,8.0,✗,✗,✓,監視候補
-2156,Saylor Advertising.Inc.,,13.1,0.62,6.9,✗,✗,✗,監視候補
-2408,"KG Intelligence CO., LTD.",,57.1,0.84,3.8,✗,✗,✓,監視候補
-2404,"Tetsujin Holdings, Inc.",,69.9,0.49,1.6,✗,✗,✓,監視候補
-2391,"Planet, Inc.",,76.1,1.57,1.4,✗,✗,✓,監視候補
-2385,Soiken Holdings Inc.,,53.7,0.8,5.1,✗,✗,✓,監視候補
-2376,Scinex Corporation,,39.9,2.76,10.8,✗,✗,✗,監視候補
-2375,GiG Works Inc.,,36.2,0.43,10.9,✗,✗,✓,監視候補
-2373,Care Twentyone Corporation,,56.8,0.82,11.6,✗,✗,✗,監視候補
-2370,"MEDINET Co., Ltd.",,54.1,3.58,13.3,✗,✗,✗,監視候補
-2345,"HODL 1,inc.",,13.9,0.11,19.0,✗,✗,✗,監視候補
-2342,Transgenic Group Inc.,,33.2,0.42,12.0,✗,✗,✗,監視候補
-2341,"Arbeit-Times Co., Ltd.",,30.5,0.52,3.1,✗,✗,✓,監視候補
-2332,"Quest Co., Ltd.",,95.9,0.49,8.7,✗,✗,✓,監視候補
-2330,"Forside Co.,Ltd.",,32.3,1.54,7.0,✗,✗,✗,監視候補
-2323,fonfun corporation,,65.3,0.84,14.8,✗,✗,✗,監視候補
-2321,Softfront Holdings,,66.5,0.44,13.0,✗,✗,✗,監視候補
-2315,CAICA DIGITAL Inc.,,82.7,1.11,14.0,✗,✗,✗,監視候補
-2479,JTEC Corporation,,18.7,0.8,8.0,✗,✗,✓,監視候補
-246A,ASUA Inc.,,26.1,0.6,4.7,✗,✗,✓,監視候補
-2464,"Aoba-BBT, Inc.",,46.0,0.68,2.8,✗,✗,✓,監視候補
-245A,INGS inc.,,65.4,0.58,2.9,✗,✗,✓,監視候補
-2454,"All About, Inc.",,38.6,0.75,11.9,✗,✗,✗,監視候補
-244A,"Growth X Partners,Inc.",,38.9,4.01,6.0,✗,✗,✗,監視候補
-2449,"PRAP Japan, Inc.",,51.4,0.02,4.6,✗,✗,✓,監視候補
-2440,"Gurunavi, Inc.",,59.7,0.12,10.3,✗,✗,✗,監視候補
-2437,"Shinwa Wise Holdings Co.,Ltd.",,60.6,0.36,7.4,✗,✗,✗,監視候補
-2436,"Kyodo Public Relations Co., Ltd.",,78.8,1.29,7.5,✗,✗,✓,監視候補
-2435,"CEDAR.Co.,Ltd.",,23.1,0.24,6.1,✗,✗,✓,監視候補
-2428,Wellnet Corporation,,99.6,0.4,8.6,✗,✗,✗,監視候補
-2425,"Care Service Co.,Ltd.",,25.1,2.82,4.5,✗,✗,✓,監視候補
-2424,Brass Corporation,,34.3,0.77,5.2,✗,✗,✓,監視候補
-241A,"ROXX,inc.",,18.8,0.52,6.4,✗,✗,✓,監視候補
-2411,Gendai Agency Inc.,,47.8,0.47,1.8,✗,✗,✓,監視候補
-2687,CVS Bay Area Inc.,,22.5,0.81,5.6,✗,✗,✓,監視候補
-2683,"UOGroup CO.,LTD.",,24.7,2.41,1.2,✗,✗,✓,監視候補
-2668,Tabio Corporation,,87.2,1.07,1.3,✗,✗,✓,監視候補
-2656,Vector HOLDINGS Inc.,,52.2,0.87,8.6,✗,✗,✗,監視候補
-2654,Asmo Corporation,,49.3,0.35,4.7,✗,✗,✓,監視候補
-264A,"Schoo,inc.",,24.4,0.26,16.6,✗,✗,✗,監視候補
-254A,Ai Fusion Capital Group Corp.,,87.9,0.15,15.1,✗,✗,✗,監視候補
-253A,"ETS Group Co.,Ltd",,62.5,0.4,13.8,✗,✗,✗,監視候補
-2499,"Nihonwasou Holdings, Inc.",,30.2,1.0,5.3,✗,✗,✗,監視候補
-2493,"E-SUPPORTLINK, Ltd.",,42.5,2.04,3.2,✗,✗,✓,監視候補
-248A,KIDS STAR Inc.,,18.6,0.15,6.6,✗,✗,✓,監視候補
-2488,"JTP Co.,Ltd.",,83.9,1.99,10.6,✗,✗,✗,監視候補
-2485,Tear Corporation,,92.5,0.96,4.6,✗,✗,✓,監視候補
-2483,Honyaku Center Inc.,,70.8,1.09,6.6,✗,✗,✗,監視候補
-2481,"Townnews-Sha Co.,Ltd.",,36.8,0.75,4.8,✗,✗,✓,監視候補
-2480,"System Location Co.,Ltd.",,60.2,0.39,2.1,✗,✗,✓,監視候補
-2872,"Seihyo Co., Ltd.",,27.1,1.08,1.1,✗,✗,✓,監視候補
-280A,TMH Inc.,,30.6,4.55,13.8,✗,✗,✗,監視候補
-2796,Pharmarise Holdings Corporation,,57.9,0.62,10.4,✗,✗,✗,監視候補
-2789,"Karula Co.,LTD.",,27.8,1.5,2.7,✗,✗,✓,監視候補
-2778,"Palemo Holdings Co.,Ltd.",,15.2,1.27,9.5,✗,✗,✗,監視候補
-2776,"SHINTO Holdings, Inc.",,42.9,0.39,11.9,✗,✗,✗,監視候補
-2769,"Village Vanguard CO.,LTD.",,62.0,1.12,6.8,✗,✗,✓,監視候補
-2762,"Sanko Marketing Foods Co., Ltd.",,21.7,1.09,13.5,✗,✗,✗,監視候補
-2747,"Hokuyu Lucky Co.,Ltd.",,39.9,4.06,1.4,✗,✗,✓,監視候補
-2736,"Festaria Holdings Co., Ltd.",,21.7,0.71,2.3,✗,✗,✓,監視候補
-2735,"Watts Co., Ltd.",,96.2,0.61,4.4,✗,✗,✓,監視候補
-2722,"IK HOLDINGS Co.,Ltd.",,23.8,0.4,3.0,✗,✗,✓,監視候補
-2708,"Kuze Co., Ltd.",,87.5,0.56,2.4,✗,✗,✓,監視候補
-269A,Sapeet Inc.,,36.9,0.5,16.5,✗,✗,✗,監視候補
-2693,YKT Corporation,,31.7,0.32,6.8,✗,✗,✓,監視候補
-3011,"Banners Co., Ltd.",,22.0,0.71,5.9,✗,✗,✗,監視候補
-3004,Shinyei Kaisha,,73.9,0.39,6.4,✗,✗,✓,監視候補
-2999,"Home Position Co., Ltd.",,49.2,0.88,4.2,✗,✗,✓,監視候補
-2984,"Yamaichi Real Estate Co., Ltd",,62.9,0.44,3.5,✗,✗,✓,監視候補
-2981,Landix Inc.,,98.2,0.72,5.4,✗,✗,✓,監視候補
-2961,Nitcho Corporation,,80.5,0.58,18.4,✗,✗,✗,監視候補
-2934,"J Frontier Co.,Ltd.",,82.4,0.46,16.7,✗,✗,✗,監視候補
-2926,"Shinozakiya, Inc.",,14.6,0.43,4.0,✗,✗,✓,監視候補
-291A,Reskill Corp.,,40.1,0.9,7.1,✗,✗,✓,監視候補
-2917,"Ohmoriya Co.,Ltd.",,44.9,0.41,3.0,✗,✗,✓,監視候補
-2916,"Semba Tohka Industries Co., Ltd",,90.7,1.55,3.7,✗,✗,✓,監視候補
-2911,"Asahimatsu Foods Co., Ltd.",,41.2,0.94,3.4,✗,✗,✓,監視候補
-2894,"Ishii Food Co., Ltd.",,69.7,0.39,10.3,✗,✗,✗,監視候補
-288A,Laxus Technologies Inc.,,21.5,9.24,7.0,✗,✗,✓,監視候補
-2877,NittoBest Corporation,,89.5,2.77,2.2,✗,✗,✓,監視候補
-2876,Delsole Corporation,,40.3,2.09,4.0,✗,✗,✓,監視候補
-3077,"Horiifoodservice Co., Ltd.",,77.6,0.39,14.0,✗,✗,✗,監視候補
-3071,"Stream Co.,Ltd.",,29.6,1.87,6.9,✗,✗,✓,監視候補
-3069,JFLA Holdings Inc.,,77.2,0.38,8.8,✗,✗,✓,監視候補
-3067,"Tokyo Ichiban Foods Co., Ltd.",,39.0,1.41,4.7,✗,✗,✓,監視候補
-3065,"Life Foods Co., Ltd.",,48.0,0.97,2.4,✗,✗,✓,監視候補
-3059,"Hiraki Co.,Ltd.",,28.5,0.55,14.6,✗,✗,✗,監視候補
-3058,Sanyodo Holdings Inc,,51.4,0.65,9.8,✗,✗,✓,監視候補
-3054,HYPER Inc.,,35.9,2.68,15.2,✗,✗,✗,監視候補
-304A,"FORCIA, Inc.",,22.2,0.52,7.1,✗,✗,✓,監視候補
-3045,"Kawasaki & Co., Ltd.",,31.9,0.75,1.8,✗,✗,✓,監視候補
-3041,"Beauty Kadan Holdings Co., Ltd.",,13.9,2.08,4.6,✗,✗,✓,監視候補
-303A,visumo Inc.,,10.2,0.67,7.3,✗,✗,✓,監視候補
-3035,ktk Inc.,,40.4,0.89,6.1,✗,✗,✓,監視候補
-302A,"b-style holdings,Inc.",,13.8,0.44,9.7,✗,✗,✓,監視候補
-3024,Create Corporation,,42.6,0.31,6.7,✗,✗,✓,監視候補
-3021,"Pacific Net Co.,Ltd.",,62.2,0.38,5.9,✗,✗,✓,監視候補
-3187,miratap inc.,,69.3,1.09,7.4,✗,✗,✗,監視候補
-3185,"Dream Vision Co.,Ltd.",,14.0,0.28,5.6,✗,✗,✓,監視候補
-3181,"Kaitori Okoku Co., Ltd.",,37.7,0.03,2.2,✗,✗,✓,監視候補
-3177,"Arigatou Services Company, Limited",,38.8,0.25,10.5,✗,✗,✗,監視候補
-3174,"Happiness and D Co.,Ltd.",,14.3,2.58,16.3,✗,✗,✗,監視候補
-3172,"Tea Life Co., Ltd.",,48.8,2.1,0.6,✗,✗,✓,監視候補
-3169,"Misawa & Co., Ltd.",,49.3,3.02,1.9,✗,✗,✓,監視候補
-3161,AZEARTH Corporation,,39.8,0.62,3.8,✗,✗,✓,監視候補
-3160,"Oomitsu Co., Ltd.",,77.8,0.65,4.1,✗,✗,✓,監視候補
-3138,"Fujisan Magazine Service Co., Ltd.",,34.8,3.43,16.7,✗,✗,✗,監視候補
-3135,"MarketEnterprise Co.,Ltd",,56.4,0.67,14.2,✗,✗,✗,監視候補
-3134,Hamee Corp.,,31.0,1.45,9.6,✗,✗,✗,監視候補
-3123,"Saibo Co., Ltd.",,80.7,3.01,5.6,✗,✗,✓,監視候補
-3113,UNIVA Oak Holdings Limited,,65.3,0.54,11.9,✗,✗,✓,監視候補
-3089,"Techno Alpha Co., Ltd.",,15.7,0.35,3.8,✗,✗,✓,監視候補
-3083,"Star seeds Co.,Ltd.",,89.0,0.35,8.7,✗,✗,✓,監視候補
-324A,"Booking Resort Co., Ltd.",,32.4,0.85,14.8,✗,✗,✗,監視候補
-3248,"Early Age Co., Ltd.",,26.0,0.25,4.9,✗,✗,✓,監視候補
-3246,"KOSE R.E. Co.,Ltd.",,65.7,2.33,3.8,✗,✗,✓,監視候補
-3241,"WILL,Co.,Ltd.",,64.1,1.73,2.5,✗,✗,✓,監視候補
-323A,Flier Inc.,,10.2,1.17,16.5,✗,✗,✗,監視候補
-3238,"Central General Development Co., Ltd.",,31.4,1.22,5.6,✗,✗,✗,監視候補
-3237,"Intrance Co., Ltd.",,30.7,0.22,11.9,✗,✗,✗,監視候補
-3236,"Properst Co., Ltd.",,94.2,0.33,7.1,✗,✗,✗,監視候補
-3224,"General Oyster, Inc.",,32.8,0.91,7.8,✗,✗,✓,監視候補
-3223,"SLD Entertainment, Inc.",,14.9,1.11,4.7,✗,✗,✓,監視候補
-3204,Toabo Corporation,,41.4,0.53,3.0,✗,✗,✓,監視候補
-3202,"Daitobo Co., Ltd.",,37.3,0.66,5.0,✗,✗,✓,監視候補
-3195,"Generation Pass Co.,Ltd.",,32.6,0.43,12.4,✗,✗,✗,監視候補
-3192,"Shirohato Co., Ltd.",,12.2,0.16,3.9,✗,✗,✓,監視候補
-3190,"HOTMAN Co.,Ltd.",,41.8,1.0,5.0,✗,✗,✓,監視候補
-3189,Anap Holdings Inc.,,61.5,0.66,18.2,✗,✗,✗,監視候補
-3359,"cotta CO.,LTD",,47.5,0.32,5.2,✗,✗,✓,監視候補
-3358,"Trailhead Global Holdings,Inc.",,31.0,1.43,12.3,✗,✗,✓,監視候補
-3352,"Buffalo Co.,Ltd.",,40.4,1.0,6.8,✗,✗,✓,監視候補
-334A,"Visual Processing Japan Co., Ltd.",,33.2,2.07,7.8,✗,✗,✓,監視候補
-3326,"Runsystem Co.,Ltd.",,29.3,0.73,4.8,✗,✗,✓,監視候補
-3323,"Recomm Co., Ltd.",,67.3,0.46,13.7,✗,✗,✗,監視候補
-3320,Cross Plus Inc.,,95.6,2.32,3.5,✗,✗,✓,監視候補
-331A,Medix Inc.,,33.9,0.14,4.6,✗,✗,✓,監視候補
-3317,"Flying Garden Co., Ltd.",,42.5,0.65,2.3,✗,✗,✓,監視候補
-330A,TalentX Inc.,,17.6,4.5,10.9,✗,✗,✗,監視候補
-3293,"AZUMA HOUSE Co., Ltd.",,60.8,1.9,4.7,✗,✗,✓,監視候補
-3286,TRUST Holdings Inc.,,29.6,0.64,3.1,✗,✗,✓,監視候補
-3280,"STrust Co.,Ltd.",,62.3,0.37,9.1,✗,✗,✗,監視候補
-3267,"Phil Company, Inc.",,30.9,0.61,11.7,✗,✗,✗,監視候補
-3266,Fund Creation Group Company Limited,,27.5,1.05,2.9,✗,✗,✓,監視候補
-3261,"GRANDES, Inc.",,15.0,0.52,9.5,✗,✗,✓,監視候補
-3440,"NISSO GROUP Co.,Ltd.",,50.1,0.24,6.4,✗,✗,✓,監視候補
-3439,Mitsuchi Corporation,,30.3,1.01,3.6,✗,✗,✓,監視候補
-3437,"Tokuden Co., Ltd.",,43.6,0.61,6.3,✗,✗,✓,監視候補
-3423,SE Corporation,,72.8,0.68,2.6,✗,✗,✓,監視候補
-3422,"J-MAX Co.,Ltd.",,54.2,0.34,9.7,✗,✗,✓,監視候補
-3416,PIXTA Inc.,,14.9,1.86,14.5,✗,✗,✗,監視候補
-340A,"zig-zag,Inc.",,17.8,1.12,7.8,✗,✗,✓,監視候補
-3409,"Kitabo Co.,Ltd",,22.4,0.14,9.0,✗,✗,✗,監視候補
-339A,"Progress Technologies Group, Inc.",,56.0,0.65,7.4,✗,✗,✓,監視候補
-3396,Felissimo Corporation,,59.9,1.13,1.1,✗,✗,✓,監視候補
-3386,"Cosmo Bio Company,Limited",,69.6,0.42,2.3,✗,✗,✓,監視候補
-3377,BIKE O & COMPANY Ltd.,,64.0,0.39,6.2,✗,✗,✓,監視候補
-3375,Zoa Corporation,,20.2,3.02,13.3,✗,✗,✗,監視候補
-3372,"KANMONKAI Co., Ltd.",,27.8,0.89,4.0,✗,✗,✓,監視候補
-3370,"FUJITA CORPORATION Co.,Ltd.",,16.6,1.35,9.3,✗,✗,✗,監視候補
-335A,Mirairo Inc.,,30.1,1.3,14.9,✗,✗,✗,監視候補
-3557,"United & Collective Co., Ltd.",,20.7,0.91,2.0,✗,✗,✓,監視候補
-3550,"STUDIO ATAO Co., Ltd.",,27.9,0.93,5.3,✗,✗,✗,監視候補
-3538,WILLPLUS Holdings Corporation,,80.8,0.89,5.9,✗,✗,✓,監視候補
-3537,"Shoei Yakuhin Co.,Ltd.",,59.4,0.91,4.2,✗,✗,✓,監視候補
-3536,"Axas Holdings Co.,Ltd.",,36.4,0.39,1.7,✗,✗,✓,監視候補
-352A,"LOIVE Co.,Ltd.",,62.1,13.48,6.9,✗,✗,✗,監視候補
-3524,"Nitto Seimo Co., Ltd.",,38.0,0.61,3.0,✗,✗,✓,監視候補
-3521,"Thermae-Yu Holdings Co., Ltd.",,40.5,1.01,4.8,✗,✗,✓,監視候補
-3495,"Koryojyuhan Co., Ltd.",,63.8,0.55,4.1,✗,✗,✓,監視候補
-3494,"Mullion Co., Ltd.",,27.1,0.56,7.5,✗,✗,✓,監視候補
-3490,"Azplanning Co.,Ltd.",,51.3,1.99,7.9,✗,✗,✗,監視候補
-3477,"FORLIFE Co., Ltd.",,28.8,0.59,3.6,✗,✗,✓,監視候補
-3474,"G-Factory Co.,Ltd.",,53.8,0.81,12.2,✗,✗,✗,監視候補
-3469,"Dualtap Co., Ltd.",,35.5,0.46,1.4,✗,✗,✓,監視候補
-3461,"Palma Co., Ltd.",,41.1,0.39,7.6,✗,✗,✓,監視候補
-3446,JTEC Corporation,,70.9,0.47,16.1,✗,✗,✗,監視候補
-365A,"Izawa Towel Co.,Ltd.",,67.4,0.88,4.7,✗,✗,✓,監視候補
-3645,"Medical Net, Inc.",,19.7,1.18,5.5,✗,✗,✓,監視候補
-3641,"Papyless Co., Ltd.",,76.7,0.58,3.1,✗,✗,✓,監視候補
-3639,Voltage Incorporation,,12.8,0.13,4.8,✗,✗,✓,監視候補
-3634,Sockets Inc.,,15.3,0.3,16.1,✗,✗,✗,監視候補
-3627,Tecmira Holdings Inc.,,27.5,0.71,6.8,✗,✗,✓,監視候補
-3625,Techfirm Holdings Inc.,,51.3,0.39,6.2,✗,✗,✓,監視候補
-3623,Billing System Corporation,,67.3,0.39,11.5,✗,✗,✗,監視候補
-3622,Netyear Group Corporation,,32.6,1.09,7.7,✗,✗,✗,監視候補
-3607,"Kuraudia Holdings Co.,Ltd.",,29.9,1.35,6.5,✗,✗,✗,監視候補
-3598,"Yamaki Co.,Ltd.",,20.6,1.42,4.9,✗,✗,✓,監視候補
-3583,AuBEX CORPORATION,,31.7,0.39,2.7,✗,✗,✓,監視候補
-3577,Tokai Senko K.K.,,27.9,0.66,7.2,✗,✗,✓,監視候補
-3571,"Sotoh Co., Ltd.",,84.2,0.47,5.5,✗,✗,✓,監視候補
-3566,"Uniform Next Co., Ltd.",,59.3,0.72,8.3,✗,✗,✗,監視候補
-3559,p-ban.com Corp.,,19.3,0.34,6.5,✗,✗,✓,監視候補
-3750,ADR Biomedical Holdings Inc.,,71.5,0.97,5.1,✗,✗,✓,監視候補
-3744,SIOS Corporation,,54.1,14.35,11.0,✗,✗,✗,監視候補
-3710,"Jorudan Co.,Ltd.",,30.4,0.31,4.9,✗,✗,✓,監視候補
-369A,"A-tie Co.,Ltd.",,99.4,0.74,9.7,✗,✗,✓,監視候補
-3698,"CRI Middleware Co., Ltd.",,49.6,0.78,6.9,✗,✗,✓,監視候補
-3695,"GMO Product Platform, Inc.",,66.5,0.24,17.7,✗,✗,✗,監視候補
-3691,"DIGITAL PLUS, Inc.",,59.5,0.2,16.0,✗,✗,✗,監視候補
-3690,YRGLM Inc.,,30.2,0.67,3.0,✗,✗,✓,監視候補
-3686,DLE Inc.,,18.2,1.1,10.5,✗,✗,✗,監視候補
-3682,"Encourage Technologies Co., Ltd.",,44.5,0.63,11.9,✗,✗,✗,監視候補
-3680,"Hottolink, Inc.",,28.2,0.13,14.3,✗,✗,✗,監視候補
-3675,Cross Marketing Group Inc.,,98.6,0.88,4.0,✗,✗,✓,監視候補
-3674,"Aucfan Co., Ltd.",,31.5,0.35,3.0,✗,✗,✓,監視候補
-3672,AltPlus Holdings Inc.,,18.2,0.19,15.4,✗,✗,✗,監視候補
-3671,"Softmax Co., Ltd",,61.1,1.45,9.0,✗,✗,✗,監視候補
-3664,Wize Inc.,,15.2,0.28,14.3,✗,✗,✗,監視候補
-3841,Jedat Inc.,,46.7,1.41,17.2,✗,✗,✗,監視候補
-3840,VIXTON Corporation,,48.0,0.27,8.9,✗,✗,✗,監視候補
-3839,"ODK Solutions Company, Ltd.",,53.2,0.92,3.9,✗,✗,✓,監視候補
-3826,System Integrator Corp.,,53.6,0.3,1.4,✗,✗,✓,監視候補
-3816,"Daiwa Computer Co., Ltd.",,41.0,0.3,10.6,✗,✗,✓,監視候補
-3815,"Media Kobo, Inc.",,53.1,1.15,12.5,✗,✗,✗,監視候補
-3804,System D Inc.,,85.5,0.56,3.2,✗,✗,✓,監視候補
-3803,Image Information Inc.,,20.5,0.34,12.1,✗,✗,✗,監視候補
-3802,"Ecomic Co., Ltd",,16.8,1.52,5.4,✗,✗,✓,監視候補
-3799,Keyware Solutions Inc.,,89.7,0.56,6.1,✗,✗,✓,監視候補
-3796,"e-Seikatsu Co.,Ltd.",,47.9,1.12,11.3,✗,✗,✗,監視候補
-378A,"Hit Co., Ltd.",,82.2,0.54,15.0,✗,✗,✓,監視候補
-3768,Riskmonster.com,,40.0,0.58,3.1,✗,✗,✓,監視候補
-3766,"Systems Design Co., Ltd.",,50.6,0.31,13.5,✗,✗,✗,監視候補
-3760,"CAVE Interactive CO.,LTD.",,53.4,0.65,12.6,✗,✗,✗,監視候補
-3758,Aeria Inc.,,46.7,0.4,2.6,✗,✗,✓,監視候補
-3927,Fuva Brain Limited,,51.1,0.5,15.0,✗,✗,✗,監視候補
-3920,"Internetworking and Broadband Consulting Co.,Ltd.",,89.0,0.15,18.5,✗,✗,✗,監視候補
-3913,"GreenBee, Inc.",,15.0,0.29,7.7,✗,✗,✓,監視候補
-3912,"Mobile Factory, Inc.",,73.1,0.74,6.9,✗,✗,✓,監視候補
-3911,Aiming Inc.,,90.5,0.21,11.1,✗,✗,✓,監視候補
-3910,MKSystem Corporation,,19.2,1.41,12.8,✗,✗,✗,監視候補
-3904,KAYAC Inc.,,60.7,1.78,6.0,✗,✗,✓,監視候補
-3896,"Awa Paper & Technological Company, Inc.",,46.9,3.63,13.6,✗,✗,✗,監視候補
-3895,Havix Corporation,,35.3,0.57,6.0,✗,✗,✓,監視候補
-3892,"Okayama Paper Industries Co., Ltd.",,73.9,1.1,4.0,✗,✗,✓,監視候補
-387A,"Fuller, Inc.",,12.8,0.86,5.2,✗,✗,✓,監視候補
-3878,Tomoegawa Corporation,,87.0,0.14,8.6,✗,✗,✓,監視候補
-386A,"Minoya Co., Ltd.",,40.1,0.62,7.3,✗,✗,✓,監視候補
-3851,"Nippon Ichi Software, Inc.",,45.1,0.55,6.0,✗,✗,✓,監視候補
-3848,"Data Applications Company, Limited",,58.5,2.85,10.6,✗,✗,✗,監視候補
-3842,"Nextgen,Inc.",,44.2,0.39,19.4,✗,✗,✓,監視候補
-3967,"Eltes Co.,Ltd.",,49.3,0.09,18.6,✗,✗,✗,監視候補
-3965,"Capital Asset Planning, Inc.",,60.2,2.05,17.8,✗,✗,✗,監視候補
-3958,"Sasatoku Printing Co.,Ltd.",,30.0,0.06,3.3,✗,✗,✓,監視候補
-3955,"IMURA & Co.,Ltd.",,82.2,1.95,1.2,✗,✗,✓,監視候補
-3953,"Ohmura Shigyo Co.,Ltd.",,29.9,0.69,12.2,✗,✗,✓,監視候補
-3948,"Hikari Business Form Co., Ltd.",,60.9,1.08,1.9,✗,✗,✓,監視候補
-3945,"Superbag Company, Limited",,28.7,0.94,4.3,✗,✗,✓,監視候補
-3944,"Furubayashi Shiko Co.,Ltd.",,33.9,1.29,7.1,✗,✗,✗,監視候補
-3940,"Nomura System Corporation Co, Ltd.",,55.4,0.92,3.3,✗,✗,✓,監視候補
-3936,"Globalway, Inc.",,44.8,0.37,12.0,✗,✗,✗,監視候補
-3935,"Edia Co., Ltd.",,40.7,0.39,7.9,✗,✗,✓,監視候補
-3933,"CHIeru Co.,Ltd.",,38.2,1.56,5.4,✗,✗,✓,監視候補
-3931,VALUE GOLF Inc.,,26.6,0.66,5.5,✗,✗,✓,監視候補
-3930,"Hatena Co., Ltd.",,21.7,1.38,8.8,✗,✗,✗,監視候補
-3929,"Socialwire Co., Ltd.",,27.6,0.24,19.5,✗,✗,✓,監視候補
-3928,Mynet Inc.,,15.0,0.33,11.4,✗,✗,✗,監視候補
-4020,Betrend Corporation,,17.5,3.12,18.3,✗,✗,✗,監視候補
-4019,"Stmn, Inc.",,55.9,1.23,8.0,✗,✗,✗,監視候補
-4017,Creema Ltd.,,11.8,0.19,7.2,✗,✗,✓,監視候補
-4016,"MIT Holdings Co., Ltd.",,15.6,0.37,12.3,✗,✗,✓,監視候補
-4015,Paycloud Holdings Inc.,,56.5,0.8,17.7,✗,✗,✗,監視候補
-4014,"Karadanote, Inc.",,32.0,0.89,12.4,✗,✗,✗,監視候補
-4012,"Axis Co.,Ltd.",,70.9,0.55,7.9,✗,✗,✓,監視候補
-3998,"SuRaLa Net Co.,Ltd.",,10.8,1.78,12.1,✗,✗,✗,監視候補
-3996,Signpost Corporation,,28.6,0.25,3.8,✗,✗,✓,監視候補
-3991,"Wantedly, Inc.",,71.6,0.66,11.9,✗,✗,✗,監視候補
-3987,Ecomott Inc.,,31.1,0.35,10.3,✗,✗,✓,監視候補
-3986,"bBreak Systems Company, Limited",,23.1,0.36,7.7,✗,✗,✓,監視候補
-3985,TEMONA.inc.,,18.8,1.25,1.7,✗,✗,✓,監視候補
-3981,Beaglee Inc.,,59.4,0.9,7.2,✗,✗,✓,監視候補
-3974,SCAT Inc.,,16.0,0.13,5.5,✗,✗,✓,監視候補
-3970,Innovation Inc.,,23.2,0.85,13.0,✗,✗,✓,監視候補
-4102,"Maruo Calcium Co., Ltd.",,32.1,4.78,5.7,✗,✗,✓,監視候補
-4098,"Titan Kogyo, Ltd.",,23.2,0.51,3.2,✗,✗,✓,監視候補
-407A,"Unicon Holdings Co., Ltd.",,73.7,1.33,10.4,✗,✗,✗,監視候補
-4076,"CNS Co.,Ltd",,54.4,0.3,7.7,✗,✗,✗,監視候補
-4075,"Brains Technology, Inc.",,63.0,0.83,17.6,✗,✗,✗,監視候補
-4074,"LaKeel, Inc.",,46.8,0.21,6.7,✗,✗,✓,監視候補
-4073,"Global Communication Planning Co.,Ltd.",,13.3,0.08,10.1,✗,✗,✓,監視候補
-4068,Basis Corporation,,31.1,1.16,10.2,✗,✗,✗,監視候補
-4060,rakumo Inc.,,70.0,2.32,13.8,✗,✗,✗,監視候補
-4057,"Interfactory, Inc.",,16.1,0.2,19.8,✗,✗,✗,監視候補
-4056,Neural Group Inc.,,29.2,1.89,16.3,✗,✗,✗,監視候補
-4055,T&S Group Inc.,,93.5,0.85,14.3,✗,✗,✗,監視候補
-4054,"Japan PropTech Co.,Ltd.",,70.6,0.37,2.6,✗,✗,✓,監視候補
-4052,Ficha Inc.,,35.0,0.32,17.0,✗,✗,✗,監視候補
-4040,"Nankai Chemical Company,Limited",,81.0,0.38,11.3,✗,✗,✗,監視候補
-4031,Katakura & Co-op Agri Corporation,,94.9,0.72,12.3,✗,✗,✗,監視候補
-4198,"TENDA Co.,LTD.",,25.7,0.68,6.1,✗,✗,✓,監視候補
-4197,"Asmarq Co., Ltd.",,26.1,0.35,16.8,✗,✗,✗,監視候補
-4196,Neo Marketing Inc.,,35.1,0.19,7.0,✗,✗,✗,監視候補
-4179,G-NEXT Inc.,,14.2,0.39,14.7,✗,✗,✗,監視候補
-4177,"i-plug,Inc.",,53.0,0.53,5.2,✗,✗,✓,監視候補
-4176,coconala Inc.,,62.3,0.28,10.9,✗,✗,✗,監視候補
-4172,"Hi-CRATES CO.,LTD.",,40.7,0.91,3.9,✗,✗,✓,監視候補
-4170,"Kaizen Platform, Inc.",,20.9,0.35,8.8,✗,✗,✓,監視候補
-416A,"Fuji United Holdings Company,Ltd.",,80.3,0.28,4.2,✗,✗,✓,監視候補
-4168,"Yappli, Inc.",,86.1,1.28,11.8,✗,✗,✗,監視候補
-4167,Kokopelli Inc.,,20.4,0.22,12.0,✗,✗,✓,監視候補
-4166,Cacco Inc.,,20.8,0.1,17.0,✗,✗,✗,監視候補
-415A,"GMO TECH Holdings, Inc.",,78.9,0.97,14.4,✗,✗,✗,監視候補
-4124,Osaka Yuka Industry Ltd.,,38.2,0.76,17.6,✗,✗,✗,監視候補
-4120,"Sugai Chemical Industry Co., Ltd.",,42.2,0.06,11.3,✗,✗,✗,監視候補
-410A,"GMO Commerce, Inc.",,90.6,0.89,17.8,✗,✗,✗,監視候補
-4287,Just Planning Inc.,,57.3,0.23,7.2,✗,✗,✗,監視候補
-4284,"SOLXYZ Co., Ltd.",,84.3,0.9,6.7,✗,✗,✓,監視候補
-4274,"Hosoya Pyro-Engineering Co., Ltd.",,45.0,0.2,10.6,✗,✗,✗,監視候補
-4270,BeeX Inc.,,41.7,0.1,7.0,✗,✗,✓,監視候補
-4265,Institution for a Global Society Corporation,,10.4,0.62,13.2,✗,✗,✗,監視候補
-4262,"NIFTY Lifestyle Co., Ltd.",,87.2,1.95,6.2,✗,✗,✓,監視候補
-4261,"AsiaQuest Co., Ltd.",,38.7,0.88,8.0,✗,✗,✗,監視候補
-4256,"CYND Co., Ltd.",,78.9,1.66,17.6,✗,✗,✗,監視候補
-4247,"POVAL KOGYO Co., Ltd.",,38.2,0.74,4.4,✗,✗,✓,監視候補
-4245,"Daiki Axis Co., Ltd.",,98.7,2.48,9.3,✗,✗,✓,監視候補
-4243,"Nix, Inc.",,19.0,0.05,4.3,✗,✗,✓,監視候補
-4242,Takagi Seiko Corporation,,47.9,0.72,2.9,✗,✗,✓,監視候補
-4241,atect corporation,,26.5,0.55,9.1,✗,✗,✓,監視候補
-4237,Fujipream Corporation,,96.3,0.58,8.3,✗,✗,✗,監視候補
-4235,"Ultrafabrics Holdings Co.,Ltd.",,95.5,1.49,8.6,✗,✗,✗,監視候補
-4199,WonderPlanet Inc.,,16.8,2.05,5.2,✗,✗,✗,監視候補
-4380,M - mart Inc.,,62.1,0.48,3.7,✗,✗,✗,監視候補
-4379,Photosynth inc.,,74.2,0.38,12.0,✗,✗,✓,監視候補
-4378,CINC Corp.,,11.0,0.38,13.2,✗,✗,✓,監視候補
-4376,Kufu Company Holdings Inc.,,94.7,0.17,18.1,✗,✗,✗,監視候補
-4374,Robot Payment Inc.,,84.1,0.54,6.4,✗,✗,✓,監視候補
-4372,"YMIRLINK,Inc.",982.0,37.6,0.15,10.9,✓,✓,✗,監視候補
-4361,"Kawaguchi Chemical Industry Co., Ltd",,19.4,0.42,4.6,✗,✗,✓,監視候補
-4360,"MANAC Chemical Partners Co.,Ltd",,71.7,0.42,7.3,✗,✗,✓,監視候補
-4356,"Applied Technology Co., Ltd.",,96.9,2.7,12.0,✗,✗,✗,監視候補
-4351,Yamada Servicer Synthetic Office,,30.9,0.54,6.8,✗,✗,✓,監視候補
-4346,Nexyz. Group Corporation,,99.0,0.29,7.7,✗,✗,✗,監視候補
-4341,Seiryo Electric Corporation,,30.4,0.62,2.3,✗,✗,✓,監視候補
-4335,"IPS Holdings Co., Ltd.",,26.2,0.74,9.1,✗,✗,✓,監視候補
-4334,"YUKE'S Co.,Ltd.",,31.1,1.49,4.2,✗,✗,✓,監視候補
-4317,Ray Corporation,,66.1,1.24,13.9,✗,✗,✓,監視候補
-4308,J-Stream Inc.,,89.5,1.84,5.9,✗,✗,✓,監視候補
-4437,"gooddays holdings, Inc.",,49.4,0.74,18.0,✗,✗,✗,監視候補
-4436,"MINKABU THE INFONOID, Inc.",,83.1,0.71,10.0,✗,✗,✗,監視候補
-4430,"Tokai Soft Co., Ltd.",,78.8,1.92,6.2,✗,✗,✓,監視候補
-442A,"Classico, Inc.",,14.0,0.43,14.9,✗,✗,✗,監視候補
-4429,"Ricksoft Co., Ltd.",,28.3,0.14,4.4,✗,✗,✓,監視候補
-4428,sinops Inc.,,37.4,1.16,8.1,✗,✗,✓,監視候補
-4427,"EduLab, Inc.",,19.0,1.22,15.9,✗,✗,✓,監視候補
-4424,"Amazia,inc.",,13.8,0.08,7.4,✗,✗,✗,監視候補
-4421,"D. I. System Co., Ltd.",,24.8,0.18,4.2,✗,✗,✓,監視候補
-4416,True Data Inc.,,14.9,0.46,8.7,✗,✗,✓,監視候補
-4415,"Broad Enterprise Co.,Ltd.",,65.6,0.5,4.1,✗,✗,✓,監視候補
-4414,"FLECT Co., Ltd.",,51.0,1.03,8.0,✗,✗,✓,監視候補
-4406,"New Japan Chemical Co., Ltd.",,98.4,1.02,7.1,✗,✗,✓,監視候補
-4397,TeamSpirit Inc.,,53.3,0.54,7.6,✗,✗,✓,監視候補
-4394,"eXmotion Co., Ltd.",,38.4,0.75,7.7,✗,✗,✓,監視候補
-4391,"Logizard Co., Ltd.",,33.6,0.52,3.5,✗,✗,✗,監視候補
-4495,"i Cubed Systems, Inc.",,90.2,0.76,4.7,✗,✗,✓,監視候補
-4492,Genetec Corporation,,35.3,0.91,8.3,✗,✗,✗,監視候補
-4491,"Computer Management Co., Ltd.",,60.9,0.7,3.4,✗,✗,✓,監視候補
-4490,VisasQ Inc.,,50.2,1.46,13.0,✗,✗,✓,監視候補
-4488,AI inside Inc.,,73.0,2.35,10.8,✗,✗,✗,監視候補
-4487,"Spacemarket,Inc.",,20.3,0.98,10.3,✗,✗,✗,監視候補
-4486,Unite and Grow Inc.,,57.4,0.77,5.7,✗,✗,✓,監視候補
-4484,"Lancers, Inc.",,41.8,0.75,13.9,✗,✗,✗,監視候補
-4476,AI CROSS Inc.,,44.3,0.9,6.9,✗,✗,✗,監視候補
-4450,"Power Solutions, Ltd.",,71.1,0.98,2.8,✗,✗,✓,監視候補
-4447,"PBsystems,Inc.",,29.8,1.11,8.7,✗,✗,✓,監視候補
-4446,Link-U Group Inc.,,94.7,0.72,14.7,✗,✗,✗,監視候補
-4445,Living Technologies Inc.,,46.1,3.13,17.2,✗,✗,✓,監視候補
-4444,INFONET GROUP inc.,,21.1,0.52,5.2,✗,✗,✓,監視候補
-4442,"Valtes Holdings Co.,Ltd.",,87.4,0.29,16.5,✗,✗,✗,監視候補
-4440,WITZ Corporation,,61.0,0.45,12.7,✗,✗,✗,監視候補
-4625,"Atomix Co.,Ltd.",,46.1,0.93,4.4,✗,✗,✓,監視候補
-4624,"Isamu Paint Co., Ltd.",,86.1,1.09,9.4,✗,✗,✗,監視候補
-4623,Asahipen Corporation,,67.8,0.31,3.4,✗,✗,✓,監視候補
-4616,"Kawakami Paint Mfg.Co.,Ltd.",,31.5,0.55,6.4,✗,✗,✗,監視候補
-4615,"Shinto Paint Company, Limited",,48.7,0.38,10.6,✗,✗,✓,監視候補
-4596,"Kubota Pharmaceutical Holdings Co., Ltd.",,85.9,0.57,8.3,✗,✗,✓,監視候補
-4584,Kidswell Bio Corporation,,75.9,1.09,19.0,✗,✗,✗,監視候補
-4572,"Carna Biosciences, Inc.",,74.9,0.81,16.5,✗,✗,✗,監視候補
-4571,"Nano Holdings, Inc.",,72.8,0.9,16.4,✗,✗,✗,監視候補
-4570,"Immuno-Biological Laboratories Co., Ltd.",,88.1,0.62,11.9,✗,✗,✗,監視候補
-4564,"OncoTherapy Science, Inc.",,65.3,0.95,14.3,✗,✗,✗,監視候補
-4558,"Chukyoiyakuhin Co.,Ltd.",,19.2,0.87,2.3,✗,✗,✓,監視候補
-4539,"Nippon Chemiphar Co., Ltd.",,55.4,0.05,9.1,✗,✗,✓,監視候補
-4531,"Yuki Gosei Kogyo Co., Ltd.",,76.9,1.08,17.0,✗,✗,✗,監視候補
-4524,"Morishita Jintan Co., Ltd.",,92.7,0.48,2.7,✗,✗,✓,監視候補
-4496,Commerce One Holdings Inc.,,47.3,0.8,14.4,✗,✗,✓,監視候補
-4736,Nippon RAD Inc.,,29.9,1.49,8.1,✗,✗,✓,監視候補
-4735,"Kyoshin Co., Ltd.",,19.2,0.28,5.9,✗,✗,✓,監視候補
-472A,Mirrativ Inc.,,91.7,6.52,13.8,✗,✗,✗,監視候補
-4728,"Tose Co., Ltd.",,47.8,0.38,2.8,✗,✗,✓,監視候補
-4720,"Johnan Academic Preparatory Institute, Inc.",,19.2,0.77,2.6,✗,✗,✓,監視候補
-4707,KITAC Corporation,,17.3,0.18,7.3,✗,✗,✓,監視候補
-4705,CLIP Corporation,,28.9,0.5,6.5,✗,✗,✓,監視候補
-4679,"TAYA Co.,Ltd.",,18.8,0.53,6.5,✗,✗,✓,監視候補
-4678,"SHUEI YOBIKO Co., Ltd.",,22.0,0.88,1.2,✗,✗,✓,監視候補
-4673,"Kawasaki Geological Engineering Co., Ltd.",,35.5,0.49,9.0,✗,✗,✓,監視候補
-4664,Japan Reliance Service Corporation,,27.3,0.23,17.9,✗,✗,✗,監視候補
-4657,"Environmental Control Center Co.,Ltd.",,16.2,0.74,6.7,✗,✗,✓,監視候補
-4650,"SD ENTERTAINMENT,Inc.",,25.4,2.34,2.2,✗,✗,✓,監視候補
-4645,"Ichishin Holdings Co.,Ltd.",,35.9,0.55,4.8,✗,✗,✓,監視候補
-4642,"Original Engineering Consultants Co., Ltd.",,80.3,0.56,5.2,✗,✗,✓,監視候補
-463A,"INTELLEX HOLDINGS Co.,Ltd.",,80.0,0.67,11.0,✗,✗,✗,監視候補
-4829,"Nihon Enterprise Group Co., Ltd.",,42.4,0.73,6.1,✗,✗,✓,監視候補
-4814,Nextware Ltd.,,18.6,0.19,8.4,✗,✗,✗,監視候補
-4811,DreamArts Corporation,,98.2,0.53,11.0,✗,✗,✗,監視候補
-480A,"LiB Consulting co.,ltd",,63.6,0.9,13.8,✗,✗,✗,監視候補
-479A,"PRONI, Inc.",,53.2,0.46,18.4,✗,✗,✗,監視候補
-478A,Hutzper Inc.,,74.4,0.11,18.3,✗,✗,✗,監視候補
-477A,"Startline CO.,LTD.",,21.7,0.16,8.9,✗,✗,✗,監視候補
-4777,Gala Incorporated,,33.3,0.75,13.3,✗,✗,✗,監視候補
-4772,"SM ENTERTAINMENT JAPAN Co.,Ltd.",,69.5,0.55,3.4,✗,✗,✓,監視候補
-4769,"Ic Co., Ltd.",,90.1,4.34,13.5,✗,✗,✗,監視候補
-4766,"PA Co., Ltd.",,21.9,1.04,9.3,✗,✗,✗,監視候補
-4762,XNET Corporation,,83.7,0.72,5.8,✗,✗,✓,監視候補
-475A,"GIMIC Co., Ltd.",,24.4,0.62,14.3,✗,✗,✓,監視候補
-4754,TOSNET Corporation,,75.3,0.22,14.7,✗,✗,✗,監視候補
-4752,Showa System Engineering Corporation,,69.8,1.17,5.1,✗,✗,✓,監視候補
-4750,"Daisan Co., Ltd.",,31.3,1.18,6.7,✗,✗,✓,監視候補
-4932,"Almado, Inc.",,65.9,1.06,7.6,✗,✗,✗,監視候補
-4929,"Adjuvant Holdings Co.,Ltd.",,60.0,1.25,3.1,✗,✗,✓,監視候補
-4926,"C'BON COSMETICS Co.,Ltd.",,53.4,1.66,1.9,✗,✗,✓,監視候補
-4925,"HABA Laboratories,Inc.",,61.6,0.62,2.2,✗,✗,✓,監視候補
-4920,"Nippon Shikizai, Inc.",,21.7,0.58,1.8,✗,✗,✓,監視候補
-4918,Ivy Cosmetics Corporation,,36.6,0.87,17.5,✗,✗,✗,監視候補
-4896,"K Pharma,Inc.",,84.5,0.71,8.6,✗,✗,✗,監視候補
-4893,Noile-Immune Biotech Inc.,,38.2,0.73,13.5,✗,✗,✗,監視候補
-4892,Cyfuse Biomedical K.K.,,50.7,2.26,18.1,✗,✗,✗,監視候補
-4891,"TMS Co., Ltd.",,70.9,0.87,15.2,✗,✗,✗,監視候補
-4885,Muromachi Chemicals Inc.,,31.9,0.08,2.7,✗,✗,✓,監視候補
-4882,Perseus Proteomics Inc.,,19.9,0.69,16.5,✗,✗,✗,監視候補
-4881,FunPep Company Limited,,25.8,0.68,18.6,✗,✗,✗,監視候補
-4845,"Scala, Inc.",,56.2,0.57,3.4,✗,✗,✓,監視候補
-483A,"Tera Technology, Inc.",,33.9,0.18,5.3,✗,✗,✓,監視候補
-4833,"Def consulting, inc.",,30.5,0.13,16.7,✗,✗,✗,監視候補
-5129,FIXER Inc.,,34.1,0.12,16.0,✗,✗,✓,監視候補
-5126,PORTERS Corporation,,20.3,1.69,6.4,✗,✗,✓,監視候補
-5125,Fines inc.,,18.3,0.72,6.3,✗,✗,✓,監視候補
-5034,"unerry,Inc.",,70.0,1.58,13.1,✗,✗,✗,監視候補
-5033,Nulab Inc.,,76.6,0.22,7.5,✗,✗,✓,監視候補
-5031,Moi Corporation,,56.8,0.73,15.6,✗,✗,✗,監視候補
-5029,circlace Inc,,88.0,0.01,1.4,✗,✗,✓,監視候補
-5025,MERCURY Inc.,,14.9,0.77,5.6,✗,✗,✓,監視候補
-5010,"Nippon Seiro Co., Ltd.",,62.4,0.81,16.2,✗,✗,✗,監視候補
-4990,"Showa Chemical Industry Co., Ltd.",,52.4,0.1,2.9,✗,✗,✓,監視候補
-4976,"Toyo Drilube Co., Ltd.",,62.6,0.06,3.7,✗,✗,✓,監視候補
-4960,"Chemipro Kasei Kaisha, Ltd.",,79.8,1.69,18.4,✗,✗,✗,監視候補
-4937,Waqoo Inc.,,79.2,1.42,17.3,✗,✗,✓,監視候補
-4936,AXXZIA Inc.,,66.6,0.47,8.9,✗,✗,✗,監視候補
-4935,"Liberta Co.,Ltd.",,42.0,0.24,13.2,✗,✗,✗,監視候補
-4934,"Premier Anti-Aging Co., Ltd.",,42.8,1.53,6.7,✗,✗,✓,監視候補
-5258,Transaction Media Networks Inc.,,87.0,0.48,16.0,✗,✗,✗,監視候補
-5257,"Nova System Co.,Ltd.",,36.1,1.73,14.9,✗,✗,✗,監視候補
-5256,"Fusic Co., Ltd.",,36.7,0.15,12.5,✗,✗,✗,監視候補
-5250,"GMO Prime Strategy Co.,Ltd.",,36.5,0.15,17.4,✗,✗,✓,監視候補
-5248,"TECHNOLOGIES, Inc.",,83.6,1.77,19.3,✗,✗,✗,監視候補
-5247,"BTM, Inc.",,14.5,0.81,17.5,✗,✗,✗,監視候補
-5244,"jig.jp Co., Ltd.",,71.3,0.47,15.2,✗,✗,✗,監視候補
-520A,"J-Pharma Co., Ltd.",,78.0,0.49,12.3,✗,✗,✗,監視候補
-519A,Basic Inc.,,13.5,0.69,17.5,✗,✗,✗,監視候補
-5199,"Fuji Latex Co., Ltd.",,24.1,0.19,1.1,✗,✗,✓,監視候補
-5194,"Sagami Rubber Industries Co., Ltd.",,51.5,0.66,8.5,✗,✗,✗,監視候補
-5189,"Sakura Rubber Co., Ltd.",,66.1,2.24,9.9,✗,✗,✓,監視候補
-5187,"Create Medic Co., Ltd.",,85.0,1.14,7.0,✗,✗,✓,監視候補
-5162,Asahi Rubber Inc.,,35.9,0.07,10.7,✗,✗,✓,監視候補
-5137,SmartDrive inc.,,98.6,0.39,12.1,✗,✗,✗,監視候補
-5131,Linkers Corporation,,20.7,0.25,4.9,✗,✗,✓,監視候補
-5542,Shinhokoku Material Corp.,,69.0,0.28,6.1,✗,✗,✓,監視候補
-5527,Property Technologies Inc.,,85.2,0.49,7.0,✗,✗,✗,監視候補
-550A,"Softtex Co.,Ltd.",,20.6,0.23,10.3,✗,✗,✓,監視候補
-549A,"HITO-TO-HITO Holdings Co.,Ltd.",,61.5,0.26,10.2,✗,✗,✗,監視候補
-5491,"Nippon Kinzoku Co., Ltd.",,53.4,1.28,6.0,✗,✗,✓,監視候補
-548A,"SystemEXE,Inc.",,49.9,0.56,10.4,✗,✗,✗,監視候補
-5458,Takasago Tekko K.K.,,43.2,0.2,12.5,✗,✗,✗,監視候補
-5446,"HOKUETSU METAL Co., Ltd.",,36.7,0.45,1.6,✗,✗,✓,監視候補
-542A,Vitabrid Japan Inc.,,54.4,0.58,4.8,✗,✗,✓,監視候補
-5391,A&A Material Corporation,,81.8,0.57,5.4,✗,✗,✗,監視候補
-5368,"Japan Insulation Co., Ltd.",,84.0,0.55,7.0,✗,✗,✓,監視候補
-5355,"Nippon Crucible Co., Ltd.",,46.7,1.49,4.8,✗,✗,✓,監視候補
-5287,"Ito Yogyo Co., Ltd",,22.4,0.84,10.8,✗,✗,✗,監視候補
-5283,"Takamisawa Co., Ltd.",,49.3,0.07,3.7,✗,✗,✓,監視候補
-5279,"Nihon Kogyo Co., Ltd.",,27.3,0.2,6.8,✗,✗,✗,監視候補
-5271,"Toyo Asano Foundation Co., Ltd.",,29.4,0.31,5.9,✗,✗,✓,監視候補
-5695,"Powdertech Co., Ltd.",,64.2,0.35,6.4,✗,✗,✗,監視候補
-5619,MRSO Inc.,,28.8,0.32,5.3,✗,✗,✗,監視候補
-5618,Nyle Inc.,,22.1,1.11,7.0,✗,✗,✗,監視候補
-5616,"Ame Kaze Taiyo, Inc.",,13.3,0.16,6.5,✗,✗,✓,監視候補
-5612,Nippon Chutetsukan K.K.,,47.3,1.1,14.4,✗,✗,✗,監視候補
-5609,Nippon Chuzo K. K.,,52.6,1.16,13.7,✗,✗,✗,監視候補
-5603,Kogi Corporation,,37.9,0.05,2.7,✗,✗,✓,監視候補
-559A,"Umenoyado Brewery Co., Ltd.",,58.5,1.42,7.8,✗,✗,✓,監視候補
-5587,Inbound Platform Corp.,,24.9,1.4,4.6,✗,✗,✓,監視候補
-5580,"Prodelight Co.,Ltd.",,29.1,0.53,11.8,✗,✗,✓,監視候補
-5578,"AR advanced technology, Inc.",,75.3,0.28,19.0,✗,✗,✗,監視候補
-5576,O.B.System Inc.,,73.9,1.44,7.9,✗,✗,✗,監視候補
-5571,"Excite Holdings Co., Ltd.",,48.0,0.55,3.1,✗,✗,✓,監視候補
-5570,"Jenoba Co.,Ltd.",,74.6,2.8,3.6,✗,✗,✓,監視候補
-556A,"INUNEKO-SEIKATSU Co.,Ltd.",,59.2,0.23,7.5,✗,✗,✓,監視候補
-554A,"Batonz Co., Ltd.",,54.8,0.76,15.4,✗,✗,✓,監視候補
-589A,"NEIS Co.,Ltd.",,40.0,0.48,12.7,✗,✗,✗,監視候補
-5891,"SAKIGAKE Holdings Co.,Ltd.",,95.9,1.16,6.0,✗,✗,✓,監視候補
-5888,"Daiwa Cycle Co.,Ltd.",,69.0,0.68,8.8,✗,✗,✗,監視候補
-5884,"KURADASHI.Co.,Ltd.",,65.4,1.15,16.2,✗,✗,✗,監視候補
-5871,SOLIZE Holdings Corporation,,57.2,0.89,11.2,✗,✗,✗,監視候補
-5870,Nalnet Communications Inc.,,43.8,0.2,7.7,✗,✗,✓,監視候補
-5868,Rococo Co. Ltd.,,37.3,2.58,4.2,✗,✗,✓,監視候補
-5867,"es Networks Co., Ltd.",,39.9,5.54,8.1,✗,✗,✗,監視候補
-5843,"Nippon Insure Co., Ltd.",,69.4,0.76,13.1,✗,✗,✗,監視候補
-5820,"Mitsuboshi Co., Ltd.",,32.8,0.82,9.3,✗,✗,✗,監視候補
-5753,"Nippon Shindo Co., Ltd.",,50.6,2.1,3.1,✗,✗,✓,監視候補
-5742,"NIC Autotec, Inc.",,39.2,1.91,3.4,✗,✗,✓,監視候補
-5721,S Crypto Energy Inc.,,65.1,0.22,12.5,✗,✗,✗,監視候補
-5704,JMC Corporation,,15.3,1.83,9.3,✗,✗,✓,監視候補
-5699,"IBOKIN Co.,Ltd.",,46.6,0.94,14.3,✗,✗,✗,監視候補
-5697,"Sanyu Co., Ltd.",,54.6,1.61,9.3,✗,✗,✗,監視候補
-5973,Toami Corporation,,33.7,0.86,5.1,✗,✗,✓,監視候補
-5969,"Lobtex Co., Ltd.",,22.6,1.14,3.9,✗,✗,✓,監視候補
-5967,"Tone Co., Ltd.",,86.1,0.94,4.5,✗,✗,✓,監視候補
-5966,"Kyoto Tool Co., Ltd.",,66.6,0.2,3.0,✗,✗,✓,監視候補
-5962,"Asaka Industrial Co., Ltd.",,25.2,0.19,12.7,✗,✗,✗,監視候補
-5956,"Toso Company, Limited",,52.0,0.31,4.8,✗,✗,✓,監視候補
-5952,Amatei Incorporated,,18.8,0.06,3.2,✗,✗,✓,監視候補
-5950,"Japan Power Fastening Co.,Ltd.",,18.2,0.33,2.7,✗,✗,✓,監視候補
-5940,"Fujisash Co.,Ltd.",,89.1,0.41,6.7,✗,✗,✓,監視候補
-5939,"Otani Kogyo Co.,Ltd.",,32.3,0.51,4.9,✗,✗,✓,監視候補
-5936,"Toyo Shutter Co., Ltd.",,55.5,1.11,3.2,✗,✗,✓,監視候補
-5928,"Almetax Manufacturing Co., Ltd.",,29.2,2.5,3.7,✗,✗,✓,監視候補
-5923,"TAKADAKIKO (Steel Construction) CO.,LTD.",,62.6,0.57,2.4,✗,✗,✓,監視候補
-5915,Komaihaltec Inc.,,93.9,0.07,6.7,✗,✗,✗,監視候補
-5905,Nihon Seikan k.k.,,18.8,0.09,3.7,✗,✗,✓,監視候補
-5900,"Daiken Co.,Ltd.",,45.0,0.5,2.1,✗,✗,✓,監視候補
-6049,ItoKuro Inc.,,51.1,1.01,14.6,✗,✗,✓,監視候補
-6047,Gunosy Inc.,,66.7,1.23,16.4,✗,✗,✗,監視候補
-6046,Linkbal Inc.,,25.0,0.17,9.2,✗,✗,✓,監視候補
-6042,"Nikki Co., Ltd.",,72.9,1.2,13.0,✗,✗,✗,監視候補
-6038,"IID, Inc.",,38.9,0.51,3.4,✗,✗,✓,監視候補
-6034,MRT Inc.,,27.2,2.9,10.0,✗,✗,✗,監視候補
-6033,"Extreme Co.,Ltd.",,85.8,2.03,3.6,✗,✗,✓,監視候補
-6031,Zeta Inc.,,56.2,0.98,5.9,✗,✗,✓,監視候補
-6029,Artra Group Corporation,,19.2,0.6,4.7,✗,✗,✓,監視候補
-6022,Akasaka Diesels Limited,,32.1,0.72,4.0,✗,✗,✓,監視候補
-5994,"Fine Sinter Co., Ltd.",,35.6,0.58,7.0,✗,✗,✓,監視候補
-5990,Super Tool Co. Ltd.,,44.3,0.46,3.0,✗,✗,✓,監視候補
-5987,ONEX Corporation,,24.3,5.18,5.0,✗,✗,✓,監視候補
-5986,"Molitec Steel Co., Ltd.",,53.8,0.79,10.9,✗,✗,✗,監視候補
-5974,"Chugokukogyo Co.,Ltd.",,23.0,0.88,3.2,✗,✗,✗,監視候補
-6171,C.E.Management Integrated Laboratory Co.Ltd,,48.8,0.49,4.1,✗,✗,✓,監視候補
-6158,"Waida Mfg. Co.,Ltd.",,65.9,0.99,4.7,✗,✗,✓,監視候補
-6156,A-One Seimitsu Inc.,,90.7,1.42,3.9,✗,✗,✓,監視候補
-6155,"Takamatsu Machinery Co., Ltd.",,57.9,0.46,4.5,✗,✗,✓,監視候補
-6150,"Takeda Machinery Co., Ltd.",,27.5,0.86,9.5,✗,✗,✗,監視候補
-6138,"Dijet Industrial Co., Ltd.",,52.8,0.23,14.7,✗,✗,✗,監視候補
-6094,"FreakOut Holdings, inc.",,85.5,1.99,15.8,✗,✗,✗,監視候補
-6093,"MITRA Group, Inc.",,63.7,0.96,5.8,✗,✗,✓,監視候補
-6092,"EnBio Holdings, Inc",,52.9,0.49,11.5,✗,✗,✗,監視候補
-6090,"Human Metabolome Technologies, Inc.",,28.2,0.5,9.1,✗,✗,✓,監視候補
-6082,"RIDE ON EXPRESS HOLDINGS Co., Ltd.",,96.0,0.61,4.2,✗,✗,✓,監視候補
-6074,JSS Corporation,,19.8,0.8,4.0,✗,✗,✓,監視候補
-6069,"Trenders, Inc.",,49.9,0.51,7.6,✗,✗,✓,監視候補
-6063,"Emergency Assistance Japan Co., Ltd.",,23.5,0.15,19.0,✗,✗,✗,監視候補
-6059,"UCHIYAMA HOLDINGS Co.,Ltd.",,70.5,0.94,3.2,✗,✗,✓,監視候補
-6054,Livesense Inc.,,26.5,0.33,8.4,✗,✗,✗,監視候補
-6239,Nagaoka International Corporation,,90.9,0.74,7.2,✗,✗,✓,監視候補
-6230,Sanei Ltd.,,91.6,0.39,5.5,✗,✗,✓,監視候補
-6229,Okumura Engineering corp.,,69.1,1.49,11.4,✗,✗,✗,監視候補
-6228,"J.E.T. Co., Ltd.",,83.3,0.25,17.0,✗,✗,✗,監視候補
-621A,不明,,40.1,0.29,11.8,✗,✗,✗,監視候補
-6218,ENSHU Limited,,42.0,0.92,7.3,✗,✗,✗,監視候補
-6195,"Hope, Inc.",,26.6,0.32,3.7,✗,✗,✓,監視候補
-6193,"Virtualex Holdings, Inc.",,29.5,0.29,11.0,✗,✗,✗,監視候補
-6190,"PhoenixBio Co., Ltd.",,11.4,0.21,16.3,✗,✗,✗,監視候補
-6189,Global Kids Company Corp.,,92.1,1.18,4.0,✗,✗,✓,監視候補
-6186,"Ichikura Co., Ltd.",,20.5,1.17,2.5,✗,✗,✓,監視候補
-6185,SMN Corporation,,48.6,0.5,4.8,✗,✗,✓,監視候補
-6182,MetaReal Corporation,,43.8,0.95,9.5,✗,✗,✓,監視候補
-6181,Tameny Inc.,,30.6,0.23,10.8,✗,✗,✗,監視候補
-6180,GMO Media Inc.,,58.1,1.94,16.9,✗,✗,✗,監視候補
-6177,AppBank Inc.,,17.4,0.15,18.3,✗,✗,✗,監視候補
-6343,Freesia Macross Corporation,,63.0,0.16,7.8,✗,✗,✓,監視候補
-6342,"Taihei Machinery Works, Limited",,39.2,2.19,7.4,✗,✗,✓,監視候補
-6338,Takatori Corporation,,68.4,0.47,9.9,✗,✗,✓,監視候補
-6335,"Tokyo Kikai Seisakusho, Ltd.",,38.0,0.1,5.0,✗,✗,✓,監視候補
-6334,"Meiji Machine Co., Ltd.",,48.5,0.25,11.5,✗,✗,✗,監視候補
-6325,"Takakita Co., Ltd.",,48.1,2.01,5.2,✗,✗,✓,監視候補
-6307,"Sansei Co.,Ltd.",,31.7,0.4,10.7,✗,✗,✗,監視候補
-6292,"Kawata Mfg. Co., Ltd.",,58.8,0.53,5.5,✗,✗,✓,監視候補
-6286,Seiko Corporation,,92.8,0.99,3.0,✗,✗,✓,監視候補
-627A,不明,,65.0,0.18,17.9,✗,✗,✗,監視候補
-6276,"SiriusVision Co., Ltd.",,12.5,0.7,9.3,✗,✗,✓,監視候補
-6267,"General Packer Co., Ltd.",,77.4,0.77,11.8,✗,✗,✗,監視候補
-6265,CONVUM Ltd.,,50.7,3.5,7.9,✗,✗,✗,監視候補
-625A,不明,,71.4,0.09,14.3,✗,✗,✓,監視候補
-6248,"Yokota Manufacturing Co., Ltd.",,33.1,0.37,5.6,✗,✗,✓,監視候補
-623A,不明,,46.0,0.36,13.1,✗,✗,✗,監視候補
-6538,Disruptors Inc.,,56.7,0.69,9.0,✗,✗,✓,監視候補
-6537,"Washhouse Co.,Ltd.",,14.2,0.62,11.8,✗,✗,✗,監視候補
-6518,"Sanso Electric Co.,Ltd.",,83.0,0.79,15.4,✗,✗,✗,監視候補
-6497,Hamai Industries Ltd.,,90.9,0.05,11.6,✗,✗,✓,監視候補
-6494,"NFK Holdings Co., Ltd.",,43.9,0.99,9.8,✗,✗,✗,監視候補
-6467,Nichidai Corporation,,35.5,0.7,4.6,✗,✗,✓,監視候補
-6466,"TVE Co., Ltd.",,80.1,0.12,11.5,✗,✗,✗,監視候補
-6428,OIZUMI Corporation,,64.6,0.88,2.1,✗,✗,✓,監視候補
-6424,"Takamisawa Cybernetics Company, Ltd.",,37.7,0.69,10.9,✗,✗,✗,監視候補
-640A,ASNOVA Companies Inc.,,40.3,2.76,11.6,✗,✗,✗,監視候補
-6408,"Ogura Clutch Co.,Ltd.",,67.3,1.15,3.3,✗,✗,✓,監視候補
-6402,"Kanematsu Engineering Co., Ltd.",,73.1,1.99,3.9,✗,✗,✓,監視候補
-6400,"Fuji Seiki Co.,Ltd.",,25.8,0.73,10.2,✗,✗,✗,監視候補
-6396,"Unozawa-gumi Iron Works, Limited",,49.3,1.7,6.8,✗,✗,✗,監視候補
-6380,"Oriental Chain Mfg. Co., Ltd.",,62.4,0.07,2.8,✗,✗,✓,監視候補
-6347,"Placo Co., Ltd.",,19.8,0.27,7.4,✗,✗,✓,監視候補
-6579,"logly,Inc.",,11.5,0.49,13.4,✗,✗,✗,監視候補
-6578,"CORREC Co., Ltd.",,37.9,0.93,5.6,✗,✗,✓,監視候補
-6577,"Bestone.Com Co.,Ltd",,13.7,0.79,18.3,✗,✗,✗,監視候補
-6563,Mirai Works Inc.,,23.0,0.18,7.0,✗,✗,✓,監視候補
-6561,"Hanatour Japan Co., Ltd.",,89.8,0.61,6.3,✗,✗,✓,監視候補
-6560,"LTS, Inc.",,55.9,0.38,13.3,✗,✗,✗,監視候補
-6558,"Cookbiz Co.,Ltd.",,15.3,0.04,16.2,✗,✗,✗,監視候補
-6557,AIAI Group Corporation,,61.4,0.62,13.6,✗,✗,✗,監視候補
-6555,"MS&Consulting Co., Ltd.",,22.7,0.08,12.4,✗,✗,✓,監視候補
-6552,GameWith Inc.,,22.0,0.54,13.9,✗,✗,✗,監視候補
-6551,"Tsunagu Group Holdings, Inc.",,62.9,0.75,13.0,✗,✗,✗,監視候補
-6549,"DM Solutions Co.,Ltd",,47.4,0.3,7.4,✗,✗,✓,監視候補
-6548,Tabikobo Co. Ltd.,,19.8,0.4,15.8,✗,✗,✗,監視候補
-6546,Fulltech Co.Ltd.,,56.9,2.03,3.1,✗,✗,✓,監視候補
-6545,internet infinity Inc.,,44.5,1.02,11.4,✗,✗,✗,監視候補
-6543,Nissen Inc.,,49.6,1.0,3.7,✗,✗,✓,監視候補
-6699,"Diamond Electric Holdings Co., Ltd.",,47.5,1.32,8.3,✗,✗,✗,監視候補
-6694,Zoom Corporation,,32.0,0.68,5.7,✗,✗,✓,監視候補
-6666,River Eletec Corporation,,50.6,1.21,15.4,✗,✗,✗,監視候補
-6664,"Optoelectronics Co., Ltd.",,32.8,0.07,8.9,✗,✗,✗,監視候補
-6663,"Taiyo Technolex Co.,Ltd.",,17.0,0.25,10.5,✗,✗,✗,監視候補
-6662,"Ubiteq, Inc.",,30.0,1.44,6.1,✗,✗,✗,監視候補
-6658,"Shirai Electronics Industrial Co., Ltd.",,87.0,0.35,10.3,✗,✗,✗,監視候補
-6654,"Fuji Electric Industry Co., Ltd.",,57.2,1.57,3.2,✗,✗,✓,監視候補
-6647,"Morio Denki Co., Ltd.",,43.3,0.41,4.6,✗,✗,✓,監視候補
-6635,"Di-Nikko Engineering Co., Ltd.",,37.2,0.42,7.4,✗,✗,✗,監視候補
-6633,Cgs Holdings Inc.,,27.3,0.38,5.1,✗,✗,✓,監視候補
-6615,"UMC Electronics Co., Ltd.",,56.3,0.91,13.3,✗,✗,✗,監視候補
-6614,"Shikino High-Tech CO.,LTD.",,33.0,2.45,10.7,✗,✗,✗,監視候補
-6612,BALMUDA Inc.,,32.7,1.58,6.5,✗,✗,✓,監視候補
-6599,"Ebrains, Inc.",,55.0,0.76,13.7,✗,✗,✗,監視候補
-6580,"Writeup Co.,Ltd.",,39.2,1.67,18.7,✗,✗,✗,監視候補
-6894,"Pulstec Industrial Co., Ltd.",,31.4,0.46,10.7,✗,✗,✓,監視候補
-6888,Acmos Inc.,,49.7,0.8,3.5,✗,✗,✓,監視候補
-6867,Leader Electronics Corporation,,16.7,0.76,8.5,✗,✗,✓,監視候補
-6858,"Ono Sokki Co., Ltd.",,77.1,1.21,4.9,✗,✗,✓,監視候補
-6840,"AKIBA Holdings Co.,Ltd.",,53.4,0.53,10.2,✗,✗,✓,監視候補
-6837,"Kyosha Co., Ltd.",,80.8,0.54,10.3,✗,✗,✗,監視候補
-6822,"Oi Electric Co., Ltd.",,58.7,0.06,1.6,✗,✗,✓,監視候補
-6819,"Izu Shaboten Resort Co.,Ltd",,90.3,1.43,2.1,✗,✗,✓,監視候補
-6803,Teac Corporation,,33.1,0.94,14.4,✗,✗,✗,監視候補
-6778,"Artiza Networks, Inc.",,52.0,1.9,11.0,✗,✗,✗,監視候補
-6776,"Tensho Electric Industries Co., Ltd.",,61.4,1.11,15.5,✗,✗,✗,監視候補
-6772,"Tokyo Cosmos Electric Co., Ltd.",,80.6,1.0,11.3,✗,✗,✗,監視候補
-6771,"Ikegami Tsushinki Co., Ltd.",,41.0,0.55,8.8,✗,✗,✓,監視候補
-6769,"THine Electronics, Inc.",,97.1,0.68,15.8,✗,✗,✗,監視候補
-6757,"OSG Corporation Co., Ltd.",,45.4,3.57,5.7,✗,✗,✓,監視候補
-6748,"Seiwa Electric Mfg. Co., Ltd.",,96.5,1.02,4.2,✗,✗,✓,監視候補
-7038,Frontier Management Inc.,,58.0,4.57,8.9,✗,✗,✗,監視候補
-7037,teno. Holdings Company Limited,,34.9,2.03,4.4,✗,✗,✓,監視候補
-7036,eMnet Japan.co.ltd.,,16.4,0.93,8.7,✗,✗,✓,監視候補
-7035,"and factory,inc.",,20.4,0.31,7.3,✗,✗,✓,監視候補
-7031,Inbound Tech Inc.,,18.5,0.54,12.3,✗,✗,✗,監視候補
-7022,Sanoyas Holdings Corporation,,89.3,3.2,10.8,✗,✗,✗,監視候補
-7021,"Nitchitsu Co., Ltd.",,48.4,0.61,6.8,✗,✗,✓,監視候補
-6982,"The Lead Co., Inc.",,15.4,0.52,7.6,✗,✗,✗,監視候補
-6969,"Matsuo Electric Co.,Ltd.",,42.2,0.38,14.3,✗,✗,✗,監視候補
-6964,"Sanko Co., Ltd.",,62.8,2.28,4.2,✗,✗,✓,監視候補
-6943,"NKK Switches Co., Ltd.",,58.7,0.13,6.8,✗,✗,✓,監視候補
-6942,"Sophia Holdings Co.,Ltd.",,71.4,1.13,6.1,✗,✗,✓,監視候補
-6926,"Okaya Electric Industries Co., Ltd.",,39.2,0.88,2.9,✗,✗,✓,監視候補
-6907,"GEOMATEC Co., Ltd.",,58.9,0.68,18.6,✗,✗,✗,監視候補
-6899,Asti Corporation,,66.4,1.39,5.2,✗,✗,✓,監視候補
-6897,Twinbird Corporation,,57.7,0.39,17.5,✗,✗,✗,監視候補
-7066,"Peers Co.,Ltd.",,34.2,0.56,6.6,✗,✗,✗,監視候補
-7065,UPR Corporation,,62.0,4.01,7.3,✗,✗,✓,監視候補
-7062,"Fureasu Co.,Ltd.",,17.0,0.8,3.8,✗,✗,✓,監視候補
-7061,Japan Hospice Holdings Inc.,,31.5,0.63,11.6,✗,✗,✗,監視候補
-7060,geechs inc.,,56.8,1.27,12.9,✗,✗,✗,監視候補
-7058,"Kyoei Security Service Co., Ltd.",,41.7,0.81,4.3,✗,✗,✗,監視候補
-7057,"New Constructor's Network Co., Ltd.",,27.2,0.17,3.5,✗,✗,✓,監視候補
-7049,"SHIKIGAKU. Co., Ltd.",,59.7,0.99,5.8,✗,✗,✓,監視候補
-7048,VELTRA Corporation,,46.1,0.39,8.5,✗,✗,✗,監視候補
-7046,TDSE Inc.,,29.1,0.61,8.2,✗,✗,✓,監視候補
-7044,Piala Inc.,,38.1,1.72,9.5,✗,✗,✗,監視候補
-7043,"Alue Co.,Ltd.",,23.4,0.81,4.0,✗,✗,✓,監視候補
-7042,"Access Group Holdings Co., Ltd.",,20.5,1.48,7.5,✗,✗,✗,監視候補
-7041,"CRG Holdings Co.,Ltd.",,16.8,0.29,6.1,✗,✗,✓,監視候補
-7040,"Sun-Life Holding Co.,Ltd.",,57.9,1.29,4.8,✗,✗,✓,監視候補
-7039,BRIDGE International Group Corp.,,44.9,0.43,3.8,✗,✗,✓,監視候補
-7091,"Living Platform,Ltd.",,49.5,0.76,3.8,✗,✗,✓,監視候補
-7090,Ligua Inc.,,15.7,1.03,9.8,✗,✗,✓,監視候補
-7089,"for Startups, Inc.",,80.5,0.66,9.5,✗,✗,✗,監視候補
-7087,"WILLTEC Co.,Ltd.",,91.9,0.75,2.0,✗,✗,✓,監視候補
-7084,Smile Holdings Inc.,,84.0,0.81,8.9,✗,✗,✓,監視候補
-7083,AHC Group Inc.,,20.2,0.2,8.5,✗,✗,✗,監視候補
-7080,"Sportsfield Co., Ltd.",,58.6,0.74,7.3,✗,✗,✗,監視候補
-7079,"WDB coco Co., Ltd.",,64.6,4.7,7.3,✗,✗,✓,監視候補
-7078,INCLUSIVE Holdings Inc.,,27.2,1.77,12.4,✗,✗,✓,監視候補
-7077,"ALiNK Internet, Inc.",,17.3,0.36,8.9,✗,✗,✗,監視候補
-7075,"QLS Holdings Co., Ltd",,63.0,1.67,6.5,✗,✗,✓,監視候補
-7074,Twenty-four seven Holdings Inc.,,14.1,0.2,6.1,✗,✗,✗,監視候補
-7073,"JAIC Co.,Ltd.",,25.0,1.1,19.3,✗,✗,✗,監視候補
-7072,"Intimate Merger, Inc.",,29.1,0.49,12.0,✗,✗,✓,監視候補
-7069,"CyberBuzz, Inc.",,33.1,0.14,16.9,✗,✗,✗,監視候補
-7067,Branding Technology Inc.,,15.4,1.14,3.0,✗,✗,✓,監視候補
-7175,"The Imamura Securities Co., Ltd.",,85.9,0.1,9.8,✗,✗,✗,監視候補
-7162,"ASTMAX Co., Ltd.",,32.2,0.22,7.5,✗,✗,✗,監視候補
-7150,"The Shimane Bank,Ltd.",,35.9,1.02,10.7,✗,✗,✓,監視候補
-7140,Petgo Corporation,,17.5,0.65,3.1,✗,✗,✓,監視候補
-7138,"TORICO Co., Ltd.",,16.7,0.38,18.6,✗,✗,✗,監視候補
-7135,"Japan Craft Holdings Co., Ltd.",,58.6,1.31,4.5,✗,✗,✓,監視候補
-7131,Nomura Corporation,,47.1,0.26,9.9,✗,✗,✓,監視候補
-7129,Miahelsa Holdings Corporation,,31.8,0.32,2.1,✗,✗,✓,監視候補
-7127,"Ikka Holdings Co.,Ltd.",,51.1,1.31,1.3,✗,✗,✓,監視候補
-7126,"Global Style Co.,Ltd.",,51.8,0.66,2.8,✗,✗,✓,監視候補
-7120,SHINKO Inc.,,38.0,0.22,5.2,✗,✗,✓,監視候補
-7114,"Foodison, Inc.",,27.7,1.82,5.3,✗,✗,✓,監視候補
-7112,"Cube Co., Ltd.",,31.8,1.35,4.8,✗,✗,✓,監視候補
-7111,"INEST, Inc.",,41.0,0.93,10.5,✗,✗,✗,監視候補
-7096,StemCell Institute Inc.,,63.9,1.84,5.8,✗,✗,✓,監視候補
-7093,"adish Co., Ltd.",,12.5,0.18,6.3,✗,✗,✓,監視候補
-7325,IRRC Corporation,,53.2,2.46,2.9,✗,✗,✓,監視候補
-7314,"Odawara Auto-Machine Mfg. Co., Ltd.",,39.4,2.57,5.6,✗,✗,✗,監視候補
-7297,"Car Mate Mfg. Co., Ltd.",,59.3,1.28,1.8,✗,✗,✓,監視候補
-7291,"Nihon Plast Co., Ltd.",,88.1,2.11,7.1,✗,✗,✗,監視候補
-7284,"Meiwa Industry Co., Ltd.",,40.1,2.07,4.1,✗,✗,✓,監視候補
-7271,Yasunaga Corporation,,80.6,0.56,14.3,✗,✗,✗,監視候補
-7265,"Eiken Industries Co.,Ltd.",,30.8,0.36,6.2,✗,✗,✓,監視候補
-7264,Muro Corporation,,81.3,1.65,6.1,✗,✗,✓,監視候補
-7219,"HKS Co., Ltd.",,36.2,1.25,6.6,✗,✗,✓,監視候補
-7217,"Tein, Inc.",,41.0,0.58,8.0,✗,✗,✗,監視候補
-7215,"Faltec Co., Ltd.",,32.9,0.63,6.7,✗,✗,✓,監視候補
-7214,GMB Corporation,,53.6,0.56,5.5,✗,✗,✗,監視候補
-7213,LECIP Holdings Corporation,,94.8,0.92,6.2,✗,✗,✓,監視候補
-7208,Kanemitsu Corporation,,68.4,1.18,14.2,✗,✗,✗,監視候補
-7196,Casa Inc.,,64.0,0.92,2.5,✗,✗,✓,監視候補
-7192,Mortgage Service Japan Limited,,82.0,0.69,6.5,✗,✗,✓,監視候補
-7372,Decollte Holdings Corporation,,23.4,8.58,11.9,✗,✗,✗,監視候補
-7371,Zenken Corporation,,91.9,0.38,10.7,✗,✗,✗,監視候補
-7370,"Enjin Co., Ltd.",,44.2,0.87,2.6,✗,✗,✓,監視候補
-7369,"Meiho Holdings,Inc.",,14.7,1.5,4.1,✗,✗,✓,監視候補
-7368,"HYOJITO Co., Ltd.",,84.2,0.33,4.5,✗,✗,✓,監視候補
-7367,"CELM,Inc.",,66.4,0.94,2.6,✗,✗,✓,監視候補
-7362,Terminalcare Support Institute Inc.,,12.3,0.78,6.8,✗,✗,✓,監視候補
-7361,"Human Creation Holdings, Inc.",,29.9,0.21,3.2,✗,✗,✓,監視候補
-7360,"ONDECK Co., Ltd.",,24.3,0.22,8.7,✗,✗,✓,監視候補
-7359,"Tokyo Communications Group,Inc.",,21.3,0.37,8.4,✗,✗,✗,監視候補
-7357,"GEOCODE CO.,Ltd.",,55.6,1.61,10.7,✗,✗,✗,監視候補
-7356,Retty Inc.,,16.0,0.03,5.9,✗,✗,✓,監視候補
-7353,"KIYO Learning Co.,Ltd.",,28.3,1.41,8.2,✗,✗,✗,監視候補
-7351,"Goodpatch, Inc.",,35.5,3.54,3.4,✗,✗,✓,監視候補
-7345,AI Partners Financial Inc.,,34.1,1.94,11.0,✗,✗,✗,監視候補
-7343,"Broad-minded Co.,Ltd.",,80.7,2.9,8.2,✗,✗,✗,監視候補
-7494,"Konaka Co.,Ltd.",,68.2,1.07,8.0,✗,✗,✓,監視候補
-7477,Muraki Corporation,,28.7,0.53,11.5,✗,✗,✗,監視候補
-7464,"Saftec Co.,Ltd.",,23.2,0.22,7.4,✗,✗,✗,監視候補
-7462,CAPITA Inc.,,33.5,0.72,13.6,✗,✗,✗,監視候補
-7461,"Kimura Co.,Ltd.",,71.2,0.75,3.0,✗,✗,✓,監視候補
-7446,"Tohoku Chemical Co., Ltd.",,38.6,2.58,3.9,✗,✗,✓,監視候補
-7444,"Harima-Kyowa Co.,LTD.",,99.0,1.27,2.2,✗,✗,✓,監視候補
-7443,"Yokohama Gyorui Co., Ltd.",,47.1,1.25,9.2,✗,✗,✓,監視候補
-7442,"Nakayamafuku Co.,Ltd.",,92.5,3.09,5.2,✗,✗,✓,監視候補
-7434,Otake Corporation,,72.2,0.26,4.5,✗,✗,✓,監視候補
-7427,"Echo Trading Co., Ltd.",,48.7,0.68,3.2,✗,✗,✓,監視候補
-7425,"Hatsuho Shouji Co.,Ltd.",,69.6,0.27,3.8,✗,✗,✓,監視候補
-7422,"Toho Lamac Co., Ltd.",,26.1,0.03,16.4,✗,✗,✗,監視候補
-7413,"Sokensha Co.,Ltd.",,21.5,1.34,3.9,✗,✗,✓,監視候補
-7399,"Nansin Co., Ltd.",,38.7,2.61,9.9,✗,✗,✗,監視候補
-7374,Interworks Confidence Inc.,,78.9,0.62,12.6,✗,✗,✓,監視候補
-7590,"Takasho Co.,Ltd.",,70.3,0.92,4.8,✗,✗,✓,監視候補
-7585,Kan-Nanmaru Corporation,,15.4,0.42,3.5,✗,✗,✓,監視候補
-7571,Yamano Holdings Corporation,,26.5,0.72,8.6,✗,✗,✗,監視候補
-7567,Sakae Electronics Corporation,,31.8,0.38,9.9,✗,✗,✗,監視候補
-7555,"Ota Floriculture Auction Co.,Ltd.",,36.9,1.81,4.3,✗,✗,✓,監視候補
-7544,"Three F Co.,Ltd.",,40.9,0.21,3.2,✗,✗,✓,監視候補
-7538,"Daisui Co.,Ltd.",,50.8,1.11,5.3,✗,✗,✓,監視候補
-7531,Seiwa Chuo Holdings Corporation,,49.4,1.06,10.4,✗,✗,✓,監視候補
-7527,SystemSoft Corporation,,48.7,0.8,12.2,✗,✗,✗,監視候補
-7524,Marche Corporation,,23.2,0.13,4.9,✗,✗,✓,監視候補
-7515,Maruyoshi Center Inc.,,44.6,1.79,2.0,✗,✗,✓,監視候補
-7514,"HIMARAYA Co.,Ltd.",,97.6,1.5,1.2,✗,✗,✓,監視候補
-7509,I.A Group Corporation,,63.2,1.09,7.3,✗,✗,✗,監視候補
-7506,"HOUSE OF ROSE Co.,Ltd.",,64.0,0.84,0.6,✗,✗,✓,監視候補
-7502,"Plaza Holdings Co.,Ltd.",,30.4,1.52,6.5,✗,✗,✓,監視候補
-7501,Tiemco Ltd.,,25.0,0.36,12.8,✗,✗,✗,監視候補
-7692,Earth Infinity Co.Ltd.,,69.4,1.46,17.5,✗,✗,✗,監視候補
-7689,Copa Corporation Inc.,,13.0,0.2,13.7,✗,✗,✓,監視候補
-7687,"MICREED Co.,Ltd.",,31.2,0.26,10.9,✗,✗,✓,監視候補
-7682,"Hamayuu Co.,Ltd.",,80.9,1.86,0.5,✗,✗,✓,監視候補
-7681,"LEOCLAN Co.,Ltd.",,61.9,1.29,14.4,✗,✗,✗,監視候補
-7674,"NATTY SWANKY holdings Co.,Ltd.",,69.9,1.61,1.7,✗,✗,✓,監視候補
-7673,"Daiko Tsusan Co.,Ltd.",,95.0,2.35,3.9,✗,✗,✓,監視候補
-7640,"TOP CULTURE Co.,Ltd.",,26.1,0.37,11.9,✗,✗,✗,監視候補
-7625,"Global-Dining, Inc.",,47.2,0.49,9.9,✗,✗,✓,監視候補
-7624,"Naito & Co., Ltd.",,92.0,1.37,8.2,✗,✗,✗,監視候補
-7619,"Tanaka Co.,Ltd.",,89.1,1.38,3.9,✗,✗,✓,監視候補
-7615,"KYOTO KIMONO YUZEN HOLDINGS Co., Ltd.",,17.4,0.35,6.2,✗,✗,✓,監視候補
-7610,"Tay Two Co., Ltd.",,79.2,0.72,7.8,✗,✗,✗,監視候補
-7604,"Umenohana Group Co.,Ltd.",,81.4,0.4,1.6,✗,✗,✓,監視候補
-7602,"Ledax Co.,Ltd.",,29.2,1.24,9.3,✗,✗,✓,監視候補
-7601,"Poplar Co., Ltd.",,17.9,0.45,2.0,✗,✗,✓,監視候補
-7813,"Platz Co., Ltd.",,25.2,3.74,15.7,✗,✗,✗,監視候補
-7810,"Crossfor Co.,Ltd.",,27.3,169.71,10.5,✗,✗,✗,監視候補
-7808,"C.S. Lumber Co., Inc",,45.6,1.38,4.1,✗,✗,✓,監視候補
-7807,"Kowa Co.,Ltd.",,37.8,0.28,5.7,✗,✗,✓,監視候補
-7805,Printnet Inc.,,30.8,1.05,2.4,✗,✗,✓,監視候補
-7804,"B&P Co.,Ltd.",,56.6,0.37,11.9,✗,✗,✓,監視候補
-7800,"Amifa Co.,Ltd.",,24.7,1.46,10.8,✗,✗,✗,監視候補
-7795,"Kyoritsu Co.,Ltd.",,88.2,0.5,5.4,✗,✗,✓,監視候補
-7791,"Dreambed Co.,Ltd.",,32.6,0.59,2.9,✗,✗,✓,監視候補
-7782,"Sincere Co., LTD.",,34.3,0.73,2.5,✗,✗,✓,監視候補
-7726,Kuroda Precision Industries Ltd.,,64.4,0.67,16.6,✗,✗,✗,監視候補
-7722,"Kokusai Co., Ltd.",,99.6,0.48,13.4,✗,✗,✗,監視候補
-7719,Tokyo Koki Co. Ltd.,,23.2,0.93,8.3,✗,✗,✗,監視候補
-7707,"Precision System Science Co., Ltd.",,63.2,0.63,16.5,✗,✗,✗,監視候補
-7695,"Reform Technology, Inc.",,65.1,1.12,8.4,✗,✗,✗,監視候補
-7694,itsumo.inc.,,33.4,0.13,13.2,✗,✗,✓,監視候補
-7896,"Seven Industries Co., Ltd.",,22.7,0.95,4.8,✗,✗,✓,監視候補
-7887,"Nankai Plywood Co.,Ltd.",,63.9,0.23,8.3,✗,✗,✓,監視候補
-7883,"Sun Messe Co., Ltd.",,62.9,0.87,5.4,✗,✗,✓,監視候補
-7879,Noda Corporation,,88.7,0.76,2.3,✗,✗,✓,監視候補
-7877,"Eidai Kako Co.,Ltd.",,25.6,1.71,5.6,✗,✗,✓,監視候補
-7872,"Estelle Holdings Co.,Ltd.",,64.0,0.93,1.7,✗,✗,✓,監視候補
-7863,"Hiraga Co.,Ltd.",,25.3,1.4,3.9,✗,✗,✓,監視候補
-7859,Almedio Inc.,,57.7,0.62,14.8,✗,✗,✗,監視候補
-7857,"Seki Co., Ltd.",,53.7,0.66,2.0,✗,✗,✓,監視候補
-7850,"Sougou Shouken Co.,Ltd.",,23.0,1.32,9.2,✗,✗,✓,監視候補
-7847,Graphite Design Inc.,,46.1,0.83,3.6,✗,✗,✓,監視候補
-7841,"Endo Manufacturing Co., Ltd.",,95.4,1.5,10.7,✗,✗,✗,監視候補
-7837,"R. C. Core Co., Ltd.",,13.4,1.31,3.3,✗,✗,✓,監視候補
-7836,"AVIX,Inc.",,24.6,1.53,6.0,✗,✗,✓,監視候補
-7833,IFIS Japan Ltd.,,65.6,1.99,3.7,✗,✗,✓,監視候補
-7827,Orvis Corporation,,34.7,0.49,19.2,✗,✗,✓,監視候補
-7986,"Nihon Isk Co.,Ltd.",,28.1,0.28,7.0,✗,✗,✗,監視候補
-7983,Miroku Corporation,,31.4,0.6,4.3,✗,✗,✓,監視候補
-7980,"Shigematsu Works Co., Ltd.",,59.3,0.59,8.4,✗,✗,✓,監視候補
-7975,"Lihit Lab.,Inc.",,38.0,0.63,2.4,✗,✗,✓,監視候補
-7963,Koken Ltd.,,80.7,0.22,3.3,✗,✗,✓,監視候補
-7957,"Fujicopian Co., Ltd.",,30.9,0.99,13.8,✗,✗,✗,監視候補
-7953,"Kikusui Chemical Industries Co., Ltd.",,53.3,0.79,4.5,✗,✗,✓,監視候補
-7939,"Kensoh Co.,Ltd.",,23.4,0.52,2.9,✗,✗,✓,監視候補
-7938,Regal Corporation,,56.2,0.52,1.5,✗,✗,✓,監視候補
-7928,"Asahi Kagaku Kogyo Co.,Ltd.",,18.1,3.56,2.6,✗,✗,✓,監視候補
-7919,"Nozaki Insatsu Shigyo Co., Ltd.",,33.9,1.18,3.4,✗,✗,✓,監視候補
-7918,"VIA Holdings,Inc.",,47.8,0.46,1.0,✗,✗,✓,監視候補
-7916,"Mitsumura Printing Co., Ltd.",,51.4,0.5,7.4,✗,✗,✓,監視候補
-7902,"Sonocom Co.,Ltd.",,41.5,0.63,12.0,✗,✗,✓,監視候補
-7898,"Wood One Co.,Ltd.",,77.8,0.56,6.2,✗,✗,✓,監視候補
-7897,"Hokushin Co., Ltd.",,32.6,0.74,5.5,✗,✗,✓,監視候補
-8181,"Totenko Co., Ltd.",,24.2,0.44,2.1,✗,✗,✓,監視候補
-8166,"Taka-Q Co., Ltd.",,28.3,3.05,3.1,✗,✗,✓,監視候補
-8165,"Senshukai Co., Ltd.",,29.5,2.11,17.0,✗,✗,✗,監視候補
-8147,"Tomita Co., Ltd.",,77.3,1.42,11.4,✗,✗,✗,監視候補
-8144,"Denkyo Group Holdings Co.,Ltd.",,77.4,2.23,4.8,✗,✗,✓,監視候補
-8138,Sankyo Kasei Corporation,,38.2,0.66,2.7,✗,✗,✓,監視候補
-8135,Zett Corporation,,83.2,0.55,2.9,✗,✗,✓,監視候補
-8127,Yamato International Inc.,,90.2,0.58,13.9,✗,✗,✗,監視候補
-8123,"T.Kawabe & Co., Ltd.",,25.5,0.65,3.5,✗,✗,✓,監視候補
-8119,Sanyei Corporation,,76.7,1.74,4.4,✗,✗,✓,監視候補
-8107,Kimuratan Corporation,,57.8,2.11,20.0,✗,✗,✗,監視候補
-8077,TORQ Inc.,,43.6,1.02,7.0,✗,✗,✓,監視候補
-8040,"Tokyo Soir Co., Ltd.",,31.4,1.18,9.1,✗,✗,✓,監視候補
-8039,"Tsukiji Uoichiba Company, Limited",,80.8,1.01,3.1,✗,✗,✓,監視候補
-7997,Kurogane Kosakusho Ltd.,,16.9,0.17,6.3,✗,✗,✓,監視候補
-7992,"The Sailor Pen Co., Ltd.",,27.6,1.6,17.4,✗,✗,✗,監視候補
-8835,Taiheiyo Kouhatsu Incorporated,,61.5,0.85,7.7,✗,✗,✗,監視候補
-8747,"Yutaka Trusty Securities Co., Ltd.",,92.6,0.32,8.0,✗,✗,✗,監視候補
-8746,"Unbanked,Inc.",,14.0,0.46,19.4,✗,✗,✗,監視候補
-8742,"Kobayashi Yoko Co., Ltd.",,51.8,0.54,5.0,✗,✗,✓,監視候補
-8705,"Nissan Securities Group Co., Ltd.",,99.1,0.56,3.0,✗,✗,✓,監視候補
-8700,"Maruhachi Securities Co., Ltd.",,79.3,2.4,5.4,✗,✗,✓,監視候補
-8617,"The Kosei Securities Co., Ltd.",,49.3,0.2,3.3,✗,✗,✓,監視候補
-8518,"Japan Asia Investment Co., Ltd.",,30.4,0.65,11.9,✗,✗,✗,監視候補
-8416,"The Bank Of Kochi, Ltd.",,90.2,0.28,12.7,✗,✗,✓,監視候補
-8365,"The Bank of Toyama, Ltd.",,98.8,0.31,6.2,✗,✗,✓,監視候補
-8260,"Izutsuya Co., Ltd.",,42.4,4.92,8.2,✗,✗,✓,監視候補
-8247,"Daiwa Co.,Ltd.",,19.5,0.15,7.0,✗,✗,✗,監視候補
-8230,"Hasegawa Co., Ltd.",,47.5,1.31,4.3,✗,✗,✓,監視候補
-8226,Rikei Corporation,,52.6,0.55,14.9,✗,✗,✗,監視候補
-8225,"Takachiho Co.,Ltd.",,26.5,1.17,4.0,✗,✗,✓,監視候補
-9159,W TOKYO Inc.,,46.5,0.17,4.9,✗,✗,✓,監視候補
-9127,"Tamai Steamship Co., Ltd.",,54.4,1.09,8.2,✗,✗,✓,監視候補
-9087,Takase Corporation,,41.7,4.82,12.7,✗,✗,✗,監視候補
-9073,"Kyogoku unyu shoji Co., Ltd.",,40.8,0.17,5.6,✗,✗,✓,監視候補
-9063,"Okayamaken Freight Transportation Co., Ltd.",,78.5,0.14,7.8,✗,✗,✓,監視候補
-9060,Japan Logistic Systems Corp.,,55.0,0.27,2.0,✗,✗,✓,監視候補
-9051,"Senkon Logistics Co., Ltd.",,54.6,0.42,6.7,✗,✗,✗,監視候補
-9036,"Tohbu Network Co., Ltd.",,60.9,0.8,4.1,✗,✗,✓,監視候補
-9017,"Niigata Kotsu Co., Ltd.",,75.1,0.68,0.7,✗,✗,✓,監視候補
-9012,"Chichibu Railway Co., Ltd.",,30.4,0.12,2.4,✗,✗,✓,監視候補
-8996,"HouseFreedom Co.,Ltd.",,37.2,2.37,4.8,✗,✗,✓,監視候補
-8945,SUNNEXTA GROUP Inc.,,94.5,0.4,2.5,✗,✗,✓,監視候補
-8944,"Land Business Co.,Ltd.",,38.1,0.15,8.0,✗,✗,✓,監視候補
-8912,Area Quest Inc.,,23.2,0.64,2.5,✗,✗,✓,監視候補
-8894,"Revolution Co., Ltd.",,24.1,0.51,14.3,✗,✗,✗,監視候補
-8836,RISE Inc.,,25.6,4.12,13.6,✗,✗,✗,監視候補
-9250,GRCS Inc.,,23.4,0.21,14.3,✗,✗,✗,監視候補
-9244,DIGITALIFT Inc.,,17.1,0.15,13.3,✗,✗,✗,監視候補
-9242,"Media Research Institute,Inc.",,24.7,1.14,9.1,✗,✗,✗,監視候補
-9240,Delivery Consulting Inc.,,19.0,0.14,9.8,✗,✗,✗,監視候補
-9220,"FB Care Service Co.,Ltd.",,31.9,0.34,5.0,✗,✗,✓,監視候補
-9218,"Mental Health Technologies Co.,Ltd.",,74.4,2.41,7.9,✗,✗,✗,監視候補
-9215,"CaSy Co., Ltd.",,15.8,0.48,8.6,✗,✗,✗,監視候補
-9214,"Recovery International Co.,Ltd.",,17.0,0.15,3.7,✗,✗,✓,監視候補
-9212,"Green Earth Institute Co., Ltd.",,24.3,0.07,17.6,✗,✗,✗,監視候補
-9206,Star Flyer Inc.,,72.0,1.56,2.3,✗,✗,✓,監視候補
-9193,"Tokyo Kisen Co.,Ltd.",,78.5,1.2,5.6,✗,✗,✓,監視候補
-9173,"Tokai Kisen Co., Ltd.",,61.4,1.08,3.1,✗,✗,✓,監視候補
-9168,"Rise Consulting Group, Inc.",,93.3,0.39,10.6,✗,✗,✗,監視候補
-9165,"Qualtec Co.,Ltd.",,37.8,1.41,9.3,✗,✗,✗,監視候補
-9162,"Bleach, Inc.",,51.0,1.03,4.2,✗,✗,✓,監視候補
-9342,Sumasapo Inc.,,17.6,0.42,8.8,✗,✗,✗,監視候補
-9340,"ASO International, Inc.",,79.3,0.39,6.9,✗,✗,✗,監視候補
-9339,"Coach A Co., Ltd.",,29.9,3.51,14.3,✗,✗,✗,監視候補
-9337,toridori Inc.,,34.1,1.29,6.6,✗,✗,✗,監視候補
-9331,Caster Co.Ltd.,,10.8,0.31,6.4,✗,✗,✓,監視候補
-9330,AGEHA Inc.,,12.7,1.28,4.0,✗,✗,✓,監視候補
-9326,"Kantsu HD Co.,Ltd.",,39.6,0.47,2.3,✗,✗,✓,監視候補
-9313,"Maruhachi Warehouse Company, Limited",,59.4,0.14,7.9,✗,✗,✗,監視候補
-9271,"Wagokoro Co., Ltd.",,80.5,0.31,8.2,✗,✗,✗,監視候補
-9265,"Yamashita Health Care Holdings,Inc.",,62.1,0.77,11.5,✗,✗,✗,監視候補
-9264,"Puequ CO.,LTD.",,63.3,1.22,4.9,✗,✗,✓,監視候補
-9262,"Silver Life Co., Ltd.",,75.9,0.35,11.8,✗,✗,✓,監視候補
-9259,"TAKAYOSHI Holdings, INC.",,38.2,1.31,9.7,✗,✗,✗,監視候補
-9258,"CS-C.Co.,Ltd.",,15.4,0.18,11.4,✗,✗,✗,監視候補
-9254,"Lovable Marketing Group,inc.",,11.7,0.2,6.0,✗,✗,✓,監視候補
-9253,Slogan Inc.,,17.9,0.73,19.7,✗,✗,✗,監視候補
-9423,Forval RealStraight Inc.,,25.0,0.24,4.0,✗,✗,✓,監視候補
-9421,NJ Holdings Inc.,,29.1,1.01,2.4,✗,✗,✓,監視候補
-9419,"WirelessGate, Inc.",,32.6,1.93,9.8,✗,✗,✗,監視候補
-9417,"Smartvalue Co., Ltd.",,23.8,0.76,14.5,✗,✗,✓,監視候補
-9385,Shoei Corporation,,55.6,1.18,6.8,✗,✗,✗,監視候補
-9376,"Eurasia Travel Co., Ltd.",,27.2,0.47,3.6,✗,✗,✓,監視候補
-9365,Tradia Corporation,,24.9,1.33,10.0,✗,✗,✗,監視候補
-9363,"Daiun Co.,Ltd.",,24.4,0.46,2.0,✗,✗,✓,監視候補
-9362,"Hyoki Kaiun Kaisha, Ltd.",,48.0,0.13,3.2,✗,✗,✓,監視候補
-9361,"Fushiki Kairiku Unso Co.,Ltd.",,54.0,0.57,12.8,✗,✗,✗,監視候補
-9360,Suzuyo Shinwart Corporation,,73.7,0.19,6.4,✗,✗,✓,監視候補
-9355,Rinko Corporation,,59.1,1.91,0.9,✗,✗,✓,監視候補
-9353,"Sakurajima Futo Kaisha, Ltd.",,41.8,0.5,2.0,✗,✗,✓,監視候補
-9346,"Cocorport, Inc.",,68.5,0.44,4.3,✗,✗,✓,監視候補
-9345,"Bizmates, Inc.",,16.4,0.79,8.4,✗,✗,✗,監視候補
-9344,Axis Consulting Corporation,,77.5,1.65,13.2,✗,✗,✗,監視候補
-9647,"Kyowa Engineering Consultants Co., Ltd.",,36.1,0.2,9.4,✗,✗,✗,監視候補
-9635,"Musashino Kogyo Co., Ltd.",,24.1,0.37,9.2,✗,✗,✗,監視候補
-9625,"Cerespo Co., Ltd.",,55.0,1.7,15.3,✗,✗,✗,監視候補
-9610,Wilson Learning Worldwide Inc.,,10.3,0.47,9.8,✗,✗,✗,監視候補
-9563,Atlas Technologies Corporation,,21.3,0.15,13.6,✗,✗,✗,監視候補
-9562,Business Coach Inc.,,26.1,0.4,7.2,✗,✗,✓,監視候補
-9561,GLAD CUBE Inc.,,21.8,0.07,17.6,✗,✗,✓,監視候補
-9558,"Japaniace Co.,Ltd.",,76.7,0.61,2.9,✗,✗,✓,監視候補
-9557,"airCloset, Inc.",,14.2,0.15,10.2,✗,✗,✗,監視候補
-9514,EF-ON Inc.,,56.9,0.49,10.4,✗,✗,✗,監視候補
-9478,"SE Holdings and Incubations Co., Ltd.",,75.3,1.2,8.0,✗,✗,✓,監視候補
-9476,"Chuokeizai-Sha Holdings, Inc.",,37.9,1.59,4.8,✗,✗,✓,監視候補
-9466,Aidma Marketing Communication Corporation,,29.4,1.18,2.3,✗,✗,✓,監視候補
-9446,"SAKAI Holdings CO.,LTD",,45.9,0.29,3.3,✗,✗,✓,監視候補
-9445,"Forval Telecom,Inc.",,91.5,1.57,6.3,✗,✗,✗,監視候補
-9439,M H Group Ltd.,,31.9,0.52,5.6,✗,✗,✓,監視候補
-9835,"Juntendo Co.,Ltd.",,42.6,0.87,4.4,✗,✗,✓,監視候補
-9827,"Lilycolor Co., Ltd.",,71.6,2.78,3.9,✗,✗,✓,監視候補
-9820,MT Genex Corporation,,46.2,0.39,4.5,✗,✗,✓,監視候補
-9816,Striders Corporation,,19.1,0.32,4.8,✗,✗,✓,監視候補
-9812,"T.O. Holdings CO.,LTD.",,12.3,1.04,14.0,✗,✗,✗,監視候補
-9780,Harima B.Stem Corporation,,97.7,1.35,16.0,✗,✗,✗,監視候補
-9778,"Subaru Co., Ltd.",,34.9,0.82,3.8,✗,✗,✓,監視候補
-9767,"Nikken Kogaku Co., Ltd.",,30.9,1.04,10.1,✗,✗,✗,監視候補
-9761,"Tokai Lease Co.,Ltd.",,84.3,1.43,2.2,✗,✗,✓,監視候補
-9760,"Shingakukai Holdings Co.,Ltd.",,19.1,0.54,1.8,✗,✗,✓,監視候補
-9723,"The Kyoto Hotel, Ltd.",,76.4,0.59,0.8,✗,✗,✓,監視候補
-9720,"Hotel Newgrand Co., Ltd.",,70.7,0.39,6.2,✗,✗,✓,監視候補
-9704,"AGORA Hospitality Group Co., Ltd",,53.3,0.71,5.3,✗,✗,✗,監視候補
-9698,"Creo Co.,Ltd.",,94.7,0.53,4.0,✗,✗,✓,監視候補
-9685,"KYCOM Holdings Co., Ltd.",,26.1,1.11,6.8,✗,✗,✗,監視候補
-9656,Greenland Resort Company Limited,,61.1,1.56,1.2,✗,✗,✓,監視候補
-1897,"The Kaneshita Construction Co.,Ltd.",,75.8,30.13,13.3,✗,✗,✗,監視候補
-1844,"Ohmori Co.,Ltd.",,69.6,1.1,12.4,✗,✗,✗,監視候補
-1840,"Tsuchiya Holdings Co., Ltd.",,53.4,0.63,8.9,✗,✗,✗,監視候補
-1795,Masaru Corporation,,47.7,0.33,7.8,✗,✗,✗,監視候補
-1788,Santo Corporation,,26.7,2.78,6.5,✗,✗,✓,監視候補
-1768,Sonec Corporation,,73.9,0.33,1.7,✗,✗,✓,監視候補
-1764,Kudo Corporation,,31.6,1.42,3.0,✗,✗,✓,監視候補
-175A,"Will Smart Co.,LTD.",,12.7,0.09,6.8,✗,✗,✓,監視候補
-173A,Hammock Inc.,,72.3,0.38,10.4,✗,✗,✓,監視候補
-1724,Synclayer Inc.,,31.7,1.65,3.7,✗,✗,✓,監視候補
-1718,"Mikikogyo Co., Ltd.",,67.5,1.24,3.9,✗,✗,✓,監視候補
-1711,"SDS HOLDINGS Co.,Ltd.",,21.1,0.73,7.2,✗,✗,✓,監視候補
-168A,Itamiarts.Inc,,13.9,0.75,9.1,✗,✗,✗,監視候補
-160A,"As Partners CO.,LTD.",,72.4,1.84,8.4,✗,✗,✗,監視候補
-156A,Material Group Inc.,,71.2,1.09,5.7,✗,✗,✓,監視候補
-151A,Dive Group Inc.,,46.9,1.5,5.3,✗,✗,✓,監視候補
-9978,"Bunkyodo Group Holdings Co., Ltd.",,16.2,0.24,5.4,✗,✗,✓,監視候補
-9980,MRK Holdings Inc.,,77.0,1.05,7.6,✗,✗,✓,監視候補
-137A,"Cocolive, Inc.",,13.1,0.24,14.0,✗,✗,✗,監視候補
+2917,"Ohmoriya Co.,Ltd.",909.0,44.9,0.41,4.0,✓,✓,✓,◆ Step0（仕込み）
+2984,"Yamaichi Real Estate Co., Ltd",717.0,62.9,0.44,3.6,✓,✓,✓,◆ Step0（仕込み）
+7615,"KYOTO KIMONO YUZEN HOLDINGS Co., Ltd.",84.0,17.4,0.35,6.2,✓,✓,✓,◆ Step0（仕込み）
+2999,"Home Position Co., Ltd.",524.0,49.2,0.88,4.6,✓,✓,✓,◆ Step0（仕込み）
+7687,"MICREED Co.,Ltd.",467.0,31.2,0.26,10.9,✓,✓,✓,◆ Step0（仕込み）
+7791,"Dreambed Co.,Ltd.",808.0,32.6,0.59,2.9,✓,✓,✓,◆ Step0（仕込み）
+7795,"Kyoritsu Co.,Ltd.",210.0,88.2,0.5,5.4,✓,✓,✓,◆ Step0（仕込み）
+7807,"Kowa Co.,Ltd.",909.0,37.8,0.28,5.9,✓,✓,✓,◆ Step0（仕込み）
+7833,IFIS Japan Ltd.,681.0,65.6,1.99,4.8,✓,✓,✓,◆ Step0（仕込み）
+7836,"AVIX,Inc.",70.0,24.6,1.53,6.0,✓,✓,✓,◆ Step0（仕込み）
+7837,"R. C. Core Co., Ltd.",313.0,13.4,1.31,3.3,✓,✓,✓,◆ Step0（仕込み）
+7847,Graphite Design Inc.,711.0,46.1,0.83,3.6,✓,✓,✓,◆ Step0（仕込み）
+8944,"Land Business Co.,Ltd.",192.0,38.1,0.15,9.7,✓,✓,✓,◆ Step0（仕込み）
+9162,"Bleach, Inc.",198.0,51.0,1.03,4.8,✓,✓,✓,◆ Step0（仕込み）
+2341,"Arbeit-Times Co., Ltd.",167.0,30.5,0.52,3.1,✓,✓,✓,◆ Step0（仕込み）
+2375,GiG Works Inc.,182.0,36.2,0.43,10.9,✓,✓,✓,◆ Step0（仕込み）
+7883,"Sun Messe Co., Ltd.",403.0,62.9,0.87,5.4,✓,✓,✓,◆ Step0（仕込み）
+7879,Noda Corporation,606.0,88.7,0.76,2.3,✓,✓,✓,◆ Step0（仕込み）
+7872,"Estelle Holdings Co.,Ltd.",611.0,64.0,0.93,2.0,✓,✓,✓,◆ Step0（仕込み）
+7863,"Hiraga Co.,Ltd.",880.0,25.3,1.4,3.9,✓,✓,✓,◆ Step0（仕込み）
+3089,"Techno Alpha Co., Ltd.",892.0,15.7,0.35,3.8,✓,✓,✓,◆ Step0（仕込み）
+7896,"Seven Industries Co., Ltd.",508.0,22.7,0.95,5.6,✓,✓,✓,◆ Step0（仕込み）
+3041,"Beauty Kadan Holdings Co., Ltd.",339.0,13.9,2.08,4.6,✓,✓,✓,◆ Step0（仕込み）
+7897,"Hokushin Co., Ltd.",115.0,32.6,0.74,5.5,✓,✓,✓,◆ Step0（仕込み）
+3202,"Daitobo Co., Ltd.",125.0,37.3,0.66,5.0,✓,✓,✓,◆ Step0（仕込み）
+3204,Toabo Corporation,475.0,41.4,0.53,3.0,✓,✓,✓,◆ Step0（仕込み）
+7361,"Human Creation Holdings, Inc.",960.0,29.9,0.21,3.2,✓,✓,✓,◆ Step0（仕込み）
+7427,"Echo Trading Co., Ltd.",795.0,48.7,0.68,3.2,✓,✓,✓,◆ Step0（仕込み）
+7461,"Kimura Co.,Ltd.",480.0,71.2,0.75,3.0,✓,✓,✓,◆ Step0（仕込み）
+3161,AZEARTH Corporation,696.0,39.8,0.62,4.7,✓,✓,✓,◆ Step0（仕込み）
+3185,"Dream Vision Co.,Ltd.",75.0,14.0,0.28,5.6,✓,✓,✓,◆ Step0（仕込み）
+3071,"Stream Co.,Ltd.",107.0,29.6,1.87,6.9,✓,✓,✓,◆ Step0（仕込み）
+7555,"Ota Floriculture Auction Co.,Ltd.",726.0,36.9,1.81,4.3,✓,✓,✓,◆ Step0（仕込み）
+7590,"Takasho Co.,Ltd.",417.0,70.3,0.92,4.8,✓,✓,✓,◆ Step0（仕込み）
+7602,"Ledax Co.,Ltd.",141.0,29.2,1.24,9.3,✓,✓,✓,◆ Step0（仕込み）
+7601,"Poplar Co., Ltd.",152.0,17.9,0.45,2.7,✓,✓,✓,◆ Step0（仕込み）
+7075,"QLS Holdings Co., Ltd",841.0,63.0,1.67,6.5,✓,✓,✓,◆ Step0（仕込み）
+7087,"WILLTEC Co.,Ltd.",723.0,91.9,0.75,3.6,✓,✓,✓,◆ Step0（仕込み）
+7090,Ligua Inc.,930.0,15.7,1.03,10.7,✓,✓,✓,◆ Step0（仕込み）
+7604,"Umenohana Group Co.,Ltd.",915.0,81.4,0.4,3.9,✓,✓,✓,◆ Step0（仕込み）
+7096,StemCell Institute Inc.,635.0,63.9,1.84,8.7,✓,✓,✓,◆ Step0（仕込み）
+7120,SHINKO Inc.,806.0,38.0,0.22,5.2,✓,✓,✓,◆ Step0（仕込み）
+7196,Casa Inc.,705.0,64.0,0.92,2.5,✓,✓,✓,◆ Step0（仕込み）
+7127,"Ikka Holdings Co.,Ltd.",693.0,51.1,1.31,1.3,✓,✓,✓,◆ Step0（仕込み）
+7213,LECIP Holdings Corporation,619.0,94.8,0.92,6.9,✓,✓,✓,◆ Step0（仕込み）
+7514,"HIMARAYA Co.,Ltd.",867.0,97.6,1.5,1.3,✓,✓,✓,◆ Step0（仕込み）
+7538,"Daisui Co.,Ltd.",415.0,50.8,1.11,5.6,✓,✓,✓,◆ Step0（仕込み）
+3190,"HOTMAN Co.,Ltd.",592.0,41.8,1.0,5.2,✓,✓,✓,◆ Step0（仕込み）
+6840,"AKIBA Holdings Co.,Ltd.",581.0,53.4,0.53,10.2,✓,✓,✓,◆ Step0（仕込み）
+6819,"Izu Shaboten Resort Co.,Ltd",487.0,90.3,1.43,4.1,✓,✓,✓,◆ Step0（仕込み）
+7297,"Car Mate Mfg. Co., Ltd.",840.0,59.3,1.28,1.8,✓,✓,✓,◆ Step0（仕込み）
+6926,"Okaya Electric Industries Co., Ltd.",175.0,39.2,0.88,2.9,✓,✓,✓,◆ Step0（仕込み）
+7035,"and factory,inc.",181.0,20.4,0.31,7.3,✓,✓,✓,◆ Step0（仕込み）
+7036,eMnet Japan.co.ltd.,423.0,16.4,0.93,8.7,✓,✓,✓,◆ Step0（仕込み）
+7040,"Sun-Life Holding Co.,Ltd.",944.0,57.9,1.29,4.8,✓,✓,✓,◆ Step0（仕込み）
+6888,Acmos Inc.,500.0,49.7,0.8,4.2,✓,✓,✓,◆ Step0（仕込み）
+7041,"CRG Holdings Co.,Ltd.",302.0,16.8,0.29,7.9,✓,✓,✓,◆ Step0（仕込み）
+7043,"Alue Co.,Ltd.",916.0,23.4,0.81,4.0,✓,✓,✓,◆ Step0（仕込み）
+7057,"New Constructor's Network Co., Ltd.",913.0,27.2,0.17,3.5,✓,✓,✓,◆ Step0（仕込み）
+7062,"Fureasu Co.,Ltd.",650.0,17.0,0.8,3.8,✓,✓,✓,◆ Step0（仕込み）
+3246,"KOSE R.E. Co.,Ltd.",647.0,65.7,2.33,3.8,✓,✓,✓,◆ Step0（仕込み）
+3248,"Early Age Co., Ltd.",817.0,26.0,0.25,4.9,✓,✓,✓,◆ Step0（仕込み）
+3266,Fund Creation Group Company Limited,73.0,27.5,1.05,4.3,✓,✓,✓,◆ Step0（仕込み）
+6964,"Sanko Co., Ltd.",708.0,62.8,2.28,4.2,✓,✓,✓,◆ Step0（仕込み）
+3286,TRUST Holdings Inc.,824.0,29.6,0.64,3.1,✓,✓,✓,◆ Step0（仕込み）
+3293,"AZUMA HOUSE Co., Ltd.",755.0,60.8,1.9,4.7,✓,✓,✓,◆ Step0（仕込み）
+3359,"cotta CO.,LTD",448.0,47.5,0.32,5.2,✓,✓,✓,◆ Step0（仕込み）
+3326,"Runsystem Co.,Ltd.",690.0,29.3,0.73,7.1,✓,✓,✓,◆ Step0（仕込み）
+3423,SE Corporation,241.0,72.8,0.68,4.8,✓,✓,✓,◆ Step0（仕込み）
+3439,Mitsuchi Corporation,648.0,30.3,1.01,3.6,✓,✓,✓,◆ Step0（仕込み）
+3461,"Palma Co., Ltd.",607.0,41.1,0.39,7.6,✓,✓,✓,◆ Step0（仕込み）
+3396,Felissimo Corporation,841.0,59.9,1.13,1.1,✓,✓,✓,◆ Step0（仕込み）
+3469,"Dualtap Co., Ltd.",811.0,35.5,0.46,1.4,✓,✓,✓,◆ Step0（仕込み）
+6555,"MS&Consulting Co., Ltd.",509.0,22.7,0.08,12.4,✓,✓,✓,◆ Step0（仕込み）
+6563,Mirai Works Inc.,439.0,23.0,0.18,7.0,✓,✓,✓,◆ Step0（仕込み）
+6561,"Hanatour Japan Co., Ltd.",715.0,89.8,0.61,6.3,✓,✓,✓,◆ Step0（仕込み）
+6578,"CORREC Co., Ltd.",510.0,37.9,0.93,6.2,✓,✓,✓,◆ Step0（仕込み）
+6633,Cgs Holdings Inc.,287.0,27.3,0.38,5.8,✓,✓,✓,◆ Step0（仕込み）
+2411,Gendai Agency Inc.,444.0,47.8,0.47,2.3,✓,✓,✓,◆ Step0（仕込み）
+2424,Brass Corporation,644.0,34.3,0.77,5.4,✓,✓,✓,◆ Step0（仕込み）
+6155,"Takamatsu Machinery Co., Ltd.",560.0,57.9,0.46,4.5,✓,✓,✓,◆ Step0（仕込み）
+6748,"Seiwa Electric Mfg. Co., Ltd.",754.0,96.5,1.02,6.6,✓,✓,✓,◆ Step0（仕込み）
+6171,C.E.Management Integrated Laboratory Co.Ltd,343.0,48.8,0.49,4.1,✓,✓,✓,◆ Step0（仕込み）
+6189,Global Kids Company Corp.,967.0,92.1,1.18,4.0,✓,✓,✓,◆ Step0（仕込み）
+6325,"Takakita Co., Ltd.",423.0,48.1,2.01,5.5,✓,✓,✓,◆ Step0（仕込み）
+6335,"Tokyo Kikai Seisakusho, Ltd.",480.0,38.0,0.1,5.0,✓,✓,✓,◆ Step0（仕込み）
+6195,"Hope, Inc.",195.0,26.6,0.32,3.7,✓,✓,✓,◆ Step0（仕込み）
+6276,"SiriusVision Co., Ltd.",268.0,12.5,0.7,9.3,✓,✓,✓,◆ Step0（仕込み）
+6467,Nichidai Corporation,392.0,35.5,0.7,6.2,✓,✓,✓,◆ Step0（仕込み）
+3494,"Mullion Co., Ltd.",346.0,27.1,0.56,7.5,✓,✓,✓,◆ Step0（仕込み）
+3521,"Thermae-Yu Holdings Co., Ltd.",153.0,40.5,1.01,4.8,✓,✓,✓,◆ Step0（仕込み）
+3557,"United & Collective Co., Ltd.",418.0,20.7,0.91,5.0,✓,✓,✓,◆ Step0（仕込み）
+3571,"Sotoh Co., Ltd.",691.0,84.2,0.47,5.5,✓,✓,✓,◆ Step0（仕込み）
+3627,Tecmira Holdings Inc.,228.0,27.5,0.71,10.7,✓,✓,✓,◆ Step0（仕込み）
+6347,"Placo Co., Ltd.",206.0,19.8,0.27,8.4,✓,✓,✓,◆ Step0（仕込み）
+6428,OIZUMI Corporation,287.0,64.6,0.88,2.5,✓,✓,✓,◆ Step0（仕込み）
+365A,"Izawa Towel Co.,Ltd.",740.0,67.4,0.88,6.0,✓,✓,✓,◆ Step0（仕込み）
+3690,YRGLM Inc.,478.0,30.2,0.67,3.7,✓,✓,✓,◆ Step0（仕込み）
+3698,"CRI Middleware Co., Ltd.",949.0,49.6,0.78,6.9,✓,✓,✓,◆ Step0（仕込み）
+3710,"Jorudan Co.,Ltd.",596.0,30.4,0.31,4.9,✓,✓,✓,◆ Step0（仕込み）
+5742,"NIC Autotec, Inc.",720.0,39.2,1.91,5.6,✓,✓,✓,◆ Step0（仕込み）
+5870,Nalnet Communications Inc.,822.0,43.8,0.2,7.7,✓,✓,✓,◆ Step0（仕込み）
+5928,"Almetax Manufacturing Co., Ltd.",278.0,29.2,2.5,3.7,✓,✓,✓,◆ Step0（仕込み）
+5936,"Toyo Shutter Co., Ltd.",876.0,55.5,1.11,3.4,✓,✓,✓,◆ Step0（仕込み）
+5950,"Japan Power Fastening Co.,Ltd.",132.0,18.2,0.33,2.7,✓,✓,✓,◆ Step0（仕込み）
+5967,"Tone Co., Ltd.",412.0,86.1,0.94,4.5,✓,✓,✓,◆ Step0（仕込み）
+6029,Artra Group Corporation,183.0,19.2,0.6,7.0,✓,✓,✓,◆ Step0（仕込み）
+6031,Zeta Inc.,276.0,56.2,0.98,7.5,✓,✓,✓,◆ Step0（仕込み）
+6038,"IID, Inc.",793.0,38.9,0.51,3.4,✓,✓,✓,◆ Step0（仕込み）
+6049,ItoKuro Inc.,252.0,51.1,1.01,14.6,✓,✓,✓,◆ Step0（仕込み）
+3639,Voltage Incorporation,196.0,12.8,0.13,5.4,✓,✓,✓,◆ Step0（仕込み）
+3641,"Papyless Co., Ltd.",990.0,76.7,0.58,3.1,✓,✓,✓,◆ Step0（仕込み）
+6074,JSS Corporation,492.0,19.8,0.8,4.0,✓,✓,✓,◆ Step0（仕込み）
+6059,"UCHIYAMA HOLDINGS Co.,Ltd.",363.0,70.5,0.94,5.5,✓,✓,✓,◆ Step0（仕込み）
+3802,"Ecomic Co., Ltd",490.0,16.8,1.52,6.3,✓,✓,✓,◆ Step0（仕込み）
+3750,ADR Biomedical Holdings Inc.,775.0,71.5,0.97,7.5,✓,✓,✓,◆ Step0（仕込み）
+3826,System Integrator Corp.,489.0,53.6,0.3,1.4,✓,✓,✓,◆ Step0（仕込み）
+3839,"ODK Solutions Company, Ltd.",649.0,53.2,0.92,4.7,✓,✓,✓,◆ Step0（仕込み）
+3878,Tomoegawa Corporation,884.0,87.0,0.14,8.6,✓,✓,✓,◆ Step0（仕込み）
+3758,Aeria Inc.,236.0,46.7,0.4,2.6,✓,✓,✓,◆ Step0（仕込み）
+387A,"Fuller, Inc.",737.0,12.8,0.86,5.4,✓,✓,✓,◆ Step0（仕込み）
+3895,Havix Corporation,448.0,35.3,0.57,7.2,✓,✓,✓,◆ Step0（仕込み）
+3913,"GreenBee, Inc.",735.0,15.0,0.29,7.7,✓,✓,✓,◆ Step0（仕込み）
+3935,"Edia Co., Ltd.",718.0,40.7,0.39,7.9,✓,✓,✓,◆ Step0（仕込み）
+3940,"Nomura System Corporation Co, Ltd.",123.0,55.4,0.92,3.3,✓,✓,✓,◆ Step0（仕込み）
+3953,"Ohmura Shigyo Co.,Ltd.",839.0,29.9,0.69,13.5,✓,✓,✓,◆ Step0（仕込み）
+5025,MERCURY Inc.,559.0,14.9,0.77,7.1,✓,✓,✓,◆ Step0（仕込み）
+3804,System D Inc.,444.0,85.5,0.56,3.2,✓,✓,✓,◆ Step0（仕込み）
+5131,Linkers Corporation,129.0,20.7,0.25,5.7,✓,✓,✓,◆ Step0（仕込み）
+5355,"Nippon Crucible Co., Ltd.",702.0,46.7,1.49,4.8,✓,✓,✓,◆ Step0（仕込み）
+5491,"Nippon Kinzoku Co., Ltd.",827.0,53.4,1.28,6.0,✓,✓,✓,◆ Step0（仕込み）
+5368,"Japan Insulation Co., Ltd.",967.0,84.0,0.55,7.0,✓,✓,✓,◆ Step0（仕込み）
+5570,"Jenoba Co.,Ltd.",560.0,74.6,2.8,12.7,✓,✓,✓,◆ Step0（仕込み）
+5571,"Excite Holdings Co., Ltd.",998.0,48.0,0.55,3.1,✓,✓,✓,◆ Step0（仕込み）
+559A,"Umenoyado Brewery Co., Ltd.",971.0,58.5,1.42,7.8,✓,✓,✓,◆ Step0（仕込み）
+5704,JMC Corporation,275.0,15.3,1.83,9.3,✓,✓,✓,◆ Step0（仕込み）
+4735,"Kyoshin Co., Ltd.",250.0,19.2,0.28,5.9,✓,✓,✓,◆ Step0（仕込み）
+4762,XNET Corporation,995.0,83.7,0.72,5.8,✓,✓,✓,◆ Step0（仕込み）
+4772,"SM ENTERTAINMENT JAPAN Co.,Ltd.",60.0,69.5,0.55,3.4,✓,✓,✓,◆ Step0（仕込み）
+4845,"Scala, Inc.",328.0,56.2,0.57,3.4,✓,✓,✓,◆ Step0（仕込み）
+4885,Muromachi Chemicals Inc.,793.0,31.9,0.08,2.7,✓,✓,✓,◆ Step0（仕込み）
+4929,"Adjuvant Holdings Co.,Ltd.",750.0,60.0,1.25,3.1,✓,✓,✓,◆ Step0（仕込み）
+4990,"Showa Chemical Industry Co., Ltd.",492.0,52.4,0.1,2.9,✓,✓,✓,◆ Step0（仕込み）
+4486,Unite and Grow Inc.,725.0,57.4,0.77,6.9,✓,✓,✓,◆ Step0（仕込み）
+4558,"Chukyoiyakuhin Co.,Ltd.",180.0,19.2,0.87,3.4,✓,✓,✓,◆ Step0（仕込み）
+4625,"Atomix Co.,Ltd.",865.0,46.1,0.93,4.4,✓,✓,✓,◆ Step0（仕込み）
+4645,"Ichishin Holdings Co.,Ltd.",441.0,35.9,0.55,5.0,✓,✓,✓,◆ Step0（仕込み）
+4650,"SD ENTERTAINMENT,Inc.",284.0,25.4,2.34,5.2,✓,✓,✓,◆ Step0（仕込み）
+4678,"SHUEI YOBIKO Co., Ltd.",328.0,22.0,0.88,1.2,✓,✓,✓,◆ Step0（仕込み）
+4705,CLIP Corporation,802.0,28.9,0.5,6.5,✓,✓,✓,◆ Step0（仕込み）
+4720,"Johnan Academic Preparatory Institute, Inc.",239.0,19.2,0.77,3.0,✓,✓,✓,◆ Step0（仕込み）
+4728,"Tose Co., Ltd.",630.0,47.8,0.38,2.8,✓,✓,✓,◆ Step0（仕込み）
+3958,"Sasatoku Printing Co.,Ltd.",561.0,30.0,0.06,3.5,✓,✓,✓,◆ Step0（仕込み）
+3970,Innovation Inc.,871.0,23.2,0.85,13.4,✓,✓,✓,◆ Step0（仕込み）
+3974,SCAT Inc.,507.0,16.0,0.13,5.5,✓,✓,✓,◆ Step0（仕込み）
+3985,TEMONA.inc.,176.0,18.8,1.25,2.3,✓,✓,✓,◆ Step0（仕込み）
+3987,Ecomott Inc.,601.0,31.1,0.35,10.3,✓,✓,✓,◆ Step0（仕込み）
+3996,Signpost Corporation,223.0,28.6,0.25,4.7,✓,✓,✓,◆ Step0（仕込み）
+4017,Creema Ltd.,175.0,11.8,0.19,7.2,✓,✓,✓,◆ Step0（仕込み）
+4167,Kokopelli Inc.,268.0,20.4,0.22,12.0,✓,✓,✓,◆ Step0（仕込み）
+4170,"Kaizen Platform, Inc.",122.0,20.9,0.35,8.8,✓,✓,✓,◆ Step0（仕込み）
+4198,"TENDA Co.,LTD.",387.0,25.7,0.68,6.1,✓,✓,✓,◆ Step0（仕込み）
+4284,"SOLXYZ Co., Ltd.",420.0,84.3,0.9,6.7,✓,✓,✓,◆ Step0（仕込み）
+4308,J-Stream Inc.,360.0,89.5,1.84,6.5,✓,✓,✓,◆ Step0（仕込み）
+4334,"YUKE'S Co.,Ltd.",370.0,31.1,1.49,4.8,✓,✓,✓,◆ Step0（仕込み）
+4341,Seiryo Electric Corporation,900.0,30.4,0.62,2.3,✓,✓,✓,◆ Step0（仕込み）
+4360,"MANAC Chemical Partners Co.,Ltd",870.0,71.7,0.42,7.3,✓,✓,✓,◆ Step0（仕込み）
+4379,Photosynth inc.,480.0,74.2,0.38,12.0,✓,✓,✓,◆ Step0（仕込み）
+4421,"D. I. System Co., Ltd.",852.0,24.8,0.18,5.8,✓,✓,✓,◆ Step0（仕込み）
+4429,"Ricksoft Co., Ltd.",628.0,28.3,0.14,4.4,✓,✓,✓,◆ Step0（仕込み）
+1380,"Akikawa Foods & Farms Co., Ltd.",998.0,41.6,0.86,1.9,✓,✓,✓,◆ Step0（仕込み）
+1418,"Interlife Holdings Co., Ltd.",612.0,94.0,0.51,8.7,✓,✓,✓,◆ Step0（仕込み）
+1420,Sanyo Homes Corporation,628.0,78.5,1.34,2.8,✓,✓,✓,◆ Step0（仕込み）
+1443,"Giken Holdings Co., Ltd.",248.0,40.3,1.01,7.4,✓,✓,✓,◆ Step0（仕込み）
+1446,"CANDEAL Co.,Ltd",555.0,51.7,2.01,3.4,✓,✓,✓,◆ Step0（仕込み）
+151A,Dive Group Inc.,558.0,46.9,1.5,8.8,✓,✓,✓,◆ Step0（仕込み）
+156A,Material Group Inc.,753.0,71.2,1.09,7.6,✓,✓,✓,◆ Step0（仕込み）
+1724,Synclayer Inc.,707.0,31.7,1.65,3.7,✓,✓,✓,◆ Step0（仕込み）
+175A,"Will Smart Co.,LTD.",588.0,12.7,0.09,6.8,✓,✓,✓,◆ Step0（仕込み）
+2055,"Nichiwa Sangyo Co., Ltd.",333.0,60.3,0.37,6.1,✓,✓,✓,◆ Step0（仕込み）
+2139,"Chuco Co., Ltd.",502.0,34.1,0.35,3.7,✓,✓,✓,◆ Step0（仕込み）
+2164,"Chiikishinbunsha Co.,Ltd.",93.0,19.5,0.12,8.0,✓,✓,✓,◆ Step0（仕込み）
+2179,"Seigakusha Co.,Ltd.",885.0,49.2,2.92,7.4,✓,✓,✓,◆ Step0（仕込み）
+2186,Sobal Corporation,879.0,69.2,1.48,1.5,✓,✓,✓,◆ Step0（仕込み）
+9466,Aidma Marketing Communication Corporation,222.0,29.4,1.18,2.8,✓,✓,✓,◆ Step0（仕込み）
+9656,Greenland Resort Company Limited,591.0,61.1,1.56,1.4,✓,✓,✓,◆ Step0（仕込み）
+9723,"The Kyoto Hotel, Ltd.",633.0,76.4,0.59,0.8,✓,✓,✓,◆ Step0（仕込み）
+9760,"Shingakukai Holdings Co.,Ltd.",115.0,19.1,0.54,1.8,✓,✓,✓,◆ Step0（仕込み）
+9816,Striders Corporation,215.0,19.1,0.32,4.8,✓,✓,✓,◆ Step0（仕込み）
+9835,"Juntendo Co.,Ltd.",525.0,42.6,0.87,5.6,✓,✓,✓,◆ Step0（仕込み）
+9853,"Ginza Renoir Co., Ltd.",925.0,56.5,2.13,2.2,✓,✓,✓,◆ Step0（仕込み）
+9872,"Kitakei Co., Ltd.",884.0,82.1,1.06,3.3,✓,✓,✓,◆ Step0（仕込み）
+9904,"Verite Co., Ltd.",188.0,51.0,0.72,5.0,✓,✓,✓,◆ Step0（仕込み）
+9929,"Heiwa Paper Co.,Ltd.",478.0,44.2,0.37,4.1,✓,✓,✓,◆ Step0（仕込み）
+9969,"Shokubun Co., Ltd.",234.0,35.9,0.59,1.7,✓,✓,✓,◆ Step0（仕込み）
+9972,"Altech Co., Ltd.",250.0,34.4,0.55,7.1,✓,✓,✓,◆ Step0（仕込み）
+9980,MRK Holdings Inc.,85.0,77.0,1.05,7.6,✓,✓,✓,◆ Step0（仕込み）
+9930,"Kitazawa Sangyo Co., Ltd.",404.0,75.1,1.48,4.9,✓,✓,✗,監視候補
+9973,"KOZO Holdings Co.,Ltd.",16.0,47.5,0.33,6.2,✗,✗,✗,監視候補
+9978,"Bunkyodo Group Holdings Co., Ltd.",37.0,16.2,0.24,5.4,✗,✗,✓,監視候補
+9827,"Lilycolor Co., Ltd.",581.0,71.6,2.78,3.9,✗,✗,✗,監視候補
+9854,"Aigan Co.,Ltd.",280.0,54.3,0.69,10.7,✓,✓,✗,監視候補
+9876,"Cox Co., Ltd.",203.0,56.1,0.71,6.8,✓,✓,✗,監視候補
+9885,"Charle Co.,Ltd.",285.0,42.0,0.54,7.1,✗,✗,✓,監視候補
+9903,"Kanseki Co., Ltd.",802.0,59.8,0.64,1.4,✗,✗,✓,監視候補
+9610,Wilson Learning Worldwide Inc.,92.0,10.3,0.47,12.2,✓,✓,✗,監視候補
+9685,"KYCOM Holdings Co., Ltd.",513.0,26.1,1.11,6.8,✓,✗,✗,監視候補
+9704,"AGORA Hospitality Group Co., Ltd",20.0,53.3,0.71,5.3,✓,✓,✗,監視候補
+9812,"T.O. Holdings CO.,LTD.",192.0,12.3,1.04,14.0,✓,✓,✗,監視候補
+9476,"Chuokeizai-Sha Holdings, Inc.",921.0,37.9,1.59,4.8,✓,✗,✓,監視候補
+9478,"SE Holdings and Incubations Co., Ltd.",510.0,75.3,1.2,8.0,✓,✓,✗,監視候補
+9514,EF-ON Inc.,269.0,56.9,0.49,10.4,✓,✓,✗,監視候補
+9557,"airCloset, Inc.",171.0,14.2,0.15,10.2,✓,✓,✗,監視候補
+9561,GLAD CUBE Inc.,263.0,21.8,0.07,17.6,✓,✗,✗,監視候補
+9562,Business Coach Inc.,615.0,26.1,0.4,7.7,✓,✓,✗,監視候補
+9563,Atlas Technologies Corporation,301.0,21.3,0.15,13.6,✓,✓,✗,監視候補
+2134,"Kitahama Capital Partners Co.,Ltd.",12.0,68.0,0.18,9.1,✓,✓,✗,監視候補
+2138,"CROOZ, Inc.",512.0,49.0,0.44,14.5,✓,✓,✗,監視候補
+2156,Saylor Advertising.Inc.,254.0,13.1,0.62,6.9,✓,✗,✗,監視候補
+2193,Cookpad Inc.,115.0,82.7,1.06,9.4,✗,✓,✗,監視候補
+1840,"Tsuchiya Holdings Co., Ltd.",207.0,53.4,0.63,8.9,✓,✓,✗,監視候補
+1844,"Ohmori Co.,Ltd.",372.0,69.6,1.1,12.4,✓,✓,✗,監視候補
+189A,"D & M Company Co., Ltd.",977.0,22.6,0.27,8.2,✗,✓,✓,監視候補
+190A,Chordia Therapeutics Inc.,51.0,40.1,0.8,18.2,✓,✓,✗,監視候補
+196A,"MFS, Inc.",297.0,30.2,0.2,15.8,✓,✓,✗,監視候補
+198A,PostPrime Inc.,115.0,14.2,0.09,12.7,✓,✓,✗,監視候補
+1994,Takahashi Curtain Wall Corporation,610.0,47.7,0.69,9.5,✓,✓,✗,監視候補
+1491,"Chugai Mining Co., Ltd.",492.0,70.7,1.0,12.3,✓,✓,✗,監視候補
+149A,"Thinca Co.,Ltd.",764.0,26.1,0.34,6.3,✓,✓,✗,監視候補
+168A,Itamiarts.Inc,946.0,13.9,0.75,9.1,✓,✓,✗,監視候補
+1711,"SDS HOLDINGS Co.,Ltd.",201.0,21.1,0.73,7.2,✓,✗,✓,監視候補
+137A,"Cocolive, Inc.",449.0,13.1,0.24,14.0,✓,✓,✗,監視候補
+1447,"SAAF Holdings Co.,Ltd.",279.0,67.9,0.63,9.6,✓,✓,✗,監視候補
+145A,L is B corp.,730.0,37.6,0.48,8.7,✓,✗,✗,監視候補
+4416,True Data Inc.,308.0,14.9,0.46,8.7,✗,✗,✓,監視候補
+4424,"Amazia,inc.",210.0,13.8,0.08,7.4,✓,✗,✗,監視候補
+4427,"EduLab, Inc.",186.0,19.0,1.22,15.9,✓,✓,✗,監視候補
+4428,sinops Inc.,604.0,37.4,1.16,8.1,✓,✗,✓,監視候補
+442A,"Classico, Inc.",677.0,14.0,0.43,14.9,✓,✗,✗,監視候補
+4436,"MINKABU THE INFONOID, Inc.",540.0,83.1,0.71,10.0,✗,✓,✗,監視候補
+4376,Kufu Company Holdings Inc.,157.0,94.7,0.17,18.1,✓,✓,✗,監視候補
+4378,CINC Corp.,373.0,11.0,0.38,13.2,✓,✗,✓,監視候補
+4380,M - mart Inc.,635.0,62.1,0.48,3.7,✓,✗,✗,監視候補
+4394,"eXmotion Co., Ltd.",634.0,38.4,0.75,11.6,✓,✓,✗,監視候補
+4397,TeamSpirit Inc.,354.0,53.3,0.54,7.6,✓,✓,✗,監視候補
+4406,"New Japan Chemical Co., Ltd.",264.0,98.4,1.02,10.5,✓,✓,✗,監視候補
+4414,"FLECT Co., Ltd.",955.0,51.0,1.03,8.0,✓,✓,✗,監視候補
+4317,Ray Corporation,500.0,66.1,1.24,13.9,✓,✗,✗,監視候補
+4346,Nexyz. Group Corporation,761.0,99.0,0.29,7.7,✓,✓,✗,監視候補
+4351,Yamada Servicer Synthetic Office,726.0,30.9,0.54,7.4,✗,✗,✓,監視候補
+4372,"YMIRLINK,Inc.",981.0,37.6,0.02,10.9,✓,✓,✗,監視候補
+4235,"Ultrafabrics Holdings Co.,Ltd.",592.0,95.5,1.49,8.6,✓,✓,✗,監視候補
+4237,Fujipream Corporation,337.0,96.3,0.58,8.3,✓,✓,✗,監視候補
+4241,atect corporation,599.0,26.5,0.55,13.7,✓,✓,✗,監視候補
+4243,"Nix, Inc.",820.0,19.0,0.05,4.3,✗,✓,✓,監視候補
+4245,"Daiki Axis Co., Ltd.",742.0,98.7,2.48,9.3,✗,✓,✓,監視候補
+4265,Institution for a Global Society Corporation,218.0,10.4,0.62,13.2,✗,✗,✗,監視候補
+4287,Just Planning Inc.,521.0,57.3,0.23,7.2,✓,✓,✗,監視候補
+4166,Cacco Inc.,750.0,20.8,0.1,17.0,✓,✓,✗,監視候補
+4168,"Yappli, Inc.",681.0,86.1,1.28,11.8,✓,✗,✗,監視候補
+4176,coconala Inc.,278.0,62.3,0.28,12.6,✓,✓,✗,監視候補
+4179,G-NEXT Inc.,262.0,14.2,0.39,14.7,✓,✓,✗,監視候補
+4199,WonderPlanet Inc.,658.0,16.8,2.05,6.0,✓,✓,✗,監視候補
+4020,Betrend Corporation,807.0,17.5,3.12,20.0,✗,✗,✗,監視候補
+4052,Ficha Inc.,599.0,35.0,0.32,17.0,✓,✓,✗,監視候補
+4054,"Japan PropTech Co.,Ltd.",513.0,70.6,0.37,2.6,✗,✓,✓,監視候補
+4057,"Interfactory, Inc.",400.0,16.1,0.2,19.8,✓,✓,✗,監視候補
+4073,"Global Communication Planning Co.,Ltd.",518.0,13.3,0.08,10.1,✓,✓,✗,監視候補
+4074,"LaKeel, Inc.",714.0,46.8,0.21,6.7,✗,✓,✓,監視候補
+407A,"Unicon Holdings Co., Ltd.",745.0,73.7,1.33,10.4,✓,✓,✗,監視候補
+4098,"Titan Kogyo, Ltd.",777.0,23.2,0.51,3.2,✓,✗,✓,監視候補
+3991,"Wantedly, Inc.",753.0,71.6,0.66,11.9,✓,✗,✗,監視候補
+3998,"SuRaLa Net Co.,Ltd.",171.0,10.8,1.78,13.5,✗,✗,✗,監視候補
+4014,"Karadanote, Inc.",478.0,32.0,0.89,12.4,✓,✓,✗,監視候補
+4015,Paycloud Holdings Inc.,366.0,56.5,0.8,18.1,✓,✓,✗,監視候補
+4016,"MIT Holdings Co., Ltd.",778.0,15.6,0.37,12.3,✓,✗,✓,監視候補
+4019,"Stmn, Inc.",637.0,55.9,1.23,12.2,✓,✓,✗,監視候補
+3955,"IMURA & Co.,Ltd.",824.0,82.2,1.95,1.2,✗,✗,✓,監視候補
+3967,"Eltes Co.,Ltd.",798.0,49.3,0.09,18.6,✓,✓,✗,監視候補
+3986,"bBreak Systems Company, Limited",505.0,23.1,0.36,7.7,✗,✓,✓,監視候補
+4657,"Environmental Control Center Co.,Ltd.",338.0,16.2,0.74,6.7,✗,✓,✓,監視候補
+4664,Japan Reliance Service Corporation,905.0,27.3,0.23,17.9,✓,✗,✗,監視候補
+4679,"TAYA Co.,Ltd.",253.0,18.8,0.53,6.5,✓,✗,✓,監視候補
+4707,KITAC Corporation,309.0,17.3,0.18,7.3,✓,✗,✓,監視候補
+4572,"Carna Biosciences, Inc.",314.0,74.9,0.81,16.5,✓,✗,✗,監視候補
+4584,Kidswell Bio Corporation,150.0,75.9,1.09,19.0,✓,✓,✗,監視候補
+4596,"Kubota Pharmaceutical Holdings Co., Ltd.",53.0,85.9,0.57,10.4,✓,✓,✗,監視候補
+4615,"Shinto Paint Company, Limited",143.0,48.7,0.38,10.6,✓,✗,✓,監視候補
+463A,"INTELLEX HOLDINGS Co.,Ltd.",802.0,80.0,0.67,11.0,✓,✗,✗,監視候補
+4490,VisasQ Inc.,541.0,50.2,1.46,13.0,✓,✓,✗,監視候補
+4492,Genetec Corporation,304.0,35.3,0.91,9.7,✓,✓,✗,監視候補
+4496,Commerce One Holdings Inc.,688.0,47.3,0.8,14.4,✓,✗,✓,監視候補
+4531,"Yuki Gosei Kogyo Co., Ltd.",355.0,76.9,1.08,17.0,✓,✓,✗,監視候補
+4564,"OncoTherapy Science, Inc.",16.0,65.3,0.95,14.3,✓,✓,✗,監視候補
+4570,"Immuno-Biological Laboratories Co., Ltd.",946.0,88.1,0.62,11.9,✓,✓,✗,監視候補
+4571,"Nano Holdings, Inc.",80.0,72.8,0.9,19.4,✓,✓,✗,監視候補
+4437,"gooddays holdings, Inc.",662.0,49.4,0.74,18.9,✓,✓,✗,監視候補
+4442,"Valtes Holdings Co.,Ltd.",440.0,87.4,0.29,18.9,✓,✓,✗,監視候補
+4444,INFONET GROUP inc.,864.0,21.1,0.52,7.1,✓,✓,✗,監視候補
+4446,Link-U Group Inc.,621.0,94.7,0.72,14.7,✓,✗,✗,監視候補
+4447,"PBsystems,Inc.",511.0,29.8,1.11,11.6,✓,✓,✗,監視候補
+4484,"Lancers, Inc.",263.0,41.8,0.75,13.9,✓,✓,✗,監視候補
+4487,"Spacemarket,Inc.",168.0,20.3,0.98,10.3,✗,✗,✗,監視候補
+4918,Ivy Cosmetics Corporation,582.0,36.6,0.87,17.5,✗,✓,✗,監視候補
+4932,"Almado, Inc.",708.0,65.9,1.06,10.1,✓,✓,✗,監視候補
+4934,"Premier Anti-Aging Co., Ltd.",491.0,42.8,1.53,6.7,✓,✗,✓,監視候補
+4935,"Liberta Co.,Ltd.",123.0,42.0,0.24,13.2,✗,✗,✗,監視候補
+4936,AXXZIA Inc.,291.0,66.6,0.47,8.9,✓,✓,✗,監視候補
+5010,"Nippon Seiro Co., Ltd.",316.0,62.4,0.81,18.8,✓,✓,✗,監視候補
+4881,FunPep Company Limited,51.0,25.8,0.68,18.6,✓,✓,✗,監視候補
+4882,Perseus Proteomics Inc.,108.0,19.9,0.69,18.7,✓,✓,✗,監視候補
+4891,"TMS Co., Ltd.",153.0,70.9,0.87,15.9,✓,✓,✗,監視候補
+4892,Cyfuse Biomedical K.K.,502.0,50.7,2.26,18.1,✓,✓,✗,監視候補
+4893,Noile-Immune Biotech Inc.,88.0,38.2,0.73,18.9,✓,✓,✗,監視候補
+4896,"K Pharma,Inc.",727.0,84.5,0.71,8.6,✓,✓,✗,監視候補
+4777,Gala Incorporated,119.0,33.3,0.75,13.3,✓,✗,✗,監視候補
+477A,"Startline CO.,LTD.",525.0,21.7,0.16,11.0,✓,✓,✗,監視候補
+478A,Hutzper Inc.,728.0,74.4,0.11,19.1,✓,✓,✗,監視候補
+480A,"LiB Consulting co.,ltd",956.0,63.6,0.9,13.8,✓,✓,✗,監視候補
+4811,DreamArts Corporation,845.0,98.2,0.53,11.0,✓,✓,✗,監視候補
+4814,Nextware Ltd.,146.0,18.6,0.19,8.4,✓,✗,✗,監視候補
+4829,"Nihon Enterprise Group Co., Ltd.",110.0,42.4,0.73,11.1,✓,✓,✗,監視候補
+4833,"Def consulting, inc.",42.0,30.5,0.13,16.7,✓,✓,✗,監視候補
+4736,Nippon RAD Inc.,566.0,29.9,1.49,11.9,✓,✓,✗,監視候補
+4750,"Daisan Co., Ltd.",488.0,31.3,1.18,6.7,✓,✗,✓,監視候補
+475A,"GIMIC Co., Ltd.",467.0,24.4,0.62,14.3,✓,✓,✗,監視候補
+4766,"PA Co., Ltd.",204.0,21.9,1.04,9.3,✗,✗,✗,監視候補
+5587,Inbound Platform Corp.,723.0,24.9,1.4,7.3,✓,✓,✗,監視候補
+5616,"Ame Kaze Taiyo, Inc.",550.0,13.3,0.16,6.7,✗,✗,✓,監視候補
+5618,Nyle Inc.,259.0,22.1,1.11,7.0,✗,✗,✗,監視候補
+5619,MRSO Inc.,820.0,28.8,0.32,5.3,✗,✗,✗,監視候補
+5697,"Sanyu Co., Ltd.",904.0,54.6,1.61,9.3,✓,✓,✗,監視候補
+5721,S Crypto Energy Inc.,36.0,65.1,0.22,12.5,✓,✓,✗,監視候補
+548A,"SystemEXE,Inc.",923.0,49.9,0.56,10.4,✓,✓,✗,監視候補
+549A,"HITO-TO-HITO Holdings Co.,Ltd.",439.0,61.5,0.26,10.2,✓,✓,✗,監視候補
+5527,Property Technologies Inc.,684.0,85.2,0.49,7.0,✓,✓,✗,監視候補
+5578,"AR advanced technology, Inc.",767.0,75.3,0.28,19.0,✓,✓,✗,監視候補
+519A,Basic Inc.,228.0,13.5,0.69,17.5,✓,✗,✗,監視候補
+520A,"J-Pharma Co., Ltd.",432.0,78.0,0.49,15.8,✓,✓,✗,監視候補
+5244,"jig.jp Co., Ltd.",175.0,71.3,0.47,15.9,✓,✓,✗,監視候補
+5247,"BTM, Inc.",513.0,14.5,0.81,17.5,✓,✓,✗,監視候補
+5248,"TECHNOLOGIES, Inc.",494.0,83.6,1.77,19.3,✓,✓,✗,監視候補
+5258,Transaction Media Networks Inc.,293.0,87.0,0.48,16.0,✓,✓,✗,監視候補
+5287,"Ito Yogyo Co., Ltd",758.0,22.4,0.84,10.8,✓,✓,✗,監視候補
+5031,Moi Corporation,328.0,56.8,0.73,16.3,✓,✓,✗,監視候補
+5125,Fines inc.,410.0,18.3,0.72,8.2,✓,✓,✗,監視候補
+5129,FIXER Inc.,218.0,34.1,0.12,16.0,✓,✓,✗,監視候補
+5137,SmartDrive inc.,267.0,98.6,0.39,12.1,✓,✓,✗,監視候補
+5162,Asahi Rubber Inc.,800.0,35.9,0.07,10.7,✓,✗,✓,監視候補
+5194,"Sagami Rubber Industries Co., Ltd.",474.0,51.5,0.66,8.5,✗,✗,✗,監視候補
+3928,Mynet Inc.,157.0,15.0,0.33,12.1,✓,✓,✗,監視候補
+3929,"Socialwire Co., Ltd.",236.0,27.6,0.24,19.5,✓,✓,✗,監視候補
+3930,"Hatena Co., Ltd.",723.0,21.7,1.38,8.8,✓,✗,✗,監視候補
+3933,"CHIeru Co.,Ltd.",512.0,38.2,1.56,5.8,✓,✓,✗,監視候補
+3936,"Globalway, Inc.",118.0,44.8,0.37,12.0,✓,✓,✗,監視候補
+3904,KAYAC Inc.,394.0,60.7,1.78,10.5,✓,✓,✗,監視候補
+3910,MKSystem Corporation,353.0,19.2,1.41,13.1,✓,✓,✗,監視候補
+3911,Aiming Inc.,194.0,90.5,0.21,11.1,✓,✓,✗,監視候補
+3927,Fuva Brain Limited,952.0,51.1,0.5,17.1,✓,✓,✗,監視候補
+3815,"Media Kobo, Inc.",430.0,53.1,1.15,12.5,✓,✗,✗,監視候補
+3840,VIXTON Corporation,58.0,48.0,0.27,8.9,✓,✓,✗,監視候補
+3848,"Data Applications Company, Limited",914.0,58.5,2.85,12.3,✓,✓,✗,監視候補
+3851,"Nippon Ichi Software, Inc.",891.0,45.1,0.55,7.2,✓,✓,✗,監視候補
+3760,"CAVE Interactive CO.,LTD.",886.0,53.4,0.65,12.6,✗,✓,✗,監視候補
+3768,Riskmonster.com,535.0,40.0,0.58,3.1,✓,✗,✓,監視候補
+378A,"Hit Co., Ltd.",576.0,82.2,0.54,15.0,✓,✗,✓,監視候補
+3796,"e-Seikatsu Co.,Ltd.",295.0,47.9,1.12,11.3,✓,✓,✗,監視候補
+3803,Image Information Inc.,618.0,20.5,0.34,15.3,✓,✓,✗,監視候補
+6054,Livesense Inc.,96.0,26.5,0.33,8.4,✗,✗,✗,監視候補
+6063,"Emergency Assistance Japan Co., Ltd.",932.0,23.5,0.15,19.0,✓,✓,✗,監視候補
+6069,"Trenders, Inc.",643.0,49.9,0.51,11.6,✓,✓,✗,監視候補
+6090,"Human Metabolome Technologies, Inc.",524.0,28.2,0.5,9.1,✓,✗,✓,監視候補
+6092,"EnBio Holdings, Inc",652.0,52.9,0.49,11.5,✓,✓,✗,監視候補
+6093,"MITRA Group, Inc.",146.0,63.7,0.96,5.8,✓,✓,✗,監視候補
+5997,Kyoritsu Air Tech Inc.,874.0,42.2,0.05,6.9,✓,✓,✗,監視候補
+6034,MRT Inc.,497.0,27.2,2.9,12.8,✗,✗,✗,監視候補
+6046,Linkbal Inc.,133.0,25.0,0.17,9.2,✓,✗,✓,監視候補
+6047,Gunosy Inc.,327.0,66.7,1.23,16.8,✓,✓,✗,監視候補
+5952,Amatei Incorporated,159.0,18.8,0.06,3.2,✓,✗,✓,監視候補
+5956,"Toso Company, Limited",587.0,52.0,0.31,4.8,✗,✓,✓,監視候補
+5973,Toami Corporation,600.0,33.7,0.86,5.1,✗,✓,✓,監視候補
+5974,"Chugokukogyo Co.,Ltd.",702.0,23.0,0.88,3.2,✗,✗,✗,監視候補
+5986,"Molitec Steel Co., Ltd.",267.0,53.8,0.79,12.2,✓,✓,✗,監視候補
+5994,"Fine Sinter Co., Ltd.",832.0,35.6,0.58,7.0,✓,✗,✓,監視候補
+5820,"Mitsuboshi Co., Ltd.",761.0,32.8,0.82,9.3,✗,✓,✗,監視候補
+589A,"NEIS Co.,Ltd.",890.0,40.0,0.48,12.7,✗,✗,✗,監視候補
+5900,"Daiken Co.,Ltd.",832.0,45.0,0.5,2.1,✗,✗,✓,監視候補
+5940,"Fujisash Co.,Ltd.",711.0,89.1,0.41,6.7,✓,✓,✗,監視候補
+3674,"Aucfan Co., Ltd.",299.0,31.4,0.35,3.0,✗,✗,✓,監視候補
+3675,Cross Marketing Group Inc.,538.0,98.6,0.88,4.6,✓,✓,✗,監視候補
+3680,"Hottolink, Inc.",184.0,28.2,0.13,14.3,✓,✓,✗,監視候補
+3682,"Encourage Technologies Co., Ltd.",668.0,44.5,0.63,14.8,✓,✓,✗,監視候補
+3686,DLE Inc.,42.0,18.2,1.1,10.5,✓,✓,✗,監視候補
+3634,Sockets Inc.,628.0,15.3,0.3,18.9,✓,✓,✗,監視候補
+3645,"Medical Net, Inc.",213.0,19.7,1.18,6.5,✓,✓,✗,監視候補
+3664,Wize Inc.,15.0,15.2,0.28,14.3,✗,✗,✗,監視候補
+3671,"Softmax Co., Ltd",254.0,61.1,1.45,9.0,✓,✓,✗,監視候補
+3672,AltPlus Holdings Inc.,15.0,18.2,0.19,15.4,✓,✓,✗,監視候補
+3566,"Uniform Next Co., Ltd.",586.0,59.3,0.72,8.3,✗,✗,✗,監視候補
+3577,Tokai Senko K.K.,885.0,27.9,0.66,7.2,✓,✗,✓,監視候補
+3598,"Yamaki Co.,Ltd.",145.0,20.6,1.42,4.9,✓,✗,✓,監視候補
+3607,"Kuraudia Holdings Co.,Ltd.",330.0,29.9,1.35,6.5,✓,✓,✗,監視候補
+3622,Netyear Group Corporation,466.0,32.6,1.09,8.9,✓,✓,✗,監視候補
+3625,Techfirm Holdings Inc.,721.0,51.3,0.39,6.2,✗,✗,✓,監視候補
+352A,"LOIVE Co.,Ltd.",480.0,62.1,13.48,6.9,✓,✗,✗,監視候補
+3536,"Axas Holdings Co.,Ltd.",120.0,36.4,0.39,1.7,✗,✗,✓,監視候補
+3538,WILLPLUS Holdings Corporation,888.0,80.8,0.89,6.2,✓,✓,✗,監視候補
+3550,"STUDIO ATAO Co., Ltd.",201.0,27.9,0.93,5.8,✓,✓,✗,監視候補
+3559,p-ban.com Corp.,410.0,19.3,0.34,6.5,✓,✗,✓,監視候補
+6400,"Fuji Seiki Co.,Ltd.",319.0,25.8,0.73,10.5,✓,✓,✗,監視候補
+640A,ASNOVA Companies Inc.,324.0,40.3,2.76,11.6,✗,✗,✗,監視候補
+6424,"Takamisawa Cybernetics Company, Ltd.",903.0,37.7,0.69,10.9,✓,✓,✗,監視候補
+6494,"NFK Holdings Co., Ltd.",90.0,43.9,0.99,9.8,✓,✓,✗,監視候補
+6537,"Washhouse Co.,Ltd.",205.0,14.2,0.62,11.8,✓,✓,✗,監視候補
+6538,Disruptors Inc.,281.0,56.7,0.69,9.8,✓,✓,✗,監視候補
+6292,"Kawata Mfg. Co., Ltd.",845.0,58.8,0.53,5.9,✓,✓,✗,監視候補
+6307,"Sansei Co.,Ltd.",408.0,31.7,0.4,10.7,✗,✓,✗,監視候補
+6334,"Meiji Machine Co., Ltd.",450.0,48.5,0.25,11.5,✓,✗,✗,監視候補
+6343,Freesia Macross Corporation,140.0,63.0,0.16,8.5,✓,✓,✗,監視候補
+6190,"PhoenixBio Co., Ltd.",280.0,11.4,0.21,16.3,✓,✓,✗,監視候補
+6218,ENSHU Limited,667.0,42.0,0.92,7.3,✓,✓,✗,監視候補
+621A,不明,963.0,40.1,0.29,11.8,✓,✓,✗,監視候補
+6228,"J.E.T. Co., Ltd.",635.0,83.3,0.25,17.0,✓,✗,✗,監視候補
+623A,不明,409.0,46.0,0.36,13.1,✓,✗,✗,監視候補
+625A,不明,965.0,71.4,0.09,14.3,✓,✓,✗,監視候補
+6094,"FreakOut Holdings, inc.",492.0,85.5,1.99,19.4,✓,✓,✗,監視候補
+6177,AppBank Inc.,69.0,17.4,0.15,18.3,✓,✓,✗,監視候補
+6181,Tameny Inc.,68.0,30.6,0.23,10.8,✓,✓,✗,監視候補
+6182,MetaReal Corporation,402.0,43.8,0.95,9.5,✓,✓,✗,監視候補
+6185,SMN Corporation,331.0,48.6,0.5,5.1,✗,✗,✓,監視候補
+6186,"Ichikura Co., Ltd.",370.0,20.5,1.17,2.5,✗,✓,✓,監視候補
+6694,Zoom Corporation,741.0,32.0,0.68,5.7,✗,✗,✓,監視候補
+6699,"Diamond Electric Holdings Co., Ltd.",372.0,47.5,1.32,8.3,✗,✓,✗,監視候補
+6769,"THine Electronics, Inc.",918.0,97.1,0.68,15.8,✓,✓,✗,監視候補
+6771,"Ikegami Tsushinki Co., Ltd.",611.0,41.0,0.55,8.8,✓,✓,✗,監視候補
+6776,"Tensho Electric Industries Co., Ltd.",361.0,61.4,1.11,15.5,✗,✓,✗,監視候補
+6778,"Artiza Networks, Inc.",602.0,52.0,1.9,11.0,✓,✓,✗,監視候補
+6615,"UMC Electronics Co., Ltd.",200.0,56.3,0.91,13.3,✗,✓,✗,監視候補
+6635,"Di-Nikko Engineering Co., Ltd.",561.0,37.2,0.42,7.4,✓,✓,✗,監視候補
+6658,"Shirai Electronics Industrial Co., Ltd.",576.0,87.0,0.35,10.3,✓,✓,✗,監視候補
+6662,"Ubiteq, Inc.",203.0,30.0,1.44,6.1,✓,✓,✗,監視候補
+6663,"Taiyo Technolex Co.,Ltd.",281.0,17.0,0.25,10.5,✓,✓,✗,監視候補
+6664,"Optoelectronics Co., Ltd.",219.0,32.8,0.07,8.9,✓,✓,✗,監視候補
+6666,River Eletec Corporation,615.0,50.6,1.21,19.6,✓,✓,✗,監視候補
+6577,"Bestone.Com Co.,Ltd",907.0,13.7,0.79,18.3,✓,✗,✗,監視候補
+6579,"logly,Inc.",303.0,11.5,0.49,13.4,✗,✗,✗,監視候補
+6580,"Writeup Co.,Ltd.",789.0,39.2,1.67,18.7,✓,✓,✗,監視候補
+6612,BALMUDA Inc.,384.0,32.7,1.58,6.5,✗,✗,✓,監視候補
+6614,"Shikino High-Tech CO.,LTD.",750.0,33.0,2.45,10.7,✓,✓,✗,監視候補
+6545,internet infinity Inc.,831.0,44.5,1.02,13.8,✓,✓,✗,監視候補
+6548,Tabikobo Co. Ltd.,100.0,19.8,0.4,15.8,✓,✗,✗,監視候補
+6549,"DM Solutions Co.,Ltd",819.0,47.4,0.3,7.4,✗,✗,✓,監視候補
+6551,"Tsunagu Group Holdings, Inc.",755.0,62.9,0.75,13.0,✓,✓,✗,監視候補
+6552,GameWith Inc.,126.0,22.0,0.54,13.9,✓,✓,✗,監視候補
+6557,AIAI Group Corporation,936.0,61.4,0.62,20.0,✓,✓,✗,監視候補
+6558,"Cookbiz Co.,Ltd.",547.0,15.3,0.04,16.2,✓,✗,✗,監視候補
+3422,"J-MAX Co.,Ltd.",472.0,54.2,0.34,11.8,✓,✓,✗,監視候補
+3440,"NISSO GROUP Co.,Ltd.",780.0,50.1,0.24,6.6,✓,✓,✗,監視候補
+3474,"G-Factory Co.,Ltd.",823.0,53.8,0.81,13.1,✗,✗,✗,監視候補
+3477,"FORLIFE Co., Ltd.",719.0,28.8,0.59,3.6,✗,✗,✓,監視候補
+3370,"FUJITA CORPORATION Co.,Ltd.",485.0,16.6,1.35,10.2,✓,✓,✗,監視候補
+3372,"KANMONKAI Co., Ltd.",203.0,27.8,0.89,4.0,✗,✗,✓,監視候補
+3377,BIKE O & COMPANY Ltd.,447.0,64.0,0.39,6.2,✓,✓,✗,監視候補
+339A,"Progress Technologies Group, Inc.",733.0,56.0,0.65,7.8,✓,✓,✗,監視候補
+3409,"Kitabo Co.,Ltd",71.0,22.4,0.14,9.0,✓,✓,✗,監視候補
+340A,"zig-zag,Inc.",229.0,17.8,1.12,7.8,✓,✓,✗,監視候補
+3416,PIXTA Inc.,859.0,14.9,1.86,18.7,✗,✗,✗,監視候補
+330A,TalentX Inc.,317.0,17.6,4.5,12.6,✗,✗,✗,監視候補
+331A,Medix Inc.,442.0,33.9,0.14,4.6,✓,✗,✓,監視候補
+3323,"Recomm Co., Ltd.",82.0,67.3,0.46,13.7,✓,✓,✗,監視候補
+3358,"Trailhead Global Holdings,Inc.",83.0,31.0,1.43,12.3,✓,✗,✓,監視候補
+335A,Mirairo Inc.,273.0,30.1,1.3,14.9,✓,✗,✗,監視候補
+3241,"WILL,Co.,Ltd.",555.0,64.1,1.73,2.5,✓,✗,✓,監視候補
+324A,"Booking Resort Co., Ltd.",599.0,32.4,0.85,15.0,✓,✓,✗,監視候補
+3261,"GRANDES, Inc.",366.0,15.0,0.52,9.5,✓,✗,✓,監視候補
+3267,"Phil Company, Inc.",575.0,30.9,0.61,12.1,✓,✓,✗,監視候補
+7049,"SHIKIGAKU. Co., Ltd.",709.0,59.7,0.99,5.8,✓,✓,✗,監視候補
+7060,geechs inc.,559.0,56.8,1.27,12.9,✓,✓,✗,監視候補
+7061,Japan Hospice Holdings Inc.,371.0,31.5,0.63,11.6,✗,✗,✗,監視候補
+7066,"Peers Co.,Ltd.",380.0,34.2,0.56,8.9,✓,✓,✗,監視候補
+7067,Branding Technology Inc.,982.0,15.4,1.14,3.0,✗,✗,✓,監視候補
+7037,teno. Holdings Company Limited,765.0,34.9,2.03,4.4,✗,✗,✓,監視候補
+7038,Frontier Management Inc.,490.0,58.0,4.57,12.2,✗,✗,✗,監視候補
+7042,"Access Group Holdings Co., Ltd.",586.0,20.5,1.48,7.5,✓,✓,✗,監視候補
+7044,Piala Inc.,531.0,38.1,1.72,10.7,✗,✗,✗,監視候補
+7048,VELTRA Corporation,126.0,46.1,0.39,8.5,✓,✓,✗,監視候補
+6907,"GEOMATEC Co., Ltd.",744.0,58.9,0.68,18.6,✓,✓,✗,監視候補
+6982,"The Lead Co., Inc.",591.0,15.4,0.52,7.6,✓,✓,✗,監視候補
+7031,Inbound Tech Inc.,664.0,18.5,0.54,12.3,✓,✗,✗,監視候補
+6803,Teac Corporation,115.0,33.1,0.94,14.4,✗,✓,✗,監視候補
+6837,"Kyosha Co., Ltd.",564.0,80.8,0.54,10.3,✓,✓,✗,監視候補
+6858,"Ono Sokki Co., Ltd.",744.0,77.1,1.21,4.9,✗,✓,✓,監視候補
+6867,Leader Electronics Corporation,384.0,16.7,0.76,8.8,✓,✓,✗,監視候補
+6897,Twinbird Corporation,541.0,57.7,0.39,17.5,✓,✓,✗,監視候補
+7215,"Faltec Co., Ltd.",351.0,32.9,0.63,6.7,✓,✓,✗,監視候補
+7217,"Tein, Inc.",418.0,41.0,0.58,8.0,✓,✓,✗,監視候補
+7271,Yasunaga Corporation,782.0,80.6,0.56,14.5,✓,✓,✗,監視候補
+7291,"Nihon Plast Co., Ltd.",468.0,88.1,2.11,7.1,✓,✓,✗,監視候補
+7325,IRRC Corporation,650.0,53.2,2.46,2.9,✗,✗,✓,監視候補
+7135,"Japan Craft Holdings Co., Ltd.",157.0,58.6,1.31,4.5,✗,✗,✓,監視候補
+7138,"TORICO Co., Ltd.",99.0,16.7,0.38,18.6,✗,✓,✗,監視候補
+7140,Petgo Corporation,789.0,17.5,0.65,3.1,✓,✗,✓,監視候補
+7150,"The Shimane Bank,Ltd.",436.0,35.9,1.02,10.7,✓,✗,✓,監視候補
+7162,"ASTMAX Co., Ltd.",246.0,32.2,0.22,7.9,✓,✓,✗,監視候補
+7192,Mortgage Service Japan Limited,558.0,82.0,0.69,6.5,✓,✓,✗,監視候補
+7093,"adish Co., Ltd.",581.0,12.5,0.18,6.3,✗,✓,✓,監視候補
+7111,"INEST, Inc.",564.0,41.0,0.93,13.5,✓,✓,✗,監視候補
+7112,"Cube Co., Ltd.",520.0,31.8,1.35,4.8,✓,✓,✗,監視候補
+7114,"Foodison, Inc.",620.0,27.7,1.82,5.3,✓,✗,✓,監視候補
+7069,"CyberBuzz, Inc.",406.0,33.1,0.14,16.9,✓,✓,✗,監視候補
+7072,"Intimate Merger, Inc.",927.0,29.1,0.49,12.0,✓,✓,✗,監視候補
+7074,Twenty-four seven Holdings Inc.,166.0,14.1,0.2,6.1,✗,✗,✗,監視候補
+7077,"ALiNK Internet, Inc.",960.0,17.3,0.36,10.9,✓,✓,✗,監視候補
+7078,INCLUSIVE Holdings Inc.,269.0,27.2,1.77,19.0,✓,✓,✗,監視候補
+7080,"Sportsfield Co., Ltd.",799.0,58.6,0.74,10.8,✓,✓,✗,監視候補
+7083,AHC Group Inc.,995.0,20.2,0.2,8.5,✗,✗,✗,監視候補
+7567,Sakae Electronics Corporation,635.0,31.8,0.38,10.2,✓,✓,✗,監視候補
+7571,Yamano Holdings Corporation,76.0,26.5,0.72,8.6,✓,✓,✗,監視候補
+7585,Kan-Nanmaru Corporation,404.0,15.4,0.42,3.7,✗,✗,✓,監視候補
+7610,"Tay Two Co., Ltd.",127.0,79.2,0.72,9.5,✓,✓,✗,監視候補
+7462,CAPITA Inc.,407.0,33.5,0.72,15.0,✓,✓,✗,監視候補
+7494,"Konaka Co.,Ltd.",202.0,68.2,1.07,8.0,✓,✗,✓,監視候補
+7524,Marche Corporation,145.0,23.2,0.13,4.9,✓,✗,✓,監視候補
+7527,SystemSoft Corporation,46.0,48.7,0.8,12.2,✓,✓,✗,監視候補
+7544,"Three F Co.,Ltd.",540.0,40.9,0.21,3.2,✗,✗,✓,監視候補
+7370,"Enjin Co., Ltd.",656.0,44.2,0.87,2.6,✓,✗,✓,監視候補
+7371,Zenken Corporation,744.0,91.9,0.38,10.7,✓,✓,✗,監視候補
+7399,"Nansin Co., Ltd.",603.0,38.7,2.61,9.9,✓,✓,✗,監視候補
+7422,"Toho Lamac Co., Ltd.",513.0,26.1,0.03,16.4,✓,✗,✗,監視候補
+7442,"Nakayamafuku Co.,Ltd.",489.0,92.5,3.09,5.2,✗,✓,✓,監視候補
+7443,"Yokohama Gyorui Co., Ltd.",753.0,47.1,1.25,9.2,✗,✓,✗,監視候補
+7353,"KIYO Learning Co.,Ltd.",412.0,28.3,1.41,9.0,✗,✗,✗,監視候補
+7356,Retty Inc.,107.0,16.0,0.03,5.9,✓,✓,✗,監視候補
+7359,"Tokyo Communications Group,Inc.",211.0,21.3,0.37,8.4,✗,✓,✗,監視候補
+7360,"ONDECK Co., Ltd.",930.0,24.3,0.22,9.3,✓,✓,✗,監視候補
+7362,Terminalcare Support Institute Inc.,800.0,12.3,0.78,6.8,✓,✗,✓,監視候補
+7367,"CELM,Inc.",312.0,66.4,0.94,2.6,✓,✗,✓,監視候補
+7369,"Meiho Holdings,Inc.",312.0,14.7,1.5,6.5,✓,✓,✗,監視候補
+3223,"SLD Entertainment, Inc.",956.0,14.9,1.11,4.7,✓,✗,✓,監視候補
+3224,"General Oyster, Inc.",615.0,32.8,0.91,7.8,✓,✗,✓,監視候補
+3236,"Properst Co., Ltd.",287.0,94.2,0.33,7.1,✓,✓,✗,監視候補
+3237,"Intrance Co., Ltd.",66.0,30.7,0.22,11.9,✓,✓,✗,監視候補
+3238,"Central General Development Co., Ltd.",327.0,31.4,1.22,7.9,✓,✓,✗,監視候補
+323A,Flier Inc.,299.0,10.2,1.17,16.5,✓,✓,✗,監視候補
+3169,"Misawa & Co., Ltd.",696.0,49.3,3.02,1.9,✗,✓,✓,監視候補
+3187,miratap inc.,399.0,69.3,1.09,7.4,✓,✓,✗,監視候補
+3189,Anap Holdings Inc.,52.0,61.5,0.66,18.2,✓,✓,✗,監視候補
+3192,"Shirohato Co., Ltd.",184.0,12.2,0.16,3.9,✓,✗,✓,監視候補
+3195,"Generation Pass Co.,Ltd.",399.0,32.6,0.43,12.4,✗,✗,✗,監視候補
+3069,JFLA Holdings Inc.,160.0,77.2,0.38,8.8,✓,✓,✗,監視候補
+3083,"Star seeds Co.,Ltd.",815.0,89.0,0.35,8.7,✓,✗,✓,監視候補
+3113,UNIVA Oak Holdings Limited,70.0,65.3,0.54,11.9,✓,✗,✓,監視候補
+3123,"Saibo Co., Ltd.",636.0,80.7,3.01,5.6,✗,✓,✓,監視候補
+3134,Hamee Corp.,193.0,31.0,1.45,9.6,✗,✗,✗,監視候補
+3160,"Oomitsu Co., Ltd.",545.0,77.8,0.65,4.1,✓,✗,✓,監視候補
+302A,"b-style holdings,Inc.",470.0,13.8,0.44,10.8,✓,✓,✗,監視候補
+3035,ktk Inc.,739.0,40.4,0.89,6.1,✗,✓,✓,監視候補
+303A,visumo Inc.,498.0,10.2,0.67,7.3,✗,✗,✓,監視候補
+3054,HYPER Inc.,371.0,35.9,2.68,15.5,✗,✗,✗,監視候補
+3058,Sanyodo Holdings Inc,706.0,51.4,0.65,9.8,✓,✗,✓,監視候補
+3059,"Hiraki Co.,Ltd.",586.0,28.5,0.55,14.6,✓,✗,✗,監視候補
+3067,"Tokyo Ichiban Foods Co., Ltd.",437.0,39.0,1.41,4.7,✓,✗,✓,監視候補
+7850,"Sougou Shouken Co.,Ltd.",767.0,23.0,1.32,9.2,✓,✗,✓,監視候補
+7859,Almedio Inc.,288.0,57.7,0.62,14.8,✓,✓,✗,監視候補
+7805,Printnet Inc.,632.0,30.8,1.05,2.4,✗,✓,✓,監視候補
+7813,"Platz Co., Ltd.",744.0,25.2,3.74,15.7,✓,✗,✗,監視候補
+7695,"Reform Technology, Inc.",891.0,65.1,1.12,8.4,✓,✓,✗,監視候補
+7707,"Precision System Science Co., Ltd.",230.0,63.2,0.63,16.5,✓,✓,✗,監視候補
+7719,Tokyo Koki Co. Ltd.,324.0,23.2,0.93,12.1,✓,✓,✗,監視候補
+7722,"Kokusai Co., Ltd.",739.0,99.6,0.48,13.4,✗,✓,✗,監視候補
+7782,"Sincere Co., LTD.",521.0,34.3,0.73,2.5,✗,✗,✓,監視候補
+7800,"Amifa Co.,Ltd.",767.0,24.7,1.46,10.8,✓,✓,✗,監視候補
+7624,"Naito & Co., Ltd.",168.0,92.0,1.37,8.2,✓,✓,✗,監視候補
+7625,"Global-Dining, Inc.",453.0,47.2,0.49,10.1,✓,✓,✗,監視候補
+7640,"TOP CULTURE Co.,Ltd.",150.0,26.1,0.37,11.9,✓,✓,✗,監視候補
+7689,Copa Corporation Inc.,438.0,13.0,0.2,13.7,✓,✓,✗,監視候補
+7692,Earth Infinity Co.Ltd.,63.0,69.4,1.46,17.5,✓,✓,✗,監視候補
+7694,itsumo.inc.,558.0,33.4,0.13,13.2,✓,✓,✗,監視候補
+2894,"Ishii Food Co., Ltd.",418.0,69.7,0.39,10.6,✓,✓,✗,監視候補
+2926,"Shinozakiya, Inc.",103.0,14.6,0.43,4.0,✗,✓,✓,監視候補
+3011,"Banners Co., Ltd.",144.0,22.0,0.71,6.7,✓,✓,✗,監視候補
+2769,"Village Vanguard CO.,LTD.",790.0,62.0,1.12,6.8,✗,✗,✓,監視候補
+2776,"SHINTO Holdings, Inc.",77.0,42.9,0.39,14.9,✓,✓,✗,監視候補
+2778,"Palemo Holdings Co.,Ltd.",128.0,15.2,1.27,9.5,✗,✗,✗,監視候補
+2796,Pharmarise Holdings Corporation,503.0,57.9,0.62,10.4,✓,✓,✗,監視候補
+2876,Delsole Corporation,452.0,40.3,2.09,4.0,✓,✗,✓,監視候補
+2877,NittoBest Corporation,740.0,89.5,2.77,2.2,✗,✓,✓,監視候補
+2656,Vector HOLDINGS Inc.,155.0,52.2,0.87,11.5,✓,✓,✗,監視候補
+2683,"UOGroup CO.,LTD.",979.0,24.7,2.41,1.2,✓,✗,✓,監視候補
+2687,CVS Bay Area Inc.,456.0,22.5,0.81,5.6,✓,✗,✓,監視候補
+2736,"Festaria Holdings Co., Ltd.",605.0,21.7,0.71,2.3,✗,✗,✓,監視候補
+2762,"Sanko Marketing Foods Co., Ltd.",51.0,21.7,1.09,15.7,✗,✗,✗,監視候補
+2481,"Townnews-Sha Co.,Ltd.",667.0,36.8,0.75,4.8,✗,✗,✓,監視候補
+248A,KIDS STAR Inc.,709.0,18.6,0.15,6.6,✗,✗,✓,監視候補
+2499,"Nihonwasou Holdings, Inc.",340.0,30.2,1.0,5.3,✓,✓,✗,監視候補
+253A,"ETS Group Co.,Ltd",982.0,62.5,0.4,13.8,✓,✓,✗,監視候補
+264A,"Schoo,inc.",199.0,24.6,0.26,16.6,✓,✓,✗,監視候補
+2654,Asmo Corporation,365.0,49.3,0.35,4.7,✓,✗,✓,監視候補
+8617,"The Kosei Securities Co., Ltd.",526.0,49.3,0.2,3.3,✓,✗,✓,監視候補
+8746,"Unbanked,Inc.",77.0,14.0,0.46,19.4,✗,✓,✗,監視候補
+8835,Taiheiyo Kouhatsu Incorporated,790.0,61.5,0.85,8.2,✓,✓,✗,監視候補
+8894,"Revolution Co., Ltd.",16.0,24.1,0.51,14.3,✓,✓,✗,監視候補
+8226,Rikei Corporation,347.0,52.6,0.55,14.9,✓,✓,✗,監視候補
+8247,"Daiwa Co.,Ltd.",348.0,19.5,0.15,7.0,✗,✗,✗,監視候補
+8416,"The Bank Of Kochi, Ltd.",889.0,90.2,0.28,12.7,✓,✓,✗,監視候補
+8518,"Japan Asia Investment Co., Ltd.",106.0,30.4,0.65,11.9,✓,✗,✗,監視候補
+8040,"Tokyo Soir Co., Ltd.",903.0,31.4,1.18,9.1,✗,✓,✓,監視候補
+8077,TORQ Inc.,193.0,43.6,1.02,7.0,✗,✗,✓,監視候補
+8107,Kimuratan Corporation,21.0,57.8,2.11,20.0,✓,✗,✗,監視候補
+8127,Yamato International Inc.,443.0,90.2,0.58,14.2,✓,✓,✗,監視候補
+8135,Zett Corporation,425.0,83.2,0.55,2.9,✗,✓,✓,監視候補
+8165,"Senshukai Co., Ltd.",63.0,29.5,2.11,18.9,✓,✓,✗,監視候補
+7898,"Wood One Co.,Ltd.",836.0,77.8,0.56,6.2,✓,✗,✓,監視候補
+7980,"Shigematsu Works Co., Ltd.",834.0,59.3,0.59,8.4,✗,✓,✓,監視候補
+7992,"The Sailor Pen Co., Ltd.",93.0,27.6,1.6,17.4,✗,✗,✗,監視候補
+9385,Shoei Corporation,719.0,55.6,1.18,8.1,✓,✓,✗,監視候補
+9417,"Smartvalue Co., Ltd.",239.0,23.8,0.76,14.5,✓,✓,✗,監視候補
+9419,"WirelessGate, Inc.",300.0,32.6,1.93,9.8,✗,✓,✗,監視候補
+9445,"Forval Telecom,Inc.",546.0,91.5,1.57,7.1,✓,✓,✗,監視候補
+9326,"Kantsu HD Co.,Ltd.",390.0,39.6,0.47,2.3,✓,✗,✓,監視候補
+9331,Caster Co.Ltd.,552.0,10.8,0.31,6.8,✓,✓,✗,監視候補
+9340,"ASO International, Inc.",804.0,79.3,0.39,6.9,✓,✓,✗,監視候補
+9342,Sumasapo Inc.,732.0,17.1,0.42,10.9,✓,✓,✗,監視候補
+9345,"Bizmates, Inc.",485.0,16.4,0.79,8.4,✗,✗,✗,監視候補
+9225,Bridge Consulting Group Inc.,878.0,19.2,0.0,5.9,✓,✓,✗,監視候補
+9240,Delivery Consulting Inc.,393.0,19.0,0.14,9.8,✓,✗,✗,監視候補
+9253,Slogan Inc.,716.0,17.9,0.73,19.7,✗,✗,✗,監視候補
+9258,"CS-C.Co.,Ltd.",231.0,15.4,0.18,11.4,✓,✓,✗,監視候補
+9259,"TAKAYOSHI Holdings, INC.",680.0,38.2,1.31,10.2,✓,✓,✗,監視候補
+9262,"Silver Life Co., Ltd.",694.0,75.9,0.35,11.8,✗,✓,✓,監視候補
+9271,"Wagokoro Co., Ltd.",957.0,80.5,0.31,8.2,✗,✗,✗,監視候補
+8996,"HouseFreedom Co.,Ltd.",971.0,37.2,2.37,4.8,✗,✗,✓,監視候補
+9168,"Rise Consulting Group, Inc.",386.0,93.3,0.39,10.9,✓,✓,✗,監視候補
+9212,"Green Earth Institute Co., Ltd.",214.0,24.3,0.07,17.6,✓,✓,✗,監視候補
+9215,"CaSy Co., Ltd.",842.0,15.8,0.48,8.6,✗,✗,✗,監視候補
+9218,"Mental Health Technologies Co.,Ltd.",708.0,74.4,2.41,12.3,✗,✗,✗,監視候補
+2428,Wellnet Corporation,525.0,99.6,0.4,8.6,✓,✓,✗,監視候補
+2437,"Shinwa Wise Holdings Co.,Ltd.",550.0,60.6,0.36,7.4,✓,✓,✗,監視候補
+2440,"Gurunavi, Inc.",106.0,59.7,0.12,10.3,✓,✓,✗,監視候補
+2454,"All About, Inc.",272.0,38.6,0.75,11.9,✗,✗,✗,監視候補
+2464,"Aoba-BBT, Inc.",368.0,46.0,0.68,2.8,✗,✓,✓,監視候補
+2376,Scinex Corporation,712.0,39.9,2.76,11.2,✗,✗,✗,監視候補
+2408,"KG Intelligence CO., LTD.",797.0,57.1,0.84,3.8,✗,✗,✓,監視候補
+241A,"ROXX,inc.",258.0,18.8,0.52,6.4,✓,✗,✓,監視候補
+2321,Softfront Holdings,128.0,66.5,0.44,13.0,✓,✗,✗,監視候補
+2323,fonfun corporation,311.0,65.3,0.84,15.2,✓,✓,✗,監視候補
+2330,"Forside Co.,Ltd.",74.0,32.3,1.54,7.0,✓,✗,✗,監視候補
+2342,Transgenic Group Inc.,199.0,33.2,0.42,13.7,✓,✓,✗,監視候補
+2345,"HODL 1,inc.",75.0,13.9,0.11,19.0,✓,✓,✗,監視候補
+2373,Care Twentyone Corporation,420.0,56.8,0.82,11.6,✓,✓,✗,監視候補
+2195,"Amita Holdings Co.,Ltd.",314.0,55.1,0.41,10.9,✗,✓,✗,監視候補
+2215,"First Baking Co., Ltd.",644.0,44.6,2.01,9.4,✗,✗,✗,監視候補
+2286,"Hayashikane Sangyo Co.,Ltd.",998.0,81.8,1.0,8.9,✓,✓,✗,監視候補
+2291,"Fukutome Meat Packers, Ltd.",437.0,14.6,0.64,7.6,✗,✗,✓,監視候補
+2300,"Kyokuto Co., Ltd.",506.0,26.6,0.61,2.4,✗,✗,✓,監視候補
+2315,CAICA DIGITAL Inc.,48.0,82.7,1.11,14.0,✓,✓,✗,監視候補
